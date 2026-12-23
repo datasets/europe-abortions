@@ -6,7 +6,7 @@ The figures leave out abortions done abroad, unreported ones and illegal ones. S
 
 ## What stands out
 
-- **Romania reported 177 abortions per 1,000 women in 1990.** No other country comes close in any year: the next highest is Estonia, at 119 in 1965. Romania had reported 1.1 million in 1965, too early to work out a rate, before [a decree restricted abortion in 1966](https://link.springer.com/article/10.1186/1742-4755-8-39), and 190,000 in 1989, and the decree was repealed that December.
+- **Romania reported 177 abortions per 1,000 women in 1990.** The next highest rate for any other country is Estonia's 119, in 1965. Romania's own number that year was 1.1 million, but there is no population figure to work out a rate. [A decree restricted abortion in 1966](https://link.springer.com/article/10.1186/1742-4755-8-39) and was repealed in December 1989. That year Romania reported 190,000.
 - **France has the highest rate among countries with a recent figure.** It was 17 per 1,000 women in 2024, up from 15 in 2016. Bulgaria (in 2021) and Georgia come next, at 15 and 14.
 - **Poland reported about 138,000 in 1980 and fewer than 900 in 2024.** The number was already down to 12,000 in 1992, before [a law of January 1993](https://api.sejm.gov.pl/eli/acts/DU/1993/78/text.html) restricted abortion. It was 1,100 in 2019. [A court ruling of October 2020](https://api.sejm.gov.pl/eli/acts/DU/2021/175/text.html), in force from January 2021, removed one of the legal grounds. The next figure, for 2022, is 160.
 - **The Baltic rates are far below those of the early 1990s.** Estonia went from 77 per 1,000 women in 1990 to 11 in 2024, and Lithuania from 53 to 4.
