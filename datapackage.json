@@ -1,7 +1,7 @@
 {
   "name": "europe-abortions",
   "title": "Abortions by Country in Europe",
-  "description": "Legal abortions reported by 33 European countries by year since 1960, with rates per 1,000 women and the woman's age. Romania reported nearly a million in 1990 and about 30,000 in 2024.",
+  "description": "Legal abortions reported by 33 European countries, by year from 1960 at the earliest, with rates per 1,000 women and the woman's age. Romania reported nearly a million in 1990 and about 30,000 in 2024.",
   "keywords": [
     "abortion statistics europe",
     "abortions by country",
@@ -517,7 +517,7 @@
     },
     {
       "name": "rate-by-country",
-      "title": "France reported 17 abortions per 1,000 women in 2024, the highest rate among 23 European countries",
+      "title": "France had 17 abortions per 1,000 women in 2024, the highest rate among 23 European countries",
       "description": "Legal abortions per 1,000 women aged 15 to 49, latest year. Grey bars are older than 2024, with the year shown. Abortions done abroad, unreported or illegal are left out, so a low rate doesn't mean few women had one. Ten countries, Sweden among them, have no figure since 2020.",
       "resources": [
         "abortions"
