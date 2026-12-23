@@ -1,0 +1,670 @@
+{
+  "name": "europe-abortions",
+  "title": "Abortions by Country in Europe",
+  "description": "Legal abortions reported by 33 European countries by year since 1960, with rates per 1,000 women and the woman's age. Romania reported nearly a million in 1990 and about 30,000 in 2024.",
+  "keywords": [
+    "abortion statistics europe",
+    "abortions by country",
+    "abortion rate by country",
+    "legal abortions",
+    "romania abortions",
+    "poland abortions",
+    "reproductive health",
+    "eurostat"
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "DataHub's compilation and documentation only; Eurostat's figures remain under Eurostat's own reuse policy"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Eurostat, Legally induced abortions by mother's age, table demo_fabort",
+      "path": "https://ec.europa.eu/eurostat/databrowser/view/demo_fabort/default/table?lang=en"
+    },
+    {
+      "title": "Eurostat, Abortion indicators, table demo_fabortind",
+      "path": "https://ec.europa.eu/eurostat/databrowser/view/demo_fabortind/default/table?lang=en"
+    },
+    {
+      "title": "Eurostat, Population on 1 January by age and sex, table demo_pjan",
+      "path": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table?lang=en"
+    }
+  ],
+  "upkeep": {
+    "mode": "living",
+    "refresh": "annual",
+    "workflow": ".github/workflows/update.yml",
+    "maxLagDays": 1200,
+    "gate": {
+      "minRows": 1140,
+      "key": [
+        "country_code",
+        "year"
+      ],
+      "maxKeyLoss": 0,
+      "dateField": "year",
+      "resources": {
+        "data/abortions-by-age.csv": {
+          "minRows": 6060,
+          "key": [
+            "country_code",
+            "year",
+            "age_group"
+          ],
+          "maxKeyLoss": 0,
+          "dateField": "year"
+        }
+      }
+    }
+  },
+  "status": "monitored",
+  "resources": [
+    {
+      "path": "data/abortions.csv",
+      "name": "abortions",
+      "title": "Legal abortions and rates, by country and year",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "country_code",
+            "type": "string",
+            "description": "Two-letter country code.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year in which the abortions took place.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "abortions",
+            "type": "integer",
+            "description": "Legal abortions the country reported to Eurostat. Blank where Eurostat gives only a rate.",
+            "constraints": {
+              "minimum": 1
+            }
+          },
+          {
+            "name": "women_15_49",
+            "type": "integer",
+            "description": "Women aged 15 to 49: the average of 1 January that year and the next, or one of the two where only one is available. Worked out by DataHub from Eurostat's population table.",
+            "constraints": {
+              "minimum": 1
+            }
+          },
+          {
+            "name": "abortions_per_1000_women_15_49",
+            "type": "number",
+            "description": "Abortions per 1,000 women aged 15 to 49. Worked out by DataHub from the two columns before.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "eurostat_rate_per_1000_women_10_54",
+            "type": "number",
+            "description": "Eurostat's own rate, per 1,000 women aged 10 to 54. Published from 2013.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "eurostat_ratio_per_1000_live_births",
+            "type": "number",
+            "description": "Eurostat's abortion ratio: abortions per 1,000 live births in the same year. Published from 2013.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "area_note",
+            "type": "string",
+            "description": "Says so where the figure covers only part of the country (metropolitan France, without the overseas departments)."
+          },
+          {
+            "name": "provisional",
+            "type": "string",
+            "description": "yes where Eurostat marks the count as provisional."
+          }
+        ],
+        "primaryKey": [
+          "country_code",
+          "year"
+        ]
+      }
+    },
+    {
+      "path": "data/abortions-by-age.csv",
+      "name": "abortions-by-age",
+      "title": "Legal abortions by age of the woman, country and year",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "country_code",
+            "type": "string",
+            "description": "Two-letter country code.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year in which the abortions took place.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "age_group",
+            "type": "string",
+            "description": "Age of the woman in years, or unknown.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "abortions",
+            "type": "integer",
+            "description": "Legal abortions reported for women in this age group.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          }
+        ],
+        "primaryKey": [
+          "country_code",
+          "year",
+          "age_group"
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "romania",
+      "title": "Romania reported 1.1 million abortions in 1965, nearly a million in 1990 and 30,000 in 2024",
+      "description": "Legal abortions reported each year. A decree of October 1966 restricted abortion, and it was repealed in December 1989. The figures leave out illegal and unreported abortions. Dots mark the years with a figure; there are few before 1983, so the line between them is only a guide.",
+      "resources": [
+        "abortions"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 380,
+        "transform": [
+          {
+            "filter": "datum.country === 'Romania'"
+          },
+          {
+            "calculate": "isDate(datum.year) ? utcyear(datum.year) : toNumber(datum.year)",
+            "as": "yr"
+          },
+          {
+            "calculate": "toNumber(datum.abortions)",
+            "as": "v"
+          },
+          {
+            "filter": "datum.v > 0"
+          }
+        ],
+        "layer": [
+          {
+            "mark": {
+              "type": "line",
+              "color": "#111827",
+              "strokeWidth": 2.5
+            },
+            "encoding": {
+              "x": {
+                "field": "yr",
+                "type": "quantitative",
+                "title": null,
+                "scale": {
+                  "domainMin": 1956,
+                  "nice": false
+                },
+                "axis": {
+                  "format": "d",
+                  "values": [
+                    1960,
+                    1970,
+                    1980,
+                    1990,
+                    2000,
+                    2010,
+                    2020
+                  ],
+                  "grid": false
+                }
+              },
+              "y": {
+                "field": "v",
+                "type": "quantitative",
+                "title": "Legal abortions a year",
+                "scale": {
+                  "domain": [
+                    0,
+                    1200000
+                  ]
+                },
+                "axis": {
+                  "values": [
+                    0,
+                    300000,
+                    600000,
+                    900000,
+                    1200000
+                  ],
+                  "format": ",d"
+                }
+              }
+            }
+          },
+          {
+            "mark": {
+              "type": "point",
+              "filled": true,
+              "size": 36,
+              "opacity": 1,
+              "color": "#111827"
+            },
+            "encoding": {
+              "x": {
+                "field": "yr",
+                "type": "quantitative"
+              },
+              "y": {
+                "field": "v",
+                "type": "quantitative"
+              },
+              "tooltip": [
+                {
+                  "field": "yr",
+                  "type": "quantitative",
+                  "title": "Year",
+                  "format": "d"
+                },
+                {
+                  "field": "v",
+                  "type": "quantitative",
+                  "title": "Legal abortions",
+                  "format": ",d"
+                }
+              ]
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.yr === 1965"
+              }
+            ],
+            "mark": {
+              "type": "rule",
+              "strokeDash": [
+                4,
+                4
+              ],
+              "color": "#8b929d",
+              "strokeWidth": 1.5
+            },
+            "encoding": {
+              "x": {
+                "datum": 1966.75,
+                "type": "quantitative"
+              }
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.yr === 1965"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 8,
+              "fontSize": 12,
+              "color": "#4b5563",
+              "lineBreak": "|"
+            },
+            "encoding": {
+              "x": {
+                "datum": 1966.75,
+                "type": "quantitative"
+              },
+              "y": {
+                "datum": 1050000,
+                "type": "quantitative"
+              },
+              "text": {
+                "value": "Oct 1966:|abortion restricted"
+              }
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.yr === 1965"
+              }
+            ],
+            "mark": {
+              "type": "rule",
+              "strokeDash": [
+                4,
+                4
+              ],
+              "color": "#8b929d",
+              "strokeWidth": 1.5
+            },
+            "encoding": {
+              "x": {
+                "datum": 1989.98,
+                "type": "quantitative"
+              }
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.yr === 1965"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "right",
+              "dx": -8,
+              "fontSize": 12,
+              "color": "#4b5563",
+              "lineBreak": "|"
+            },
+            "encoding": {
+              "x": {
+                "datum": 1989.98,
+                "type": "quantitative"
+              },
+              "y": {
+                "datum": 1050000,
+                "type": "quantitative"
+              },
+              "text": {
+                "value": "Dec 1989:|decree repealed"
+              }
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.yr === 1965"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "right",
+              "dx": -10,
+              "dy": -4,
+              "fontSize": 13,
+              "fontWeight": "bold",
+              "color": "#111827"
+            },
+            "encoding": {
+              "x": {
+                "field": "yr",
+                "type": "quantitative"
+              },
+              "y": {
+                "field": "v",
+                "type": "quantitative"
+              },
+              "text": {
+                "value": "1.1 million"
+              }
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.yr === 1990"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 10,
+              "dy": -4,
+              "fontSize": 13,
+              "fontWeight": "bold",
+              "color": "#111827"
+            },
+            "encoding": {
+              "x": {
+                "field": "yr",
+                "type": "quantitative"
+              },
+              "y": {
+                "field": "v",
+                "type": "quantitative"
+              },
+              "text": {
+                "value": "990,000"
+              }
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.yr === 2024"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "right",
+              "dx": 4,
+              "dy": -14,
+              "fontSize": 13,
+              "fontWeight": "bold",
+              "color": "#111827"
+            },
+            "encoding": {
+              "x": {
+                "field": "yr",
+                "type": "quantitative"
+              },
+              "y": {
+                "field": "v",
+                "type": "quantitative"
+              },
+              "text": {
+                "value": "30,000"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "rate-by-country",
+      "title": "France reported 17 abortions per 1,000 women in 2024, the highest rate among 23 European countries",
+      "description": "Legal abortions per 1,000 women aged 15 to 49, latest year. Grey bars are older than 2024, with the year shown. Abortions done abroad, unreported or illegal are left out, so a low rate doesn't mean few women had one. Ten countries, Sweden among them, have no figure since 2020.",
+      "resources": [
+        "abortions"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": {
+          "step": 22
+        },
+        "transform": [
+          {
+            "calculate": "isDate(datum.year) ? utcyear(datum.year) : toNumber(datum.year)",
+            "as": "yr"
+          },
+          {
+            "calculate": "toNumber(datum.abortions_per_1000_women_15_49)",
+            "as": "v"
+          },
+          {
+            "filter": "datum.v > 0"
+          },
+          {
+            "joinaggregate": [
+              {
+                "op": "max",
+                "field": "yr",
+                "as": "last"
+              }
+            ],
+            "groupby": [
+              "country"
+            ]
+          },
+          {
+            "joinaggregate": [
+              {
+                "op": "max",
+                "field": "yr",
+                "as": "newest"
+              }
+            ]
+          },
+          {
+            "filter": "datum.yr === datum.last && datum.yr >= 2020"
+          },
+          {
+            "calculate": "datum.yr === datum.newest ? datum.country : datum.country + ' (' + datum.yr + ')'",
+            "as": "place"
+          },
+          {
+            "calculate": "format(datum.v, '.1f')",
+            "as": "lab"
+          }
+        ],
+        "encoding": {
+          "y": {
+            "field": "place",
+            "type": "nominal",
+            "sort": {
+              "field": "v",
+              "op": "max",
+              "order": "descending"
+            },
+            "title": null,
+            "axis": {
+              "labelFontSize": 12,
+              "ticks": false,
+              "domain": false,
+              "labelPadding": 6
+            }
+          }
+        },
+        "layer": [
+          {
+            "mark": {
+              "type": "bar"
+            },
+            "encoding": {
+              "x": {
+                "field": "v",
+                "type": "quantitative",
+                "title": "Legal abortions per 1,000 women aged 15 to 49",
+                "scale": {
+                  "domain": [
+                    0,
+                    19
+                  ]
+                },
+                "axis": {
+                  "values": [
+                    0,
+                    5,
+                    10,
+                    15
+                  ]
+                }
+              },
+              "color": {
+                "condition": {
+                  "test": "datum.yr === datum.newest",
+                  "value": "#111827"
+                },
+                "value": "#8b929d"
+              },
+              "tooltip": [
+                {
+                  "field": "country",
+                  "type": "nominal",
+                  "title": "Country"
+                },
+                {
+                  "field": "yr",
+                  "type": "quantitative",
+                  "title": "Year",
+                  "format": "d"
+                },
+                {
+                  "field": "v",
+                  "type": "quantitative",
+                  "title": "Per 1,000 women",
+                  "format": ".1f"
+                }
+              ]
+            }
+          },
+          {
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 6,
+              "fontSize": 12,
+              "color": "#111827"
+            },
+            "encoding": {
+              "x": {
+                "field": "v",
+                "type": "quantitative"
+              },
+              "text": {
+                "field": "lab",
+                "type": "nominal"
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,6068 @@
+country,country_code,year,age_group,abortions
+Albania,AL,2017,under 15,0
+Albania,AL,2017,15-19,36
+Albania,AL,2017,20-24,145
+Albania,AL,2017,25-29,243
+Albania,AL,2017,30-34,241
+Albania,AL,2017,35-39,212
+Albania,AL,2017,40-44,96
+Albania,AL,2017,45-49,23
+Albania,AL,2017,50 and over,2
+Albania,AL,2017,unknown,2
+Albania,AL,2018,under 15,0
+Albania,AL,2018,15-19,28
+Albania,AL,2018,20-24,147
+Albania,AL,2018,25-29,222
+Albania,AL,2018,30-34,230
+Albania,AL,2018,35-39,191
+Albania,AL,2018,40-44,112
+Albania,AL,2018,45-49,12
+Albania,AL,2018,50 and over,1
+Albania,AL,2018,unknown,204
+Albania,AL,2019,under 15,0
+Albania,AL,2019,15-19,27
+Albania,AL,2019,20-24,117
+Albania,AL,2019,25-29,179
+Albania,AL,2019,30-34,218
+Albania,AL,2019,35-39,177
+Albania,AL,2019,40-44,79
+Albania,AL,2019,45-49,16
+Albania,AL,2019,50 and over,1
+Albania,AL,2019,unknown,23
+Albania,AL,2020,under 15,0
+Albania,AL,2020,15-19,13
+Albania,AL,2020,20-24,124
+Albania,AL,2020,25-29,182
+Albania,AL,2020,30-34,204
+Albania,AL,2020,35-39,156
+Albania,AL,2020,40-44,88
+Albania,AL,2020,45-49,5
+Albania,AL,2020,50 and over,1
+Albania,AL,2020,unknown,100
+Albania,AL,2022,under 15,0
+Albania,AL,2022,15-19,13
+Albania,AL,2022,20-24,72
+Albania,AL,2022,25-29,104
+Albania,AL,2022,30-34,151
+Albania,AL,2022,35-39,123
+Albania,AL,2022,40-44,69
+Albania,AL,2022,45-49,7
+Albania,AL,2022,50 and over,1
+Albania,AL,2022,unknown,136
+Albania,AL,2023,under 15,1
+Albania,AL,2023,15-19,7
+Albania,AL,2023,20-24,65
+Albania,AL,2023,25-29,148
+Albania,AL,2023,30-34,151
+Albania,AL,2023,35-39,137
+Albania,AL,2023,40-44,67
+Albania,AL,2023,45-49,2
+Albania,AL,2023,50 and over,0
+Albania,AL,2023,unknown,124
+Albania,AL,2024,under 15,0
+Albania,AL,2024,15-19,18
+Albania,AL,2024,20-24,89
+Albania,AL,2024,25-29,119
+Albania,AL,2024,30-34,162
+Albania,AL,2024,35-39,183
+Albania,AL,2024,40-44,81
+Albania,AL,2024,45-49,5
+Albania,AL,2024,50 and over,0
+Albania,AL,2024,unknown,28
+Belgium,BE,1998,under 15,58
+Belgium,BE,1998,15-19,1781
+Belgium,BE,1998,20-24,2854
+Belgium,BE,1998,25-29,2750
+Belgium,BE,1998,30-34,2324
+Belgium,BE,1998,35-39,1601
+Belgium,BE,1998,40-44,584
+Belgium,BE,1998,45-49,44
+Belgium,BE,1998,50 and over,2
+Belgium,BE,1998,unknown,1
+Belgium,BE,1999,under 15,33
+Belgium,BE,1999,15-19,1989
+Belgium,BE,1999,20-24,3118
+Belgium,BE,1999,25-29,2861
+Belgium,BE,1999,30-34,2387
+Belgium,BE,1999,35-39,1715
+Belgium,BE,1999,40-44,576
+Belgium,BE,1999,45-49,54
+Belgium,BE,1999,50 and over,1
+Belgium,BE,1999,unknown,0
+Belgium,BE,2000,under 15,46
+Belgium,BE,2000,15-19,2036
+Belgium,BE,2000,20-24,3421
+Belgium,BE,2000,25-29,3065
+Belgium,BE,2000,30-34,2661
+Belgium,BE,2000,35-39,1870
+Belgium,BE,2000,40-44,623
+Belgium,BE,2000,45-49,35
+Belgium,BE,2000,50 and over,1
+Belgium,BE,2000,unknown,4
+Belgium,BE,2001,under 15,75
+Belgium,BE,2001,15-19,2133
+Belgium,BE,2001,20-24,3761
+Belgium,BE,2001,25-29,3332
+Belgium,BE,2001,30-34,2822
+Belgium,BE,2001,35-39,1936
+Belgium,BE,2001,40-44,656
+Belgium,BE,2001,45-49,54
+Belgium,BE,2001,50 and over,0
+Belgium,BE,2001,unknown,6
+Belgium,BE,2002,under 15,63
+Belgium,BE,2002,15-19,2059
+Belgium,BE,2002,20-24,3692
+Belgium,BE,2002,25-29,3339
+Belgium,BE,2002,30-34,2904
+Belgium,BE,2002,35-39,1976
+Belgium,BE,2002,40-44,700
+Belgium,BE,2002,45-49,57
+Belgium,BE,2002,50 and over,0
+Belgium,BE,2002,unknown,1
+Belgium,BE,2003,under 15,65
+Belgium,BE,2003,15-19,2097
+Belgium,BE,2003,20-24,4032
+Belgium,BE,2003,25-29,3411
+Belgium,BE,2003,30-34,3001
+Belgium,BE,2003,35-39,2107
+Belgium,BE,2003,40-44,810
+Belgium,BE,2003,45-49,67
+Belgium,BE,2003,50 and over,1
+Belgium,BE,2003,unknown,4
+Belgium,BE,2004,under 15,88
+Belgium,BE,2004,15-19,2188
+Belgium,BE,2004,20-24,4002
+Belgium,BE,2004,25-29,3628
+Belgium,BE,2004,30-34,3131
+Belgium,BE,2004,35-39,2094
+Belgium,BE,2004,40-44,836
+Belgium,BE,2004,45-49,53
+Belgium,BE,2004,50 and over,1
+Belgium,BE,2004,unknown,3
+Belgium,BE,2005,under 15,84
+Belgium,BE,2005,15-19,2301
+Belgium,BE,2005,20-24,4139
+Belgium,BE,2005,25-29,3873
+Belgium,BE,2005,30-34,3093
+Belgium,BE,2005,35-39,2248
+Belgium,BE,2005,40-44,882
+Belgium,BE,2005,45-49,74
+Belgium,BE,2005,50 and over,0
+Belgium,BE,2005,unknown,2
+Belgium,BE,2007,under 15,107
+Belgium,BE,2007,15-19,2601
+Belgium,BE,2007,20-24,4423
+Belgium,BE,2007,25-29,4156
+Belgium,BE,2007,30-34,3369
+Belgium,BE,2007,35-39,2375
+Belgium,BE,2007,40-44,915
+Belgium,BE,2007,45-49,87
+Belgium,BE,2007,50 and over,0
+Belgium,BE,2007,unknown,0
+Belgium,BE,2008,under 15,104
+Belgium,BE,2008,15-19,2559
+Belgium,BE,2008,20-24,4561
+Belgium,BE,2008,25-29,4271
+Belgium,BE,2008,30-34,3374
+Belgium,BE,2008,35-39,2479
+Belgium,BE,2008,40-44,891
+Belgium,BE,2008,45-49,64
+Belgium,BE,2008,50 and over,1
+Belgium,BE,2008,unknown,0
+Belgium,BE,2009,under 15,79
+Belgium,BE,2009,15-19,2595
+Belgium,BE,2009,20-24,4808
+Belgium,BE,2009,25-29,4376
+Belgium,BE,2009,30-34,3612
+Belgium,BE,2009,35-39,2389
+Belgium,BE,2009,40-44,928
+Belgium,BE,2009,45-49,82
+Belgium,BE,2009,50 and over,1
+Belgium,BE,2009,unknown,0
+Belgium,BE,2010,under 15,96
+Belgium,BE,2010,15-19,2506
+Belgium,BE,2010,20-24,4812
+Belgium,BE,2010,25-29,4515
+Belgium,BE,2010,30-34,3651
+Belgium,BE,2010,35-39,2490
+Belgium,BE,2010,40-44,927
+Belgium,BE,2010,45-49,97
+Belgium,BE,2010,50 and over,1
+Belgium,BE,2010,unknown,0
+Belgium,BE,2011,under 15,87
+Belgium,BE,2011,15-19,2575
+Belgium,BE,2011,20-24,5027
+Belgium,BE,2011,25-29,4688
+Belgium,BE,2011,30-34,3745
+Belgium,BE,2011,35-39,2454
+Belgium,BE,2011,40-44,923
+Belgium,BE,2011,45-49,78
+Belgium,BE,2011,50 and over,1
+Belgium,BE,2011,unknown,0
+Bulgaria,BG,1995,under 15,287
+Bulgaria,BG,1995,15-19,10795
+Bulgaria,BG,1995,20-24,28247
+Bulgaria,BG,1995,25-29,25796
+Bulgaria,BG,1995,30-34,18396
+Bulgaria,BG,1995,35-39,9900
+Bulgaria,BG,1995,40-44,3404
+Bulgaria,BG,1995,45-49,256
+Bulgaria,BG,1995,50 and over,11
+Bulgaria,BG,1995,unknown,0
+Bulgaria,BG,1996,under 15,319
+Bulgaria,BG,1996,15-19,11089
+Bulgaria,BG,1996,20-24,27569
+Bulgaria,BG,1996,25-29,26362
+Bulgaria,BG,1996,30-34,18792
+Bulgaria,BG,1996,35-39,10587
+Bulgaria,BG,1996,40-44,3537
+Bulgaria,BG,1996,45-49,232
+Bulgaria,BG,1996,50 and over,3
+Bulgaria,BG,1996,unknown,0
+Bulgaria,BG,1999,under 15,199
+Bulgaria,BG,1999,15-19,7042
+Bulgaria,BG,1999,20-24,20995
+Bulgaria,BG,1999,25-29,19971
+Bulgaria,BG,1999,30-34,13250
+Bulgaria,BG,1999,35-39,8107
+Bulgaria,BG,1999,40-44,2642
+Bulgaria,BG,1999,45-49,165
+Bulgaria,BG,1999,50 and over,11
+Bulgaria,BG,1999,unknown,0
+Bulgaria,BG,2000,under 15,161
+Bulgaria,BG,2000,15-19,5941
+Bulgaria,BG,2000,20-24,16418
+Bulgaria,BG,2000,25-29,16930
+Bulgaria,BG,2000,30-34,12865
+Bulgaria,BG,2000,35-39,6583
+Bulgaria,BG,2000,40-44,2265
+Bulgaria,BG,2000,45-49,196
+Bulgaria,BG,2000,50 and over,19
+Bulgaria,BG,2000,unknown,0
+Bulgaria,BG,2001,under 15,156
+Bulgaria,BG,2001,15-19,4506
+Bulgaria,BG,2001,20-24,14052
+Bulgaria,BG,2001,25-29,14294
+Bulgaria,BG,2001,30-34,10786
+Bulgaria,BG,2001,35-39,5348
+Bulgaria,BG,2001,40-44,1825
+Bulgaria,BG,2001,45-49,188
+Bulgaria,BG,2001,50 and over,10
+Bulgaria,BG,2001,unknown,0
+Bulgaria,BG,2002,under 15,180
+Bulgaria,BG,2002,15-19,4792
+Bulgaria,BG,2002,20-24,13205
+Bulgaria,BG,2002,25-29,13840
+Bulgaria,BG,2002,30-34,10706
+Bulgaria,BG,2002,35-39,6100
+Bulgaria,BG,2002,40-44,1788
+Bulgaria,BG,2002,45-49,202
+Bulgaria,BG,2002,50 and over,11
+Bulgaria,BG,2002,unknown,0
+Bulgaria,BG,2003,under 15,159
+Bulgaria,BG,2003,15-19,4686
+Bulgaria,BG,2003,20-24,12278
+Bulgaria,BG,2003,25-29,13250
+Bulgaria,BG,2003,30-34,9868
+Bulgaria,BG,2003,35-39,5790
+Bulgaria,BG,2003,40-44,1839
+Bulgaria,BG,2003,45-49,153
+Bulgaria,BG,2003,50 and over,12
+Bulgaria,BG,2003,unknown,0
+Bulgaria,BG,2004,under 15,156
+Bulgaria,BG,2004,15-19,4124
+Bulgaria,BG,2004,20-24,11759
+Bulgaria,BG,2004,25-29,13434
+Bulgaria,BG,2004,30-34,9515
+Bulgaria,BG,2004,35-39,6126
+Bulgaria,BG,2004,40-44,1865
+Bulgaria,BG,2004,45-49,235
+Bulgaria,BG,2004,50 and over,9
+Bulgaria,BG,2004,unknown,0
+Bulgaria,BG,2005,under 15,211
+Bulgaria,BG,2005,15-19,3679
+Bulgaria,BG,2005,20-24,10660
+Bulgaria,BG,2005,25-29,11518
+Bulgaria,BG,2005,30-34,8805
+Bulgaria,BG,2005,35-39,5350
+Bulgaria,BG,2005,40-44,1499
+Bulgaria,BG,2005,45-49,71
+Bulgaria,BG,2005,50 and over,2
+Bulgaria,BG,2005,unknown,0
+Bulgaria,BG,2006,under 15,166
+Bulgaria,BG,2006,15-19,3490
+Bulgaria,BG,2006,20-24,8775
+Bulgaria,BG,2006,25-29,10431
+Bulgaria,BG,2006,30-34,8015
+Bulgaria,BG,2006,35-39,4976
+Bulgaria,BG,2006,40-44,1326
+Bulgaria,BG,2006,45-49,92
+Bulgaria,BG,2006,50 and over,1
+Bulgaria,BG,2006,unknown,0
+Bulgaria,BG,2007,under 15,176
+Bulgaria,BG,2007,15-19,3536
+Bulgaria,BG,2007,20-24,9026
+Bulgaria,BG,2007,25-29,9897
+Bulgaria,BG,2007,30-34,8414
+Bulgaria,BG,2007,35-39,4888
+Bulgaria,BG,2007,40-44,1543
+Bulgaria,BG,2007,45-49,109
+Bulgaria,BG,2007,50 and over,5
+Bulgaria,BG,2007,unknown,0
+Bulgaria,BG,2008,under 15,214
+Bulgaria,BG,2008,15-19,3687
+Bulgaria,BG,2008,20-24,8263
+Bulgaria,BG,2008,25-29,9185
+Bulgaria,BG,2008,30-34,8543
+Bulgaria,BG,2008,35-39,5106
+Bulgaria,BG,2008,40-44,1509
+Bulgaria,BG,2008,45-49,84
+Bulgaria,BG,2008,50 and over,2
+Bulgaria,BG,2008,unknown,0
+Bulgaria,BG,2009,under 15,166
+Bulgaria,BG,2009,15-19,3248
+Bulgaria,BG,2009,20-24,7169
+Bulgaria,BG,2009,25-29,8437
+Bulgaria,BG,2009,30-34,7982
+Bulgaria,BG,2009,35-39,5114
+Bulgaria,BG,2009,40-44,1523
+Bulgaria,BG,2009,45-49,94
+Bulgaria,BG,2009,50 and over,0
+Bulgaria,BG,2009,unknown,0
+Bulgaria,BG,2010,under 15,119
+Bulgaria,BG,2010,15-19,2939
+Bulgaria,BG,2010,20-24,6506
+Bulgaria,BG,2010,25-29,8076
+Bulgaria,BG,2010,30-34,7451
+Bulgaria,BG,2010,35-39,4948
+Bulgaria,BG,2010,40-44,1389
+Bulgaria,BG,2010,45-49,112
+Bulgaria,BG,2010,50 and over,8
+Bulgaria,BG,2010,unknown,0
+Bulgaria,BG,2011,under 15,182
+Bulgaria,BG,2011,15-19,3087
+Bulgaria,BG,2011,20-24,6635
+Bulgaria,BG,2011,25-29,7782
+Bulgaria,BG,2011,30-34,7410
+Bulgaria,BG,2011,35-39,5112
+Bulgaria,BG,2011,40-44,1388
+Bulgaria,BG,2011,45-49,118
+Bulgaria,BG,2011,50 and over,2
+Bulgaria,BG,2011,unknown,0
+Bulgaria,BG,2012,under 15,111
+Bulgaria,BG,2012,15-19,2633
+Bulgaria,BG,2012,20-24,6135
+Bulgaria,BG,2012,25-29,7251
+Bulgaria,BG,2012,30-34,7245
+Bulgaria,BG,2012,35-39,5027
+Bulgaria,BG,2012,40-44,1464
+Bulgaria,BG,2012,45-49,114
+Bulgaria,BG,2012,50 and over,12
+Bulgaria,BG,2012,unknown,0
+Bulgaria,BG,2013,under 15,137
+Bulgaria,BG,2013,15-19,2453
+Bulgaria,BG,2013,20-24,5977
+Bulgaria,BG,2013,25-29,7234
+Bulgaria,BG,2013,30-34,6760
+Bulgaria,BG,2013,35-39,5275
+Bulgaria,BG,2013,40-44,1531
+Bulgaria,BG,2013,45-49,134
+Bulgaria,BG,2013,50 and over,4
+Bulgaria,BG,2013,unknown,0
+Bulgaria,BG,2014,under 15,130
+Bulgaria,BG,2014,15-19,2410
+Bulgaria,BG,2014,20-24,5551
+Bulgaria,BG,2014,25-29,7382
+Bulgaria,BG,2014,30-34,6228
+Bulgaria,BG,2014,35-39,4885
+Bulgaria,BG,2014,40-44,1389
+Bulgaria,BG,2014,45-49,165
+Bulgaria,BG,2014,50 and over,5
+Bulgaria,BG,2014,unknown,0
+Bulgaria,BG,2015,under 15,118
+Bulgaria,BG,2015,15-19,2216
+Bulgaria,BG,2015,20-24,5523
+Bulgaria,BG,2015,25-29,6934
+Bulgaria,BG,2015,30-34,6157
+Bulgaria,BG,2015,35-39,4986
+Bulgaria,BG,2015,40-44,1692
+Bulgaria,BG,2015,45-49,151
+Bulgaria,BG,2015,50 and over,5
+Bulgaria,BG,2015,unknown,0
+Bulgaria,BG,2016,under 15,98
+Bulgaria,BG,2016,15-19,2110
+Bulgaria,BG,2016,20-24,4821
+Bulgaria,BG,2016,25-29,6877
+Bulgaria,BG,2016,30-34,6167
+Bulgaria,BG,2016,35-39,4616
+Bulgaria,BG,2016,40-44,1588
+Bulgaria,BG,2016,45-49,112
+Bulgaria,BG,2016,50 and over,23
+Bulgaria,BG,2016,unknown,0
+Bulgaria,BG,2017,under 15,115
+Bulgaria,BG,2017,15-19,2057
+Bulgaria,BG,2017,20-24,4589
+Bulgaria,BG,2017,25-29,6119
+Bulgaria,BG,2017,30-34,5640
+Bulgaria,BG,2017,35-39,4229
+Bulgaria,BG,2017,40-44,1431
+Bulgaria,BG,2017,45-49,99
+Bulgaria,BG,2017,50 and over,8
+Bulgaria,BG,2017,unknown,0
+Bulgaria,BG,2018,under 15,117
+Bulgaria,BG,2018,15-19,2003
+Bulgaria,BG,2018,20-24,4069
+Bulgaria,BG,2018,25-29,5710
+Bulgaria,BG,2018,30-34,5632
+Bulgaria,BG,2018,35-39,4173
+Bulgaria,BG,2018,40-44,1550
+Bulgaria,BG,2018,45-49,176
+Bulgaria,BG,2018,50 and over,7
+Bulgaria,BG,2018,unknown,0
+Bulgaria,BG,2019,under 15,127
+Bulgaria,BG,2019,15-19,1891
+Bulgaria,BG,2019,20-24,3556
+Bulgaria,BG,2019,25-29,5234
+Bulgaria,BG,2019,30-34,5571
+Bulgaria,BG,2019,35-39,3971
+Bulgaria,BG,2019,40-44,1371
+Bulgaria,BG,2019,45-49,132
+Bulgaria,BG,2019,50 and over,11
+Bulgaria,BG,2020,under 15,103
+Bulgaria,BG,2020,15-19,1550
+Bulgaria,BG,2020,20-24,3311
+Bulgaria,BG,2020,25-29,4515
+Bulgaria,BG,2020,30-34,4879
+Bulgaria,BG,2020,35-39,3476
+Bulgaria,BG,2020,40-44,1368
+Bulgaria,BG,2020,45-49,115
+Bulgaria,BG,2020,50 and over,11
+Bulgaria,BG,2020,unknown,0
+Bulgaria,BG,2021,under 15,100
+Bulgaria,BG,2021,15-19,1545
+Bulgaria,BG,2021,20-24,3299
+Bulgaria,BG,2021,25-29,4371
+Bulgaria,BG,2021,30-34,5124
+Bulgaria,BG,2021,35-39,3479
+Bulgaria,BG,2021,40-44,1273
+Bulgaria,BG,2021,45-49,150
+Bulgaria,BG,2021,50 and over,12
+Bulgaria,BG,2021,unknown,0
+Croatia,HR,1997,under 15,0
+Croatia,HR,1997,15-19,592
+Croatia,HR,1997,20-24,1729
+Croatia,HR,1997,25-29,1950
+Croatia,HR,1997,30-34,2388
+Croatia,HR,1997,35-39,2185
+Croatia,HR,1997,40-44,1122
+Croatia,HR,1997,unknown,70
+Croatia,HR,1998,under 15,0
+Croatia,HR,1998,15-19,534
+Croatia,HR,1998,20-24,1501
+Croatia,HR,1998,25-29,1754
+Croatia,HR,1998,30-34,2061
+Croatia,HR,1998,35-39,1977
+Croatia,HR,1998,40-44,1010
+Croatia,HR,1998,unknown,70
+Croatia,HR,1999,under 15,1
+Croatia,HR,1999,15-19,450
+Croatia,HR,1999,20-24,1286
+Croatia,HR,1999,25-29,1583
+Croatia,HR,1999,30-34,1847
+Croatia,HR,1999,35-39,1764
+Croatia,HR,1999,40-44,955
+Croatia,HR,1999,45-49,0
+Croatia,HR,1999,50 and over,0
+Croatia,HR,1999,unknown,178
+Croatia,HR,2000,under 15,4
+Croatia,HR,2000,15-19,422
+Croatia,HR,2000,20-24,2628
+Croatia,HR,2000,30-34,3312
+Croatia,HR,2000,40-44,916
+Croatia,HR,2000,unknown,252
+Croatia,HR,2001,under 15,6
+Croatia,HR,2001,15-19,447
+Croatia,HR,2001,20-24,1123
+Croatia,HR,2001,25-29,1297
+Croatia,HR,2001,30-34,1470
+Croatia,HR,2001,35-39,1447
+Croatia,HR,2001,40-44,617
+Croatia,HR,2001,45-49,68
+Croatia,HR,2001,50 and over,0
+Croatia,HR,2001,unknown,99
+Croatia,HR,2002,under 15,7
+Croatia,HR,2002,15-19,475
+Croatia,HR,2002,20-24,967
+Croatia,HR,2002,25-29,1235
+Croatia,HR,2002,30-34,1335
+Croatia,HR,2002,35-39,1408
+Croatia,HR,2002,40-44,634
+Croatia,HR,2002,45-49,50
+Croatia,HR,2002,50 and over,3
+Croatia,HR,2002,unknown,77
+Croatia,HR,2003,under 15,1
+Croatia,HR,2003,15-19,493
+Croatia,HR,2003,20-24,1021
+Croatia,HR,2003,25-29,1136
+Croatia,HR,2003,30-34,1255
+Croatia,HR,2003,35-39,1273
+Croatia,HR,2003,40-44,569
+Croatia,HR,2003,45-49,32
+Croatia,HR,2003,50 and over,2
+Croatia,HR,2003,unknown,141
+Croatia,HR,2004,under 15,1
+Croatia,HR,2004,15-19,392
+Croatia,HR,2004,20-24,860
+Croatia,HR,2004,25-29,956
+Croatia,HR,2004,30-34,1128
+Croatia,HR,2004,35-39,1091
+Croatia,HR,2004,40-44,498
+Croatia,HR,2004,45-49,44
+Croatia,HR,2004,unknown,262
+Croatia,HR,2005,under 15,5
+Croatia,HR,2005,15-19,350
+Croatia,HR,2005,20-24,1687
+Croatia,HR,2005,30-34,1901
+Croatia,HR,2005,40-44,475
+Croatia,HR,2005,unknown,145
+Croatia,HR,2006,under 15,3
+Croatia,HR,2006,15-19,411
+Croatia,HR,2006,20-24,858
+Croatia,HR,2006,25-29,912
+Croatia,HR,2006,30-34,1002
+Croatia,HR,2006,35-39,922
+Croatia,HR,2006,40-44,440
+Croatia,HR,2006,45-49,39
+Croatia,HR,2006,50 and over,2
+Croatia,HR,2006,unknown,144
+Croatia,HR,2007,under 15,11
+Croatia,HR,2007,15-19,412
+Croatia,HR,2007,20-24,826
+Croatia,HR,2007,25-29,897
+Croatia,HR,2007,30-34,949
+Croatia,HR,2007,35-39,926
+Croatia,HR,2007,40-44,449
+Croatia,HR,2007,45-49,56
+Croatia,HR,2007,50 and over,0
+Croatia,HR,2007,unknown,47
+Croatia,HR,2008,under 15,5
+Croatia,HR,2008,15-19,353
+Croatia,HR,2008,20-24,838
+Croatia,HR,2008,25-29,962
+Croatia,HR,2008,30-34,902
+Croatia,HR,2008,35-39,887
+Croatia,HR,2008,40-44,437
+Croatia,HR,2008,45-49,47
+Croatia,HR,2008,50 and over,0
+Croatia,HR,2008,unknown,66
+Croatia,HR,2009,under 15,6
+Croatia,HR,2009,15-19,372
+Croatia,HR,2009,20-24,785
+Croatia,HR,2009,25-29,839
+Croatia,HR,2009,30-34,923
+Croatia,HR,2009,35-39,898
+Croatia,HR,2009,40-44,394
+Croatia,HR,2009,45-49,31
+Croatia,HR,2009,50 and over,2
+Croatia,HR,2009,unknown,200
+Croatia,HR,2010,under 15,4
+Croatia,HR,2010,15-19,317
+Croatia,HR,2010,20-24,598
+Croatia,HR,2010,25-29,752
+Croatia,HR,2010,30-34,886
+Croatia,HR,2010,35-39,771
+Croatia,HR,2010,40-44,368
+Croatia,HR,2010,45-49,34
+Croatia,HR,2010,50 and over,2
+Croatia,HR,2010,unknown,42
+Croatia,HR,2011,under 15,4
+Croatia,HR,2011,15-19,342
+Croatia,HR,2011,20-24,724
+Croatia,HR,2011,25-29,855
+Croatia,HR,2011,30-34,1018
+Croatia,HR,2011,35-39,940
+Croatia,HR,2011,40-44,408
+Croatia,HR,2011,45-49,29
+Croatia,HR,2011,50 and over,3
+Croatia,HR,2011,unknown,24
+Croatia,HR,2012,under 15,6
+Croatia,HR,2012,15-19,291
+Croatia,HR,2012,20-24,616
+Croatia,HR,2012,25-29,777
+Croatia,HR,2012,30-34,841
+Croatia,HR,2012,35-39,696
+Croatia,HR,2012,40-44,307
+Croatia,HR,2012,45-49,26
+Croatia,HR,2012,50 and over,1
+Croatia,HR,2012,unknown,10
+Croatia,HR,2013,under 15,1
+Croatia,HR,2013,15-19,220
+Croatia,HR,2013,20-24,500
+Croatia,HR,2013,25-29,658
+Croatia,HR,2013,30-34,736
+Croatia,HR,2013,35-39,685
+Croatia,HR,2013,40-44,309
+Croatia,HR,2013,45-49,25
+Croatia,HR,2013,50 and over,0
+Croatia,HR,2013,unknown,27
+Croatia,HR,2014,under 15,1
+Croatia,HR,2014,15-19,217
+Croatia,HR,2014,20-24,464
+Croatia,HR,2014,25-29,606
+Croatia,HR,2014,30-34,760
+Croatia,HR,2014,35-39,693
+Croatia,HR,2014,40-44,252
+Croatia,HR,2014,45-49,16
+Croatia,HR,2014,50 and over,2
+Croatia,HR,2014,unknown,9
+Croatia,HR,2015,under 15,2
+Croatia,HR,2015,15-19,224
+Croatia,HR,2015,20-24,525
+Croatia,HR,2015,25-29,577
+Croatia,HR,2015,30-34,695
+Croatia,HR,2015,35-39,671
+Croatia,HR,2015,40-44,282
+Croatia,HR,2015,45-49,26
+Croatia,HR,2015,50 and over,0
+Croatia,HR,2015,unknown,0
+Croatia,HR,2016,under 15,0
+Croatia,HR,2016,15-19,180
+Croatia,HR,2016,20-24,365
+Croatia,HR,2016,25-29,496
+Croatia,HR,2016,30-34,628
+Croatia,HR,2016,35-39,571
+Croatia,HR,2016,40-44,258
+Croatia,HR,2016,45-49,19
+Croatia,HR,2016,50 and over,1
+Croatia,HR,2016,unknown,2
+Croatia,HR,2017,under 15,2
+Croatia,HR,2017,15-19,155
+Croatia,HR,2017,20-24,420
+Croatia,HR,2017,25-29,458
+Croatia,HR,2017,30-34,602
+Croatia,HR,2017,35-39,550
+Croatia,HR,2017,40-44,219
+Croatia,HR,2017,45-49,8
+Croatia,HR,2017,50 and over,2
+Croatia,HR,2017,unknown,0
+Croatia,HR,2018,under 15,4
+Croatia,HR,2018,15-19,160
+Croatia,HR,2018,20-24,434
+Croatia,HR,2018,25-29,503
+Croatia,HR,2018,30-34,603
+Croatia,HR,2018,35-39,589
+Croatia,HR,2018,40-44,249
+Croatia,HR,2018,45-49,15
+Croatia,HR,2018,50 and over,1
+Croatia,HR,2018,unknown,0
+Croatia,HR,2019,under 15,5
+Croatia,HR,2019,15-19,163
+Croatia,HR,2019,20-24,485
+Croatia,HR,2019,25-29,512
+Croatia,HR,2019,30-34,615
+Croatia,HR,2019,35-39,606
+Croatia,HR,2019,40-44,298
+Croatia,HR,2019,45-49,19
+Croatia,HR,2019,50 and over,0
+Croatia,HR,2019,unknown,0
+Croatia,HR,2020,under 15,0
+Croatia,HR,2020,15-19,149
+Croatia,HR,2020,20-24,424
+Croatia,HR,2020,25-29,511
+Croatia,HR,2020,30-34,600
+Croatia,HR,2020,35-39,627
+Croatia,HR,2020,40-44,257
+Croatia,HR,2020,45-49,25
+Croatia,HR,2020,50 and over,1
+Croatia,HR,2020,unknown,0
+Croatia,HR,2021,under 15,1
+Croatia,HR,2021,15-19,137
+Croatia,HR,2021,20-24,461
+Croatia,HR,2021,25-29,578
+Croatia,HR,2021,30-34,556
+Croatia,HR,2021,35-39,641
+Croatia,HR,2021,40-44,274
+Croatia,HR,2021,45-49,23
+Croatia,HR,2021,50 and over,0
+Croatia,HR,2021,unknown,0
+Croatia,HR,2022,under 15,2
+Croatia,HR,2022,15-19,184
+Croatia,HR,2022,20-24,486
+Croatia,HR,2022,25-29,648
+Croatia,HR,2022,30-34,674
+Croatia,HR,2022,35-39,678
+Croatia,HR,2022,40-44,331
+Croatia,HR,2022,45-49,35
+Croatia,HR,2022,50 and over,0
+Croatia,HR,2022,unknown,0
+Croatia,HR,2023,under 15,2
+Croatia,HR,2023,15-19,203
+Croatia,HR,2023,20-24,504
+Croatia,HR,2023,25-29,657
+Croatia,HR,2023,30-34,690
+Croatia,HR,2023,35-39,645
+Croatia,HR,2023,40-44,293
+Croatia,HR,2023,45-49,21
+Croatia,HR,2023,50 and over,0
+Croatia,HR,2023,unknown,0
+Croatia,HR,2024,under 15,3
+Croatia,HR,2024,15-19,177
+Croatia,HR,2024,20-24,473
+Croatia,HR,2024,25-29,650
+Croatia,HR,2024,30-34,613
+Croatia,HR,2024,35-39,603
+Croatia,HR,2024,40-44,288
+Croatia,HR,2024,45-49,20
+Croatia,HR,2024,50 and over,1
+Croatia,HR,2024,unknown,0
+Czechia,CZ,1995,under 15,41
+Czechia,CZ,1995,15-19,5266
+Czechia,CZ,1995,20-24,11887
+Czechia,CZ,1995,25-29,11224
+Czechia,CZ,1995,30-34,10089
+Czechia,CZ,1995,35-39,7119
+Czechia,CZ,1995,40-44,3555
+Czechia,CZ,1995,45-49,341
+Czechia,CZ,1995,50 and over,9
+Czechia,CZ,1995,unknown,0
+Czechia,CZ,1996,under 15,33
+Czechia,CZ,1996,15-19,5059
+Czechia,CZ,1996,20-24,11859
+Czechia,CZ,1996,25-29,10974
+Czechia,CZ,1996,30-34,9884
+Czechia,CZ,1996,35-39,6418
+Czechia,CZ,1996,40-44,3508
+Czechia,CZ,1996,45-49,329
+Czechia,CZ,1996,50 and over,22
+Czechia,CZ,1996,unknown,0
+Czechia,CZ,1997,under 15,29
+Czechia,CZ,1997,15-19,4330
+Czechia,CZ,1997,20-24,11135
+Czechia,CZ,1997,25-29,10460
+Czechia,CZ,1997,30-34,9407
+Czechia,CZ,1997,35-39,6132
+Czechia,CZ,1997,40-44,3172
+Czechia,CZ,1997,45-49,344
+Czechia,CZ,1997,50 and over,13
+Czechia,CZ,1997,unknown,0
+Czechia,CZ,1998,under 15,39
+Czechia,CZ,1998,15-19,4259
+Czechia,CZ,1998,20-24,10242
+Czechia,CZ,1998,25-29,10273
+Czechia,CZ,1998,30-34,8902
+Czechia,CZ,1998,35-39,5791
+Czechia,CZ,1998,40-44,3095
+Czechia,CZ,1998,45-49,353
+Czechia,CZ,1998,50 and over,5
+Czechia,CZ,1998,unknown,0
+Czechia,CZ,1999,under 15,35
+Czechia,CZ,1999,15-19,3595
+Czechia,CZ,1999,20-24,9103
+Czechia,CZ,1999,25-29,9718
+Czechia,CZ,1999,30-34,8047
+Czechia,CZ,1999,35-39,5783
+Czechia,CZ,1999,40-44,2794
+Czechia,CZ,1999,45-49,299
+Czechia,CZ,1999,50 and over,8
+Czechia,CZ,1999,unknown,0
+Czechia,CZ,2000,under 15,26
+Czechia,CZ,2000,15-19,2990
+Czechia,CZ,2000,20-24,7592
+Czechia,CZ,2000,25-29,8705
+Czechia,CZ,2000,30-34,7254
+Czechia,CZ,2000,35-39,5382
+Czechia,CZ,2000,40-44,2395
+Czechia,CZ,2000,45-49,277
+Czechia,CZ,2000,50 and over,2
+Czechia,CZ,2000,unknown,0
+Czechia,CZ,2001,under 15,18
+Czechia,CZ,2001,15-19,2818
+Czechia,CZ,2001,20-24,6806
+Czechia,CZ,2001,25-29,8544
+Czechia,CZ,2001,30-34,6787
+Czechia,CZ,2001,35-39,5121
+Czechia,CZ,2001,40-44,2155
+Czechia,CZ,2001,45-49,274
+Czechia,CZ,2001,50 and over,5
+Czechia,CZ,2001,unknown,0
+Czechia,CZ,2002,under 15,33
+Czechia,CZ,2002,15-19,2782
+Czechia,CZ,2002,20-24,6420
+Czechia,CZ,2002,25-29,7989
+Czechia,CZ,2002,30-34,6663
+Czechia,CZ,2002,35-39,4996
+Czechia,CZ,2002,40-44,2006
+Czechia,CZ,2002,45-49,247
+Czechia,CZ,2002,50 and over,6
+Czechia,CZ,2002,unknown,0
+Czechia,CZ,2003,under 15,43
+Czechia,CZ,2003,15-19,2640
+Czechia,CZ,2003,20-24,5712
+Czechia,CZ,2003,25-29,7498
+Czechia,CZ,2003,30-34,6509
+Czechia,CZ,2003,35-39,4675
+Czechia,CZ,2003,40-44,1993
+Czechia,CZ,2003,45-49,223
+Czechia,CZ,2003,50 and over,5
+Czechia,CZ,2003,unknown,0
+Czechia,CZ,2004,under 15,30
+Czechia,CZ,2004,15-19,2417
+Czechia,CZ,2004,20-24,5241
+Czechia,CZ,2004,25-29,6768
+Czechia,CZ,2004,30-34,6469
+Czechia,CZ,2004,35-39,4462
+Czechia,CZ,2004,40-44,1975
+Czechia,CZ,2004,45-49,204
+Czechia,CZ,2004,50 and over,8
+Czechia,CZ,2004,unknown,0
+Czechia,CZ,2005,under 15,45
+Czechia,CZ,2005,15-19,2405
+Czechia,CZ,2005,20-24,4891
+Czechia,CZ,2005,25-29,6218
+Czechia,CZ,2005,30-34,6505
+Czechia,CZ,2005,35-39,4293
+Czechia,CZ,2005,40-44,1911
+Czechia,CZ,2005,45-49,177
+Czechia,CZ,2005,50 and over,8
+Czechia,CZ,2005,unknown,0
+Czechia,CZ,2006,under 15,46
+Czechia,CZ,2006,15-19,2269
+Czechia,CZ,2006,20-24,4637
+Czechia,CZ,2006,25-29,5667
+Czechia,CZ,2006,30-34,6312
+Czechia,CZ,2006,35-39,4302
+Czechia,CZ,2006,40-44,1939
+Czechia,CZ,2006,45-49,177
+Czechia,CZ,2006,50 and over,3
+Czechia,CZ,2006,unknown,0
+Czechia,CZ,2007,under 15,35
+Czechia,CZ,2007,15-19,2355
+Czechia,CZ,2007,20-24,4691
+Czechia,CZ,2007,25-29,5445
+Czechia,CZ,2007,30-34,6501
+Czechia,CZ,2007,35-39,4345
+Czechia,CZ,2007,40-44,1865
+Czechia,CZ,2007,45-49,173
+Czechia,CZ,2007,50 and over,4
+Czechia,CZ,2007,unknown,0
+Czechia,CZ,2008,under 15,54
+Czechia,CZ,2008,15-19,2415
+Czechia,CZ,2008,20-24,4790
+Czechia,CZ,2008,25-29,5307
+Czechia,CZ,2008,30-34,6540
+Czechia,CZ,2008,35-39,4644
+Czechia,CZ,2008,40-44,1834
+Czechia,CZ,2008,45-49,173
+Czechia,CZ,2008,50 and over,3
+Czechia,CZ,2008,unknown,0
+Czechia,CZ,2009,under 15,45
+Czechia,CZ,2009,15-19,2237
+Czechia,CZ,2009,20-24,4413
+Czechia,CZ,2009,25-29,4937
+Czechia,CZ,2009,30-34,6198
+Czechia,CZ,2009,35-39,4770
+Czechia,CZ,2009,40-44,1837
+Czechia,CZ,2009,45-49,192
+Czechia,CZ,2009,50 and over,7
+Czechia,CZ,2009,unknown,0
+Czechia,CZ,2010,under 15,39
+Czechia,CZ,2010,15-19,2002
+Czechia,CZ,2010,20-24,4287
+Czechia,CZ,2010,25-29,4765
+Czechia,CZ,2010,30-34,5833
+Czechia,CZ,2010,35-39,5066
+Czechia,CZ,2010,40-44,1813
+Czechia,CZ,2010,45-49,190
+Czechia,CZ,2010,50 and over,3
+Czechia,CZ,2010,unknown,0
+Czechia,CZ,2011,under 15,28
+Czechia,CZ,2011,15-19,1913
+Czechia,CZ,2011,20-24,4388
+Czechia,CZ,2011,25-29,4750
+Czechia,CZ,2011,30-34,5733
+Czechia,CZ,2011,35-39,5153
+Czechia,CZ,2011,40-44,1909
+Czechia,CZ,2011,45-49,179
+Czechia,CZ,2011,50 and over,2
+Czechia,CZ,2011,unknown,0
+Czechia,CZ,2012,under 15,31
+Czechia,CZ,2012,15-19,1703
+Czechia,CZ,2012,20-24,4213
+Czechia,CZ,2012,25-29,4608
+Czechia,CZ,2012,30-34,5359
+Czechia,CZ,2012,35-39,5071
+Czechia,CZ,2012,40-44,1857
+Czechia,CZ,2012,45-49,187
+Czechia,CZ,2012,50 and over,3
+Czechia,CZ,2012,unknown,0
+Czechia,CZ,2013,under 15,38
+Czechia,CZ,2013,15-19,1696
+Czechia,CZ,2013,20-24,4111
+Czechia,CZ,2013,25-29,4642
+Czechia,CZ,2013,30-34,5023
+Czechia,CZ,2013,35-39,5122
+Czechia,CZ,2013,40-44,1917
+Czechia,CZ,2013,45-49,162
+Czechia,CZ,2013,50 and over,3
+Czechia,CZ,2013,unknown,0
+Czechia,CZ,2014,under 15,34
+Czechia,CZ,2014,15-19,1472
+Czechia,CZ,2014,20-24,3852
+Czechia,CZ,2014,25-29,4424
+Czechia,CZ,2014,30-34,4825
+Czechia,CZ,2014,35-39,4937
+Czechia,CZ,2014,40-44,2184
+Czechia,CZ,2014,45-49,162
+Czechia,CZ,2014,50 and over,3
+Czechia,CZ,2014,unknown,0
+Czechia,CZ,2015,under 15,26
+Czechia,CZ,2015,15-19,1345
+Czechia,CZ,2015,20-24,3599
+Czechia,CZ,2015,25-29,4119
+Czechia,CZ,2015,30-34,4457
+Czechia,CZ,2015,35-39,4477
+Czechia,CZ,2015,40-44,2202
+Czechia,CZ,2015,45-49,175
+Czechia,CZ,2015,50 and over,3
+Czechia,CZ,2015,unknown,0
+Czechia,CZ,2016,under 15,34
+Czechia,CZ,2016,15-19,1266
+Czechia,CZ,2016,20-24,3375
+Czechia,CZ,2016,25-29,4327
+Czechia,CZ,2016,30-34,4455
+Czechia,CZ,2016,35-39,4430
+Czechia,CZ,2016,40-44,2350
+Czechia,CZ,2016,45-49,168
+Czechia,CZ,2016,50 and over,1
+Czechia,CZ,2016,unknown,0
+Czechia,CZ,2017,under 15,34
+Czechia,CZ,2017,15-19,1222
+Czechia,CZ,2017,20-24,3298
+Czechia,CZ,2017,25-29,4240
+Czechia,CZ,2017,30-34,4137
+Czechia,CZ,2017,35-39,4006
+Czechia,CZ,2017,40-44,2265
+Czechia,CZ,2017,45-49,207
+Czechia,CZ,2017,50 and over,6
+Czechia,CZ,2017,unknown,0
+Czechia,CZ,2018,under 15,34
+Czechia,CZ,2018,15-19,1091
+Czechia,CZ,2018,20-24,3013
+Czechia,CZ,2018,25-29,3995
+Czechia,CZ,2018,30-34,4135
+Czechia,CZ,2018,35-39,3794
+Czechia,CZ,2018,40-44,2038
+Czechia,CZ,2018,45-49,191
+Czechia,CZ,2018,50 and over,7
+Czechia,CZ,2018,unknown,0
+Czechia,CZ,2019,under 15,25
+Czechia,CZ,2019,15-19,1069
+Czechia,CZ,2019,20-24,2832
+Czechia,CZ,2019,25-29,3991
+Czechia,CZ,2019,30-34,4051
+Czechia,CZ,2019,35-39,3606
+Czechia,CZ,2019,40-44,1948
+Czechia,CZ,2019,45-49,233
+Czechia,CZ,2019,50 and over,2
+Czechia,CZ,2019,unknown,0
+Czechia,CZ,2020,under 15,26
+Czechia,CZ,2020,15-19,981
+Czechia,CZ,2020,20-24,2565
+Czechia,CZ,2020,25-29,3855
+Czechia,CZ,2020,30-34,3949
+Czechia,CZ,2020,35-39,3410
+Czechia,CZ,2020,40-44,1867
+Czechia,CZ,2020,45-49,229
+Czechia,CZ,2020,50 and over,4
+Czechia,CZ,2020,unknown,0
+Czechia,CZ,2022,under 15,24
+Czechia,CZ,2022,15-19,910
+Czechia,CZ,2022,20-24,2654
+Czechia,CZ,2022,25-29,3416
+Czechia,CZ,2022,30-34,4267
+Czechia,CZ,2022,35-39,3361
+Czechia,CZ,2022,40-44,1609
+Czechia,CZ,2022,45-49,193
+Czechia,CZ,2022,50 and over,4
+Czechia,CZ,2022,unknown,0
+Czechia,CZ,2024,under 15,26
+Czechia,CZ,2024,15-19,926
+Czechia,CZ,2024,20-24,2341
+Czechia,CZ,2024,25-29,3027
+Czechia,CZ,2024,30-34,3881
+Czechia,CZ,2024,35-39,3221
+Czechia,CZ,2024,40-44,1460
+Czechia,CZ,2024,45-49,162
+Czechia,CZ,2024,50 and over,7
+Czechia,CZ,2024,unknown,1
+Denmark,DK,1992,under 15,55
+Denmark,DK,1992,15-19,2715
+Denmark,DK,1992,20-24,4774
+Denmark,DK,1992,25-29,4749
+Denmark,DK,1992,30-34,3381
+Denmark,DK,1992,35-39,2158
+Denmark,DK,1992,40-44,886
+Denmark,DK,1992,45-49,115
+Denmark,DK,1992,unknown,0
+Denmark,DK,1994,15-19,2467
+Denmark,DK,1994,20-24,4275
+Denmark,DK,1994,25-29,4286
+Denmark,DK,1994,30-34,3481
+Denmark,DK,1994,35-39,2109
+Denmark,DK,1994,40-44,873
+Denmark,DK,1994,45-49,107
+Denmark,DK,1994,unknown,0
+Denmark,DK,1995,15-19,2328
+Denmark,DK,1995,20-24,4146
+Denmark,DK,1995,25-29,4211
+Denmark,DK,1995,30-34,3768
+Denmark,DK,1995,35-39,2292
+Denmark,DK,1995,40-44,868
+Denmark,DK,1995,45-49,107
+Denmark,DK,1995,unknown,0
+Denmark,DK,1996,under 15,58
+Denmark,DK,1996,15-19,2281
+Denmark,DK,1996,20-24,4234
+Denmark,DK,1996,25-29,4091
+Denmark,DK,1996,30-34,3988
+Denmark,DK,1996,35-39,2444
+Denmark,DK,1996,40-44,927
+Denmark,DK,1996,45-49,112
+Denmark,DK,1996,unknown,0
+Denmark,DK,1997,15-19,2199
+Denmark,DK,1997,20-24,3942
+Denmark,DK,1997,25-29,3862
+Denmark,DK,1997,30-34,3854
+Denmark,DK,1997,35-39,2382
+Denmark,DK,1997,40-44,827
+Denmark,DK,1997,45-49,86
+Denmark,DK,1997,unknown,0
+Denmark,DK,1998,15-19,2081
+Denmark,DK,1998,20-24,3605
+Denmark,DK,1998,25-29,3755
+Denmark,DK,1998,30-34,3746
+Denmark,DK,1998,35-39,2403
+Denmark,DK,1998,40-44,910
+Denmark,DK,1998,45-49,92
+Denmark,DK,1998,unknown,0
+Denmark,DK,1999,under 15,0
+Denmark,DK,1999,15-19,1942
+Denmark,DK,1999,20-24,3466
+Denmark,DK,1999,25-29,3518
+Denmark,DK,1999,30-34,3793
+Denmark,DK,1999,35-39,2619
+Denmark,DK,1999,40-44,853
+Denmark,DK,1999,45-49,80
+Denmark,DK,1999,50 and over,0
+Denmark,DK,1999,unknown,0
+Denmark,DK,2000,under 15,0
+Denmark,DK,2000,15-19,1953
+Denmark,DK,2000,20-24,3255
+Denmark,DK,2000,25-29,3430
+Denmark,DK,2000,30-34,3546
+Denmark,DK,2000,35-39,2517
+Denmark,DK,2000,40-44,880
+Denmark,DK,2000,45-49,84
+Denmark,DK,2000,50 and over,0
+Denmark,DK,2000,unknown,0
+Denmark,DK,2001,under 15,0
+Denmark,DK,2001,15-19,1924
+Denmark,DK,2001,20-24,3093
+Denmark,DK,2001,25-29,3423
+Denmark,DK,2001,30-34,3291
+Denmark,DK,2001,35-39,2668
+Denmark,DK,2001,40-44,844
+Denmark,DK,2001,45-49,71
+Denmark,DK,2001,50 and over,0
+Denmark,DK,2001,unknown,0
+Denmark,DK,2002,under 15,0
+Denmark,DK,2002,15-19,1915
+Denmark,DK,2002,20-24,3102
+Denmark,DK,2002,25-29,3156
+Denmark,DK,2002,30-34,3159
+Denmark,DK,2002,35-39,2753
+Denmark,DK,2002,40-44,837
+Denmark,DK,2002,45-49,69
+Denmark,DK,2002,50 and over,0
+Denmark,DK,2002,unknown,0
+Denmark,DK,2003,under 15,0
+Denmark,DK,2003,15-19,2087
+Denmark,DK,2003,20-24,3126
+Denmark,DK,2003,25-29,3225
+Denmark,DK,2003,30-34,3259
+Denmark,DK,2003,35-39,2809
+Denmark,DK,2003,40-44,990
+Denmark,DK,2003,45-49,71
+Denmark,DK,2003,50 and over,0
+Denmark,DK,2003,unknown,0
+Denmark,DK,2004,under 15,0
+Denmark,DK,2004,15-19,2295
+Denmark,DK,2004,20-24,3106
+Denmark,DK,2004,25-29,2993
+Denmark,DK,2004,30-34,3139
+Denmark,DK,2004,35-39,2630
+Denmark,DK,2004,40-44,993
+Denmark,DK,2004,45-49,75
+Denmark,DK,2004,50 and over,0
+Denmark,DK,2004,unknown,0
+Denmark,DK,2005,under 15,0
+Denmark,DK,2005,15-19,2372
+Denmark,DK,2005,20-24,3015
+Denmark,DK,2005,25-29,2905
+Denmark,DK,2005,30-34,3107
+Denmark,DK,2005,35-39,2604
+Denmark,DK,2005,40-44,1018
+Denmark,DK,2005,45-49,82
+Denmark,DK,2005,50 and over,0
+Denmark,DK,2005,unknown,0
+Denmark,DK,2006,under 15,0
+Denmark,DK,2006,15-19,2518
+Denmark,DK,2006,20-24,3138
+Denmark,DK,2006,25-29,2861
+Denmark,DK,2006,30-34,2973
+Denmark,DK,2006,35-39,2373
+Denmark,DK,2006,40-44,1107
+Denmark,DK,2006,45-49,83
+Denmark,DK,2006,50 and over,0
+Denmark,DK,2006,unknown,0
+Denmark,DK,2013,15-19,2206
+Denmark,DK,2013,20-24,4105
+Denmark,DK,2013,25-29,3018
+Denmark,DK,2013,30-34,2541
+Denmark,DK,2013,35-39,2162
+Denmark,DK,2013,40-44,954
+Denmark,DK,2013,45-49,87
+Denmark,DK,2013,unknown,0
+Denmark,DK,2014,15-19,2051
+Denmark,DK,2014,20-24,4023
+Denmark,DK,2014,25-29,3324
+Denmark,DK,2014,30-34,2609
+Denmark,DK,2014,35-39,2045
+Denmark,DK,2014,40-44,967
+Denmark,DK,2014,45-49,78
+Denmark,DK,2014,unknown,0
+Estonia,EE,1995,under 15,9
+Estonia,EE,1995,15-19,1656
+Estonia,EE,1995,20-24,4218
+Estonia,EE,1995,25-29,4008
+Estonia,EE,1995,30-34,3221
+Estonia,EE,1995,35-39,2305
+Estonia,EE,1995,40-44,1019
+Estonia,EE,1995,45-49,137
+Estonia,EE,1995,50 and over,3
+Estonia,EE,1995,unknown,1095
+Estonia,EE,1996,under 15,12
+Estonia,EE,1996,15-19,1690
+Estonia,EE,1996,20-24,4363
+Estonia,EE,1996,25-29,3985
+Estonia,EE,1996,30-34,3171
+Estonia,EE,1996,35-39,2456
+Estonia,EE,1996,40-44,1063
+Estonia,EE,1996,45-49,115
+Estonia,EE,1996,50 and over,3
+Estonia,EE,1996,unknown,29
+Estonia,EE,1997,under 15,27
+Estonia,EE,1997,15-19,2047
+Estonia,EE,1997,20-24,4246
+Estonia,EE,1997,25-29,3899
+Estonia,EE,1997,30-34,3054
+Estonia,EE,1997,35-39,2329
+Estonia,EE,1997,40-44,922
+Estonia,EE,1997,45-49,77
+Estonia,EE,1997,50 and over,2
+Estonia,EE,1997,unknown,12
+Estonia,EE,1998,under 15,25
+Estonia,EE,1998,15-19,2002
+Estonia,EE,1998,20-24,4087
+Estonia,EE,1998,25-29,3651
+Estonia,EE,1998,30-34,2824
+Estonia,EE,1998,35-39,2206
+Estonia,EE,1998,40-44,934
+Estonia,EE,1998,45-49,64
+Estonia,EE,1998,50 and over,1
+Estonia,EE,1998,unknown,4
+Estonia,EE,1999,under 15,31
+Estonia,EE,1999,15-19,1860
+Estonia,EE,1999,20-24,3584
+Estonia,EE,1999,25-29,3292
+Estonia,EE,1999,30-34,2793
+Estonia,EE,1999,35-39,1981
+Estonia,EE,1999,40-44,877
+Estonia,EE,1999,45-49,81
+Estonia,EE,1999,50 and over,2
+Estonia,EE,1999,unknown,2
+Estonia,EE,2007,under 15,18
+Estonia,EE,2007,15-19,1275
+Estonia,EE,2007,20-24,2145
+Estonia,EE,2007,25-29,1900
+Estonia,EE,2007,30-34,1624
+Estonia,EE,2007,35-39,1333
+Estonia,EE,2007,40-44,526
+Estonia,EE,2007,45-49,61
+Estonia,EE,2007,50 and over,1
+Estonia,EE,2007,unknown,0
+Estonia,EE,2008,under 15,12
+Estonia,EE,2008,15-19,1082
+Estonia,EE,2008,20-24,1993
+Estonia,EE,2008,25-29,1793
+Estonia,EE,2008,30-34,1651
+Estonia,EE,2008,35-39,1325
+Estonia,EE,2008,40-44,502
+Estonia,EE,2008,45-49,50
+Estonia,EE,2008,50 and over,1
+Estonia,EE,2008,unknown,0
+Estonia,EE,2009,under 15,11
+Estonia,EE,2009,15-19,864
+Estonia,EE,2009,20-24,1860
+Estonia,EE,2009,25-29,1695
+Estonia,EE,2009,30-34,1387
+Estonia,EE,2009,35-39,1195
+Estonia,EE,2009,40-44,482
+Estonia,EE,2009,45-49,48
+Estonia,EE,2009,50 and over,0
+Estonia,EE,2009,unknown,0
+Estonia,EE,2010,under 15,11
+Estonia,EE,2010,15-19,717
+Estonia,EE,2010,20-24,1730
+Estonia,EE,2010,25-29,1627
+Estonia,EE,2010,30-34,1351
+Estonia,EE,2010,35-39,1112
+Estonia,EE,2010,40-44,489
+Estonia,EE,2010,45-49,31
+Estonia,EE,2010,50 and over,0
+Estonia,EE,2010,unknown,0
+Estonia,EE,2011,under 15,9
+Estonia,EE,2011,15-19,642
+Estonia,EE,2011,20-24,1633
+Estonia,EE,2011,25-29,1506
+Estonia,EE,2011,30-34,1317
+Estonia,EE,2011,35-39,1051
+Estonia,EE,2011,40-44,475
+Estonia,EE,2011,45-49,34
+Estonia,EE,2011,50 and over,1
+Estonia,EE,2011,unknown,0
+Estonia,EE,2012,under 15,6
+Estonia,EE,2012,15-19,566
+Estonia,EE,2012,20-24,1373
+Estonia,EE,2012,25-29,1423
+Estonia,EE,2012,30-34,1248
+Estonia,EE,2012,35-39,975
+Estonia,EE,2012,40-44,425
+Estonia,EE,2012,45-49,40
+Estonia,EE,2012,50 and over,0
+Estonia,EE,2012,unknown,0
+Estonia,EE,2013,under 15,13
+Estonia,EE,2013,15-19,510
+Estonia,EE,2013,20-24,1282
+Estonia,EE,2013,25-29,1327
+Estonia,EE,2013,30-34,1179
+Estonia,EE,2013,35-39,971
+Estonia,EE,2013,40-44,458
+Estonia,EE,2013,45-49,37
+Estonia,EE,2013,50 and over,0
+Estonia,EE,2013,unknown,0
+Estonia,EE,2014,under 15,10
+Estonia,EE,2014,15-19,442
+Estonia,EE,2014,20-24,1055
+Estonia,EE,2014,25-29,1184
+Estonia,EE,2014,30-34,1126
+Estonia,EE,2014,35-39,900
+Estonia,EE,2014,40-44,405
+Estonia,EE,2014,45-49,31
+Estonia,EE,2014,50 and over,1
+Estonia,EE,2014,unknown,0
+Estonia,EE,2015,under 15,13
+Estonia,EE,2015,15-19,431
+Estonia,EE,2015,20-24,983
+Estonia,EE,2015,25-29,1188
+Estonia,EE,2015,30-34,1001
+Estonia,EE,2015,35-39,833
+Estonia,EE,2015,40-44,401
+Estonia,EE,2015,45-49,39
+Estonia,EE,2015,50 and over,0
+Estonia,EE,2015,unknown,0
+Estonia,EE,2016,under 15,16
+Estonia,EE,2016,15-19,372
+Estonia,EE,2016,20-24,851
+Estonia,EE,2016,25-29,1071
+Estonia,EE,2016,30-34,974
+Estonia,EE,2016,35-39,795
+Estonia,EE,2016,40-44,361
+Estonia,EE,2016,45-49,35
+Estonia,EE,2016,50 and over,0
+Estonia,EE,2016,unknown,0
+Estonia,EE,2017,under 15,7
+Estonia,EE,2017,15-19,306
+Estonia,EE,2017,20-24,745
+Estonia,EE,2017,25-29,947
+Estonia,EE,2017,30-34,902
+Estonia,EE,2017,35-39,752
+Estonia,EE,2017,40-44,305
+Estonia,EE,2017,45-49,33
+Estonia,EE,2017,50 and over,0
+Estonia,EE,2017,unknown,0
+Estonia,EE,2018,under 15,13
+Estonia,EE,2018,15-19,291
+Estonia,EE,2018,20-24,628
+Estonia,EE,2018,25-29,858
+Estonia,EE,2018,30-34,920
+Estonia,EE,2018,35-39,734
+Estonia,EE,2018,40-44,325
+Estonia,EE,2018,45-49,31
+Estonia,EE,2018,50 and over,0
+Estonia,EE,2018,unknown,0
+Estonia,EE,2019,under 15,4
+Estonia,EE,2019,15-19,259
+Estonia,EE,2019,20-24,678
+Estonia,EE,2019,25-29,821
+Estonia,EE,2019,30-34,909
+Estonia,EE,2019,35-39,717
+Estonia,EE,2019,40-44,309
+Estonia,EE,2019,45-49,43
+Estonia,EE,2019,50 and over,0
+Estonia,EE,2019,unknown,1
+Estonia,EE,2020,under 15,6
+Estonia,EE,2020,15-19,232
+Estonia,EE,2020,20-24,586
+Estonia,EE,2020,25-29,762
+Estonia,EE,2020,30-34,864
+Estonia,EE,2020,35-39,678
+Estonia,EE,2020,40-44,293
+Estonia,EE,2020,45-49,34
+Estonia,EE,2020,50 and over,0
+Estonia,EE,2020,unknown,0
+Estonia,EE,2021,under 15,7
+Estonia,EE,2021,15-19,246
+Estonia,EE,2021,20-24,524
+Estonia,EE,2021,25-29,720
+Estonia,EE,2021,30-34,822
+Estonia,EE,2021,35-39,673
+Estonia,EE,2021,40-44,278
+Estonia,EE,2021,45-49,36
+Estonia,EE,2021,50 and over,1
+Estonia,EE,2021,unknown,0
+Estonia,EE,2022,under 15,4
+Estonia,EE,2022,15-19,240
+Estonia,EE,2022,20-24,553
+Estonia,EE,2022,25-29,670
+Estonia,EE,2022,30-34,891
+Estonia,EE,2022,35-39,719
+Estonia,EE,2022,40-44,271
+Estonia,EE,2022,45-49,37
+Estonia,EE,2022,50 and over,1
+Estonia,EE,2022,unknown,0
+Finland,FI,1982,under 15,34
+Finland,FI,1982,15-19,3271
+Finland,FI,1982,20-24,3428
+Finland,FI,1982,25-29,2152
+Finland,FI,1982,30-34,2062
+Finland,FI,1982,35-39,1703
+Finland,FI,1982,40-44,1032
+Finland,FI,1982,45-49,179
+Finland,FI,1982,unknown,0
+Finland,FI,1983,under 15,23
+Finland,FI,1983,15-19,3078
+Finland,FI,1983,20-24,3395
+Finland,FI,1983,25-29,2090
+Finland,FI,1983,30-34,1899
+Finland,FI,1983,35-39,1778
+Finland,FI,1983,40-44,913
+Finland,FI,1983,45-49,184
+Finland,FI,1983,unknown,0
+Finland,FI,1984,under 15,33
+Finland,FI,1984,15-19,2963
+Finland,FI,1984,20-24,3463
+Finland,FI,1984,25-29,2115
+Finland,FI,1984,30-34,1983
+Finland,FI,1984,35-39,1951
+Finland,FI,1984,40-44,959
+Finland,FI,1984,45-49,178
+Finland,FI,1984,unknown,0
+Finland,FI,1985,under 15,25
+Finland,FI,1985,15-19,2818
+Finland,FI,1985,20-24,3611
+Finland,FI,1985,25-29,2204
+Finland,FI,1985,30-34,1971
+Finland,FI,1985,35-39,2000
+Finland,FI,1985,40-44,1025
+Finland,FI,1985,45-49,179
+Finland,FI,1985,unknown,0
+Finland,FI,1986,under 15,20
+Finland,FI,1986,15-19,2505
+Finland,FI,1986,20-24,3600
+Finland,FI,1986,25-29,2141
+Finland,FI,1986,30-34,2020
+Finland,FI,1986,35-39,1882
+Finland,FI,1986,40-44,994
+Finland,FI,1986,45-49,157
+Finland,FI,1986,unknown,0
+Finland,FI,1987,under 15,24
+Finland,FI,1987,15-19,2428
+Finland,FI,1987,20-24,3462
+Finland,FI,1987,25-29,2250
+Finland,FI,1987,30-34,1860
+Finland,FI,1987,35-39,1723
+Finland,FI,1987,40-44,1089
+Finland,FI,1987,45-49,159
+Finland,FI,1987,unknown,0
+Finland,FI,1988,15-19,2991
+Finland,FI,1988,20-24,3361
+Finland,FI,1988,25-29,2091
+Finland,FI,1988,30-34,1576
+Finland,FI,1988,35-39,1376
+Finland,FI,1988,40-44,665
+Finland,FI,1988,45-49,73
+Finland,FI,1988,unknown,0
+Finland,FI,1989,15-19,2170
+Finland,FI,1989,20-24,3342
+Finland,FI,1989,25-29,2478
+Finland,FI,1989,30-34,1796
+Finland,FI,1989,35-39,1620
+Finland,FI,1989,40-44,1106
+Finland,FI,1989,45-49,146
+Finland,FI,1989,unknown,0
+Finland,FI,1990,under 15,21
+Finland,FI,1990,15-19,1989
+Finland,FI,1990,20-24,3202
+Finland,FI,1990,25-29,2389
+Finland,FI,1990,30-34,1866
+Finland,FI,1990,35-39,1501
+Finland,FI,1990,40-44,1084
+Finland,FI,1990,45-49,180
+Finland,FI,1990,unknown,0
+Finland,FI,1991,under 15,20
+Finland,FI,1991,15-19,1740
+Finland,FI,1991,20-24,2945
+Finland,FI,1991,25-29,2461
+Finland,FI,1991,30-34,1869
+Finland,FI,1991,35-39,1548
+Finland,FI,1991,40-44,994
+Finland,FI,1991,45-49,167
+Finland,FI,1991,50 and over,3
+Finland,FI,1991,unknown,0
+Finland,FI,1993,under 15,17
+Finland,FI,1993,15-19,1513
+Finland,FI,1993,20-24,2369
+Finland,FI,1993,25-29,2361
+Finland,FI,1993,30-34,1822
+Finland,FI,1993,35-39,1388
+Finland,FI,1993,40-44,746
+Finland,FI,1993,45-49,126
+Finland,FI,1993,unknown,0
+Finland,FI,1995,under 15,13
+Finland,FI,1995,15-19,1489
+Finland,FI,1995,20-24,2203
+Finland,FI,1995,25-29,2263
+Finland,FI,1995,30-34,1840
+Finland,FI,1995,35-39,1291
+Finland,FI,1995,40-44,676
+Finland,FI,1995,45-49,106
+Finland,FI,1995,50 and over,3
+Finland,FI,1995,unknown,0
+Finland,FI,1996,under 15,20
+Finland,FI,1996,15-19,1514
+Finland,FI,1996,20-24,2351
+Finland,FI,1996,25-29,2302
+Finland,FI,1996,30-34,2076
+Finland,FI,1996,35-39,1406
+Finland,FI,1996,40-44,670
+Finland,FI,1996,45-49,93
+Finland,FI,1996,50 and over,5
+Finland,FI,1996,unknown,0
+Finland,FI,1997,under 15,23
+Finland,FI,1997,15-19,1633
+Finland,FI,1997,20-24,2319
+Finland,FI,1997,25-29,2101
+Finland,FI,1997,30-34,2044
+Finland,FI,1997,35-39,1377
+Finland,FI,1997,40-44,651
+Finland,FI,1997,45-49,90
+Finland,FI,1997,unknown,0
+Finland,FI,1998,under 15,28
+Finland,FI,1998,15-19,1786
+Finland,FI,1998,20-24,2479
+Finland,FI,1998,25-29,2047
+Finland,FI,1998,30-34,2166
+Finland,FI,1998,35-39,1510
+Finland,FI,1998,40-44,650
+Finland,FI,1998,45-49,78
+Finland,FI,1998,unknown,0
+Finland,FI,1999,under 15,88
+Finland,FI,1999,15-19,2192
+Finland,FI,1999,20-24,2507
+Finland,FI,1999,25-29,2043
+Finland,FI,1999,30-34,1930
+Finland,FI,1999,35-39,1443
+Finland,FI,1999,40-44,558
+Finland,FI,1999,45-49,58
+Finland,FI,1999,50 and over,0
+Finland,FI,1999,unknown,0
+Finland,FI,2000,under 15,88
+Finland,FI,2000,15-19,2319
+Finland,FI,2000,20-24,2556
+Finland,FI,2000,25-29,1944
+Finland,FI,2000,30-34,1933
+Finland,FI,2000,35-39,1467
+Finland,FI,2000,40-44,574
+Finland,FI,2000,45-49,49
+Finland,FI,2000,50 and over,0
+Finland,FI,2000,unknown,0
+Finland,FI,2001,under 15,73
+Finland,FI,2001,15-19,2406
+Finland,FI,2001,20-24,2397
+Finland,FI,2001,25-29,1980
+Finland,FI,2001,30-34,1791
+Finland,FI,2001,35-39,1397
+Finland,FI,2001,40-44,608
+Finland,FI,2001,45-49,47
+Finland,FI,2001,50 and over,0
+Finland,FI,2001,unknown,0
+Finland,FI,2002,under 15,90
+Finland,FI,2002,15-19,2486
+Finland,FI,2002,20-24,2628
+Finland,FI,2002,25-29,1927
+Finland,FI,2002,30-34,1722
+Finland,FI,2002,35-39,1402
+Finland,FI,2002,40-44,611
+Finland,FI,2002,45-49,40
+Finland,FI,2002,50 and over,0
+Finland,FI,2002,unknown,2
+Finland,FI,2003,under 15,61
+Finland,FI,2003,15-19,2342
+Finland,FI,2003,20-24,2723
+Finland,FI,2003,25-29,1932
+Finland,FI,2003,30-34,1642
+Finland,FI,2003,35-39,1455
+Finland,FI,2003,40-44,539
+Finland,FI,2003,45-49,50
+Finland,FI,2003,50 and over,0
+Finland,FI,2003,unknown,0
+Finland,FI,2004,under 15,56
+Finland,FI,2004,15-19,2388
+Finland,FI,2004,20-24,2988
+Finland,FI,2004,25-29,2031
+Finland,FI,2004,30-34,1591
+Finland,FI,2004,35-39,1404
+Finland,FI,2004,40-44,587
+Finland,FI,2004,45-49,45
+Finland,FI,2004,50 and over,1
+Finland,FI,2004,unknown,0
+Finland,FI,2005,under 15,55
+Finland,FI,2005,15-19,2268
+Finland,FI,2005,20-24,2964
+Finland,FI,2005,25-29,2059
+Finland,FI,2005,30-34,1553
+Finland,FI,2005,35-39,1364
+Finland,FI,2005,40-44,624
+Finland,FI,2005,45-49,44
+Finland,FI,2005,50 and over,0
+Finland,FI,2005,unknown,0
+Finland,FI,2006,under 15,65
+Finland,FI,2006,15-19,2163
+Finland,FI,2006,20-24,2947
+Finland,FI,2006,25-29,1985
+Finland,FI,2006,30-34,1511
+Finland,FI,2006,35-39,1322
+Finland,FI,2006,40-44,610
+Finland,FI,2006,45-49,40
+Finland,FI,2006,50 and over,2
+Finland,FI,2006,unknown,0
+Finland,FI,2007,under 15,50
+Finland,FI,2007,15-19,2108
+Finland,FI,2007,20-24,2904
+Finland,FI,2007,25-29,2067
+Finland,FI,2007,30-34,1586
+Finland,FI,2007,35-39,1228
+Finland,FI,2007,40-44,545
+Finland,FI,2007,45-49,44
+Finland,FI,2007,50 and over,0
+Finland,FI,2007,unknown,1
+Finland,FI,2008,under 15,38
+Finland,FI,2008,15-19,2032
+Finland,FI,2008,20-24,2861
+Finland,FI,2008,25-29,2103
+Finland,FI,2008,30-34,1580
+Finland,FI,2008,35-39,1154
+Finland,FI,2008,40-44,581
+Finland,FI,2008,45-49,73
+Finland,FI,2008,50 and over,1
+Finland,FI,2008,unknown,0
+Finland,FI,2009,under 15,42
+Finland,FI,2009,15-19,2059
+Finland,FI,2009,20-24,2819
+Finland,FI,2009,25-29,2103
+Finland,FI,2009,30-34,1718
+Finland,FI,2009,35-39,1091
+Finland,FI,2009,40-44,535
+Finland,FI,2009,45-49,59
+Finland,FI,2009,50 and over,1
+Finland,FI,2009,unknown,0
+Finland,FI,2010,under 15,36
+Finland,FI,2010,15-19,1942
+Finland,FI,2010,20-24,2712
+Finland,FI,2010,25-29,2191
+Finland,FI,2010,30-34,1620
+Finland,FI,2010,35-39,1170
+Finland,FI,2010,40-44,527
+Finland,FI,2010,45-49,42
+Finland,FI,2010,50 and over,2
+Finland,FI,2010,unknown,0
+Finland,FI,2011,under 15,56
+Finland,FI,2011,15-19,1951
+Finland,FI,2011,20-24,2929
+Finland,FI,2011,25-29,2151
+Finland,FI,2011,30-34,1709
+Finland,FI,2011,35-39,1154
+Finland,FI,2011,40-44,506
+Finland,FI,2011,45-49,34
+Finland,FI,2011,50 and over,1
+Finland,FI,2011,unknown,0
+Finland,FI,2012,under 15,25
+Finland,FI,2012,15-19,1701
+Finland,FI,2012,20-24,2873
+Finland,FI,2012,25-29,2150
+Finland,FI,2012,30-34,1620
+Finland,FI,2012,35-39,1138
+Finland,FI,2012,40-44,495
+Finland,FI,2012,45-49,57
+Finland,FI,2012,50 and over,2
+Finland,FI,2012,unknown,0
+Finland,FI,2013,under 15,35
+Finland,FI,2013,15-19,1598
+Finland,FI,2013,20-24,2915
+Finland,FI,2013,25-29,2104
+Finland,FI,2013,30-34,1674
+Finland,FI,2013,35-39,1254
+Finland,FI,2013,40-44,481
+Finland,FI,2013,45-49,56
+Finland,FI,2013,50 and over,3
+Finland,FI,2013,unknown,0
+Finland,FI,2014,under 15,16
+Finland,FI,2014,15-19,1379
+Finland,FI,2014,20-24,2810
+Finland,FI,2014,25-29,2134
+Finland,FI,2014,30-34,1695
+Finland,FI,2014,35-39,1210
+Finland,FI,2014,40-44,493
+Finland,FI,2014,45-49,43
+Finland,FI,2014,50 and over,0
+Finland,FI,2014,unknown,0
+Finland,FI,2015,under 15,20
+Finland,FI,2015,15-19,1228
+Finland,FI,2015,20-24,2560
+Finland,FI,2015,25-29,2103
+Finland,FI,2015,30-34,1778
+Finland,FI,2015,35-39,1205
+Finland,FI,2015,40-44,503
+Finland,FI,2015,45-49,44
+Finland,FI,2015,50 and over,0
+Finland,FI,2015,unknown,0
+Finland,FI,2016,under 15,23
+Finland,FI,2016,15-19,1126
+Finland,FI,2016,20-24,2440
+Finland,FI,2016,25-29,2235
+Finland,FI,2016,30-34,1781
+Finland,FI,2016,35-39,1266
+Finland,FI,2016,40-44,472
+Finland,FI,2016,45-49,44
+Finland,FI,2016,50 and over,0
+Finland,FI,2016,unknown,0
+Finland,FI,2017,under 15,22
+Finland,FI,2017,15-19,1065
+Finland,FI,2017,20-24,2358
+Finland,FI,2017,25-29,2193
+Finland,FI,2017,30-34,1825
+Finland,FI,2017,35-39,1303
+Finland,FI,2017,40-44,516
+Finland,FI,2017,45-49,50
+Finland,FI,2017,50 and over,0
+Finland,FI,2017,unknown,0
+Finland,FI,2018,under 15,15
+Finland,FI,2018,15-19,903
+Finland,FI,2018,20-24,2128
+Finland,FI,2018,25-29,2094
+Finland,FI,2018,30-34,1732
+Finland,FI,2018,35-39,1227
+Finland,FI,2018,40-44,468
+Finland,FI,2018,45-49,29
+Finland,FI,2018,50 and over,2
+Finland,FI,2018,unknown,0
+Finland,FI,2019,under 15,19
+Finland,FI,2019,15-19,914
+Finland,FI,2019,20-24,2093
+Finland,FI,2019,25-29,2070
+Finland,FI,2019,30-34,1811
+Finland,FI,2019,35-39,1301
+Finland,FI,2019,40-44,459
+Finland,FI,2019,45-49,39
+Finland,FI,2019,50 and over,0
+Finland,FI,2019,unknown,1
+Finland,FI,2020,under 15,29
+Finland,FI,2020,15-19,898
+Finland,FI,2020,20-24,1860
+Finland,FI,2020,25-29,1927
+Finland,FI,2020,30-34,1722
+Finland,FI,2020,35-39,1296
+Finland,FI,2020,40-44,549
+Finland,FI,2020,45-49,40
+Finland,FI,2020,50 and over,1
+Finland,FI,2020,unknown,0
+Finland,FI,2021,under 15,28
+Finland,FI,2021,15-19,822
+Finland,FI,2021,20-24,1575
+Finland,FI,2021,25-29,1744
+Finland,FI,2021,30-34,1611
+Finland,FI,2021,35-39,1243
+Finland,FI,2021,40-44,475
+Finland,FI,2021,45-49,40
+Finland,FI,2021,50 and over,2
+Finland,FI,2021,unknown,0
+Finland,FI,2022,under 15,16
+Finland,FI,2022,15-19,822
+Finland,FI,2022,20-24,1646
+Finland,FI,2022,25-29,1794
+Finland,FI,2022,30-34,1730
+Finland,FI,2022,35-39,1211
+Finland,FI,2022,40-44,520
+Finland,FI,2022,45-49,43
+Finland,FI,2022,50 and over,0
+Finland,FI,2022,unknown,0
+Finland,FI,2023,under 15,20
+Finland,FI,2023,15-19,867
+Finland,FI,2023,20-24,1749
+Finland,FI,2023,25-29,1879
+Finland,FI,2023,30-34,1819
+Finland,FI,2023,35-39,1280
+Finland,FI,2023,40-44,540
+Finland,FI,2023,45-49,50
+Finland,FI,2023,50 and over,1
+Finland,FI,2023,unknown,2
+Finland,FI,2024,under 15,21
+Finland,FI,2024,15-19,895
+Finland,FI,2024,20-24,1909
+Finland,FI,2024,25-29,1920
+Finland,FI,2024,30-34,1896
+Finland,FI,2024,35-39,1325
+Finland,FI,2024,40-44,601
+Finland,FI,2024,45-49,57
+Finland,FI,2024,50 and over,1
+Finland,FI,2024,unknown,1
+France,FR,1990,15-19,24330
+France,FR,1990,20-24,48570
+France,FR,1990,25-29,49113
+France,FR,1990,30-34,41779
+France,FR,1990,35-39,29249
+France,FR,1990,40-44,11946
+France,FR,1990,45-49,953
+France,FR,1991,15-19,25283
+France,FR,1991,20-24,49475
+France,FR,1991,25-29,49209
+France,FR,1991,30-34,42280
+France,FR,1991,35-39,29684
+France,FR,1991,40-44,12019
+France,FR,1991,45-49,1143
+France,FR,1992,15-19,23988
+France,FR,1992,20-24,48343
+France,FR,1992,25-29,47497
+France,FR,1992,30-34,40658
+France,FR,1992,35-39,28365
+France,FR,1992,40-44,11786
+France,FR,1992,45-49,1098
+France,FR,1993,15-19,23580
+France,FR,1993,20-24,48778
+France,FR,1993,25-29,46898
+France,FR,1993,30-34,40375
+France,FR,1993,35-39,28697
+France,FR,1993,40-44,11753
+France,FR,1993,45-49,1186
+France,FR,1994,15-19,23394
+France,FR,1994,20-24,48757
+France,FR,1994,25-29,45912
+France,FR,1994,30-34,40649
+France,FR,1994,35-39,28641
+France,FR,1994,40-44,11496
+France,FR,1994,45-49,1163
+France,FR,1995,15-19,21434
+France,FR,1995,20-24,43991
+France,FR,1995,25-29,40315
+France,FR,1995,30-34,35866
+France,FR,1995,35-39,25999
+France,FR,1995,40-44,10683
+France,FR,1995,45-49,1045
+France,FR,1995,unknown,12059
+France,FR,1996,15-19,23726
+France,FR,1996,20-24,44813
+France,FR,1996,25-29,41673
+France,FR,1996,30-34,37464
+France,FR,1996,35-39,27117
+France,FR,1996,40-44,10844
+France,FR,1996,45-49,1115
+France,FR,1996,unknown,13386
+France,FR,1997,15-19,26223
+France,FR,1997,20-24,47566
+France,FR,1997,25-29,45024
+France,FR,1997,30-34,40417
+France,FR,1997,35-39,29683
+France,FR,1997,40-44,11663
+France,FR,1997,45-49,1184
+France,FR,1998,15-19,27468
+France,FR,1998,20-24,47566
+France,FR,1998,25-29,46765
+France,FR,1998,30-34,41822
+France,FR,1998,35-39,30421
+France,FR,1998,40-44,13279
+France,FR,1998,45-49,1058
+France,FR,1999,under 15,0
+France,FR,1999,15-19,28745
+France,FR,1999,20-24,48189
+France,FR,1999,25-29,47000
+France,FR,1999,30-34,40903
+France,FR,1999,35-39,30911
+France,FR,1999,40-44,13058
+France,FR,1999,45-49,1185
+France,FR,1999,50 and over,0
+France,FR,1999,unknown,0
+France,FR,2001,under 15,0
+France,FR,2001,15-19,28717
+France,FR,2001,20-24,52334
+France,FR,2001,25-29,46966
+France,FR,2001,30-34,41505
+France,FR,2001,35-39,31408
+France,FR,2001,40-44,12493
+France,FR,2001,45-49,1285
+France,FR,2001,50 and over,0
+France,FR,2001,unknown,0
+France,FR,2002,under 15,0
+France,FR,2002,15-19,28756
+France,FR,2002,20-24,55344
+France,FR,2002,25-29,47004
+France,FR,2002,30-34,42358
+France,FR,2002,35-39,31496
+France,FR,2002,40-44,13009
+France,FR,2002,45-49,1249
+France,FR,2002,50 and over,0
+France,FR,2002,unknown,0
+France,FR,2003,under 15,0
+France,FR,2003,15-19,28786
+France,FR,2003,20-24,54676
+France,FR,2003,25-29,45277
+France,FR,2003,30-34,41514
+France,FR,2003,35-39,30686
+France,FR,2003,40-44,12949
+France,FR,2003,45-49,1649
+France,FR,2003,50 and over,0
+France,FR,2003,unknown,0
+France,FR,2004,under 15,0
+France,FR,2004,15-19,31274
+France,FR,2004,20-24,55979
+France,FR,2004,25-29,46400
+France,FR,2004,30-34,42869
+France,FR,2004,35-39,31599
+France,FR,2004,40-44,13340
+France,FR,2004,45-49,1422
+France,FR,2004,50 and over,0
+France,FR,2004,unknown,0
+France,FR,2005,under 15,0
+France,FR,2005,15-19,32231
+France,FR,2005,20-24,55523
+France,FR,2005,25-29,45216
+France,FR,2005,30-34,40848
+France,FR,2005,35-39,30270
+France,FR,2005,40-44,13080
+France,FR,2005,45-49,1199
+France,FR,2005,50 and over,0
+France,FR,2005,unknown,0
+France,FR,2007,under 15,0
+France,FR,2007,15-19,33080
+France,FR,2007,20-24,56160
+France,FR,2007,25-29,49437
+France,FR,2007,30-34,40172
+France,FR,2007,35-39,31698
+France,FR,2007,40-44,13811
+France,FR,2007,45-49,1383
+France,FR,2007,50 and over,0
+France,FR,2007,unknown,0
+France,FR,2014,under 15,711
+France,FR,2014,15-19,26707
+France,FR,2014,20-24,54946
+France,FR,2014,25-29,52382
+France,FR,2014,30-34,44220
+France,FR,2014,35-39,30877
+France,FR,2014,40-44,14306
+France,FR,2014,45-49,1429
+France,FR,2014,50 and over,543
+France,FR,2014,unknown,1112
+France,FR,2015,under 15,667
+France,FR,2015,15-19,24608
+France,FR,2015,20-24,51917
+France,FR,2015,25-29,51868
+France,FR,2015,30-34,43577
+France,FR,2015,35-39,30988
+France,FR,2015,40-44,13921
+France,FR,2015,45-49,1408
+France,FR,2015,50 and over,684
+France,FR,2015,unknown,801
+France,FR,2016,under 15,561
+France,FR,2016,15-19,22505
+France,FR,2016,20-24,50492
+France,FR,2016,25-29,51116
+France,FR,2016,30-34,43162
+France,FR,2016,35-39,31593
+France,FR,2016,40-44,13337
+France,FR,2016,45-49,1375
+France,FR,2016,50 and over,965
+France,FR,2016,unknown,955
+France,FR,2017,under 15,479
+France,FR,2017,15-19,21031
+France,FR,2017,20-24,48967
+France,FR,2017,25-29,50303
+France,FR,2017,30-34,43529
+France,FR,2017,35-39,31851
+France,FR,2017,40-44,13098
+France,FR,2017,45-49,1441
+France,FR,2017,50 and over,38
+France,FR,2017,unknown,1630
+France,FR,2018,under 15,496
+France,FR,2018,15-19,20788
+France,FR,2018,20-24,49441
+France,FR,2018,25-29,52015
+France,FR,2018,30-34,46176
+France,FR,2018,35-39,34416
+France,FR,2018,40-44,13472
+France,FR,2018,45-49,1469
+France,FR,2018,50 and over,26
+France,FR,2018,unknown,1701
+France,FR,2019,under 15,495
+France,FR,2019,15-19,20764
+France,FR,2019,20-24,49402
+France,FR,2019,25-29,52320
+France,FR,2019,30-34,48405
+France,FR,2019,35-39,36134
+France,FR,2019,40-44,14439
+France,FR,2019,45-49,1534
+France,FR,2019,50 and over,34
+France,FR,2019,unknown,1473
+France,FR,2020,under 15,447
+France,FR,2020,15-19,18251
+France,FR,2020,20-24,46757
+France,FR,2020,25-29,49836
+France,FR,2020,30-34,47369
+France,FR,2020,35-39,35718
+France,FR,2020,40-44,14687
+France,FR,2020,45-49,1487
+France,FR,2020,50 and over,50
+France,FR,2020,unknown,1777
+France,FR,2021,under 15,505
+France,FR,2021,15-19,17434
+France,FR,2021,20-24,46228
+France,FR,2021,25-29,49464
+France,FR,2021,30-34,47997
+France,FR,2021,35-39,36676
+France,FR,2021,40-44,15403
+France,FR,2021,45-49,1504
+France,FR,2021,50 and over,50
+France,FR,2021,unknown,1994
+France,FR,2022,under 15,465
+France,FR,2022,15-19,19259
+France,FR,2022,20-24,51629
+France,FR,2022,25-29,53691
+France,FR,2022,30-34,50898
+France,FR,2022,35-39,38424
+France,FR,2022,40-44,16415
+France,FR,2022,45-49,1527
+France,FR,2022,50 and over,78
+France,FR,2022,unknown,2308
+France,FR,2023,under 15,468
+France,FR,2023,15-19,19745
+France,FR,2023,20-24,54026
+France,FR,2023,25-29,55837
+France,FR,2023,30-34,52961
+France,FR,2023,35-39,40201
+France,FR,2023,40-44,16823
+France,FR,2023,45-49,1549
+France,FR,2023,50 and over,78
+France,FR,2023,unknown,2353
+France,FR,2024,under 15,514
+France,FR,2024,15-19,20961
+France,FR,2024,20-24,56009
+France,FR,2024,25-29,57440
+France,FR,2024,30-34,53487
+France,FR,2024,35-39,41831
+France,FR,2024,40-44,17068
+France,FR,2024,45-49,1562
+France,FR,2024,50 and over,73
+France,FR,2024,unknown,2114
+Georgia,GE,2006,under 15,2
+Georgia,GE,2006,15-19,1380
+Georgia,GE,2006,20-24,6110
+Georgia,GE,2006,25-29,6747
+Georgia,GE,2006,30-34,4041
+Georgia,GE,2006,35-39,2147
+Georgia,GE,2006,40-44,671
+Georgia,GE,2006,45-49,103
+Georgia,GE,2006,50 and over,3
+Georgia,GE,2006,unknown,0
+Georgia,GE,2007,under 15,8
+Georgia,GE,2007,15-19,1037
+Georgia,GE,2007,20-24,4708
+Georgia,GE,2007,25-29,6419
+Georgia,GE,2007,30-34,4653
+Georgia,GE,2007,35-39,2869
+Georgia,GE,2007,40-44,834
+Georgia,GE,2007,45-49,110
+Georgia,GE,2007,50 and over,6
+Georgia,GE,2007,unknown,0
+Georgia,GE,2008,under 15,6
+Georgia,GE,2008,15-19,1359
+Georgia,GE,2008,20-24,11052
+Georgia,GE,2008,30-34,8080
+Georgia,GE,2008,40-44,1565
+Georgia,GE,2008,unknown,0
+Georgia,GE,2009,under 15,21
+Georgia,GE,2009,15-19,1689
+Georgia,GE,2009,20-24,11638
+Georgia,GE,2009,30-34,9243
+Georgia,GE,2009,40-44,1538
+Georgia,GE,2009,50 and over,182
+Georgia,GE,2009,unknown,0
+Georgia,GE,2010,under 15,14
+Georgia,GE,2010,15-19,1770
+Georgia,GE,2010,20-24,12766
+Georgia,GE,2010,30-34,9262
+Georgia,GE,2010,40-44,1636
+Georgia,GE,2010,50 and over,137
+Georgia,GE,2010,unknown,0
+Georgia,GE,2011,under 15,15
+Georgia,GE,2011,15-19,1681
+Georgia,GE,2011,20-24,15055
+Georgia,GE,2011,30-34,8562
+Georgia,GE,2011,35-39,3923
+Georgia,GE,2011,40-44,1220
+Georgia,GE,2011,50 and over,134
+Georgia,GE,2011,unknown,0
+Georgia,GE,2013,under 15,34
+Georgia,GE,2013,15-19,1849
+Georgia,GE,2013,30-34,10007
+Georgia,GE,2013,35-39,6412
+Georgia,GE,2013,40-44,1966
+Georgia,GE,2013,45-49,258
+Georgia,GE,2013,50 and over,17
+Georgia,GE,2013,unknown,17475
+Georgia,GE,2015,under 15,9
+Georgia,GE,2015,15-19,1335
+Georgia,GE,2015,20-24,6489
+Georgia,GE,2015,25-29,9425
+Georgia,GE,2015,30-34,8962
+Georgia,GE,2015,35-39,5260
+Georgia,GE,2015,40-44,1734
+Georgia,GE,2015,45-49,150
+Georgia,GE,2015,50 and over,13
+Georgia,GE,2015,unknown,0
+Georgia,GE,2016,under 15,19
+Georgia,GE,2016,15-19,932
+Georgia,GE,2016,20-24,6032
+Georgia,GE,2016,25-29,8513
+Georgia,GE,2016,30-34,7708
+Georgia,GE,2016,35-39,4743
+Georgia,GE,2016,40-44,1568
+Georgia,GE,2016,45-49,121
+Georgia,GE,2016,50 and over,5
+Georgia,GE,2016,unknown,0
+Georgia,GE,2017,under 15,1
+Georgia,GE,2017,15-19,596
+Georgia,GE,2017,20-24,4064
+Georgia,GE,2017,25-29,6993
+Georgia,GE,2017,30-34,6625
+Georgia,GE,2017,35-39,4637
+Georgia,GE,2017,40-44,1826
+Georgia,GE,2017,45-49,177
+Georgia,GE,2017,50 and over,18
+Georgia,GE,2017,unknown,0
+Georgia,GE,2018,under 15,0
+Georgia,GE,2018,15-19,510
+Georgia,GE,2018,20-24,3534
+Georgia,GE,2018,25-29,6199
+Georgia,GE,2018,30-34,6114
+Georgia,GE,2018,35-39,4304
+Georgia,GE,2018,40-44,1889
+Georgia,GE,2018,45-49,169
+Georgia,GE,2018,50 and over,14
+Georgia,GE,2018,unknown,0
+Georgia,GE,2020,under 15,0
+Georgia,GE,2020,15-19,372
+Georgia,GE,2020,20-24,2609
+Georgia,GE,2020,25-29,4761
+Georgia,GE,2020,30-34,5326
+Georgia,GE,2020,35-39,4056
+Georgia,GE,2020,40-44,1718
+Georgia,GE,2020,45-49,188
+Georgia,GE,2020,50 and over,9
+Georgia,GE,2020,unknown,0
+Georgia,GE,2021,under 15,0
+Georgia,GE,2021,15-19,444
+Georgia,GE,2021,20-24,2549
+Georgia,GE,2021,25-29,4516
+Georgia,GE,2021,30-34,4892
+Georgia,GE,2021,35-39,3757
+Georgia,GE,2021,40-44,1469
+Georgia,GE,2021,45-49,142
+Georgia,GE,2021,50 and over,5
+Georgia,GE,2022,under 15,4
+Georgia,GE,2022,15-19,434
+Georgia,GE,2022,20-24,2438
+Georgia,GE,2022,25-29,3808
+Georgia,GE,2022,30-34,4749
+Georgia,GE,2022,35-39,3630
+Georgia,GE,2022,40-44,1453
+Georgia,GE,2022,45-49,95
+Georgia,GE,2022,50 and over,8
+Georgia,GE,2022,unknown,0
+Georgia,GE,2023,under 15,4
+Georgia,GE,2023,15-19,341
+Georgia,GE,2023,20-24,2027
+Georgia,GE,2023,25-29,3345
+Georgia,GE,2023,30-34,4336
+Georgia,GE,2023,35-39,3325
+Georgia,GE,2023,40-44,1388
+Georgia,GE,2023,45-49,112
+Georgia,GE,2023,50 and over,6
+Georgia,GE,2023,unknown,0
+Georgia,GE,2024,under 15,3
+Georgia,GE,2024,15-19,304
+Georgia,GE,2024,20-24,1666
+Georgia,GE,2024,25-29,2569
+Georgia,GE,2024,30-34,3321
+Georgia,GE,2024,35-39,2761
+Georgia,GE,2024,40-44,1114
+Georgia,GE,2024,45-49,83
+Georgia,GE,2024,50 and over,3
+Georgia,GE,2024,unknown,0
+Germany,DE,1992,under 15,218
+Germany,DE,1992,15-19,3234
+Germany,DE,1992,20-24,29648
+Germany,DE,1992,25-29,31557
+Germany,DE,1992,30-34,27145
+Germany,DE,1992,35-39,17988
+Germany,DE,1992,40-44,7968
+Germany,DE,1992,45-49,851
+Germany,DE,1992,unknown,2
+Germany,DE,1993,under 15,129
+Germany,DE,1993,15-19,6816
+Germany,DE,1993,20-24,21442
+Germany,DE,1993,25-29,30059
+Germany,DE,1993,30-34,26694
+Germany,DE,1993,35-39,17201
+Germany,DE,1993,40-44,7696
+Germany,DE,1993,45-49,816
+Germany,DE,1993,unknown,383
+Germany,DE,1994,under 15,177
+Germany,DE,1994,15-19,6535
+Germany,DE,1994,20-24,19379
+Germany,DE,1994,25-29,27150
+Germany,DE,1994,30-34,25384
+Germany,DE,1994,35-39,16534
+Germany,DE,1994,40-44,7080
+Germany,DE,1994,45-49,744
+Germany,DE,1994,unknown,603
+Germany,DE,1995,under 15,138
+Germany,DE,1995,15-19,6487
+Germany,DE,1995,20-24,17828
+Germany,DE,1995,25-29,24936
+Germany,DE,1995,30-34,24485
+Germany,DE,1995,35-39,16274
+Germany,DE,1995,40-44,6567
+Germany,DE,1995,45-49,720
+Germany,DE,1995,unknown,502
+Germany,DE,1996,under 15,365
+Germany,DE,1996,15-19,11131
+Germany,DE,1996,20-24,24835
+Germany,DE,1996,25-29,33446
+Germany,DE,1996,30-34,32109
+Germany,DE,1996,35-39,20867
+Germany,DE,1996,40-44,7458
+Germany,DE,1996,45-49,688
+Germany,DE,1996,unknown,0
+Germany,DE,1997,under 15,441
+Germany,DE,1997,15-19,12010
+Germany,DE,1997,20-24,24876
+Germany,DE,1997,25-29,32377
+Germany,DE,1997,30-34,31827
+Germany,DE,1997,35-39,21175
+Germany,DE,1997,40-44,7494
+Germany,DE,1997,45-49,690
+Germany,DE,1997,unknown,0
+Germany,DE,1999,under 15,467
+Germany,DE,1999,15-19,13759
+Germany,DE,1999,20-24,26176
+Germany,DE,1999,25-29,29022
+Germany,DE,1999,30-34,30611
+Germany,DE,1999,35-39,22193
+Germany,DE,1999,40-44,7583
+Germany,DE,1999,45-49,650
+Germany,DE,1999,50 and over,10
+Germany,DE,1999,unknown,0
+Germany,DE,2000,under 15,574
+Germany,DE,2000,15-19,14930
+Germany,DE,2000,20-24,28584
+Germany,DE,2000,25-29,29212
+Germany,DE,2000,30-34,30361
+Germany,DE,2000,35-39,22359
+Germany,DE,2000,40-44,7891
+Germany,DE,2000,45-49,698
+Germany,DE,2000,50 and over,0
+Germany,DE,2000,unknown,0
+Germany,DE,2001,under 15,696
+Germany,DE,2001,15-19,16453
+Germany,DE,2001,20-24,30120
+Germany,DE,2001,25-29,27897
+Germany,DE,2001,30-34,29053
+Germany,DE,2001,35-39,22091
+Germany,DE,2001,40-44,8025
+Germany,DE,2001,45-49,629
+Germany,DE,2001,50 and over,0
+Germany,DE,2001,unknown,0
+Germany,DE,2002,under 15,761
+Germany,DE,2002,15-19,15948
+Germany,DE,2002,20-24,29923
+Germany,DE,2002,25-29,26550
+Germany,DE,2002,30-34,27068
+Germany,DE,2002,35-39,21405
+Germany,DE,2002,40-44,8045
+Germany,DE,2002,45-49,687
+Germany,DE,2002,50 and over,0
+Germany,DE,2002,unknown,0
+Germany,DE,2003,under 15,715
+Germany,DE,2003,15-19,15910
+Germany,DE,2003,20-24,29915
+Germany,DE,2003,25-29,26299
+Germany,DE,2003,30-34,25259
+Germany,DE,2003,35-39,20869
+Germany,DE,2003,40-44,8307
+Germany,DE,2003,45-49,708
+Germany,DE,2003,50 and over,48
+Germany,DE,2003,unknown,0
+Germany,DE,2004,under 15,779
+Germany,DE,2004,15-19,16737
+Germany,DE,2004,20-24,31147
+Germany,DE,2004,25-29,26722
+Germany,DE,2004,30-34,24213
+Germany,DE,2004,35-39,20994
+Germany,DE,2004,40-44,8393
+Germany,DE,2004,45-49,636
+Germany,DE,2004,50 and over,29
+Germany,DE,2004,unknown,0
+Germany,DE,2005,under 15,659
+Germany,DE,2005,15-19,15753
+Germany,DE,2005,20-24,29212
+Germany,DE,2005,25-29,26534
+Germany,DE,2005,30-34,22790
+Germany,DE,2005,35-39,19978
+Germany,DE,2005,40-44,8419
+Germany,DE,2005,45-49,659
+Germany,DE,2005,50 and over,19
+Germany,DE,2005,unknown,0
+Germany,DE,2006,under 15,542
+Germany,DE,2006,15-19,15209
+Germany,DE,2006,20-24,27876
+Germany,DE,2006,25-29,26530
+Germany,DE,2006,30-34,21580
+Germany,DE,2006,35-39,19106
+Germany,DE,2006,40-44,8211
+Germany,DE,2006,45-49,640
+Germany,DE,2006,50 and over,0
+Germany,DE,2006,unknown,0
+Germany,DE,2007,under 15,494
+Germany,DE,2007,15-19,14495
+Germany,DE,2007,20-24,27727
+Germany,DE,2007,25-29,26413
+Germany,DE,2007,30-34,20801
+Germany,DE,2007,35-39,18132
+Germany,DE,2007,40-44,8133
+Germany,DE,2007,45-49,665
+Germany,DE,2007,50 and over,11
+Germany,DE,2007,unknown,0
+Germany,DE,2008,under 15,475
+Germany,DE,2008,15-19,13300
+Germany,DE,2008,20-24,27790
+Germany,DE,2008,25-29,25938
+Germany,DE,2008,30-34,20915
+Germany,DE,2008,35-39,17259
+Germany,DE,2008,40-44,8102
+Germany,DE,2008,45-49,685
+Germany,DE,2008,50 and over,20
+Germany,DE,2008,unknown,0
+Germany,DE,2009,under 15,399
+Germany,DE,2009,15-19,12484
+Germany,DE,2009,20-24,26827
+Germany,DE,2009,25-29,25303
+Germany,DE,2009,30-34,21060
+Germany,DE,2009,35-39,16174
+Germany,DE,2009,40-44,7819
+Germany,DE,2009,45-49,612
+Germany,DE,2009,50 and over,16
+Germany,DE,2009,unknown,0
+Germany,DE,2010,under 15,440
+Germany,DE,2010,15-19,11502
+Germany,DE,2010,20-24,27131
+Germany,DE,2010,25-29,25425
+Germany,DE,2010,30-34,21438
+Germany,DE,2010,35-39,15965
+Germany,DE,2010,40-44,7825
+Germany,DE,2010,45-49,698
+Germany,DE,2010,50 and over,7
+Germany,DE,2010,unknown,0
+Germany,DE,2011,under 15,374
+Germany,DE,2011,15-19,10539
+Germany,DE,2011,20-24,27054
+Germany,DE,2011,25-29,25152
+Germany,DE,2011,30-34,21886
+Germany,DE,2011,35-39,15655
+Germany,DE,2011,40-44,7511
+Germany,DE,2011,45-49,674
+Germany,DE,2011,50 and over,22
+Germany,DE,2011,unknown,0
+Germany,DE,2012,under 15,373
+Germany,DE,2012,15-19,10116
+Germany,DE,2012,20-24,25625
+Germany,DE,2012,25-29,24888
+Germany,DE,2012,30-34,22199
+Germany,DE,2012,35-39,15469
+Germany,DE,2012,40-44,7440
+Germany,DE,2012,45-49,688
+Germany,DE,2012,50 and over,17
+Germany,DE,2012,unknown,0
+Germany,DE,2013,under 15,322
+Germany,DE,2013,15-19,9266
+Germany,DE,2013,20-24,23723
+Germany,DE,2013,25-29,24407
+Germany,DE,2013,30-34,21785
+Germany,DE,2013,35-39,15452
+Germany,DE,2013,40-44,7137
+Germany,DE,2013,45-49,695
+Germany,DE,2013,50 and over,15
+Germany,DE,2013,unknown,0
+Germany,DE,2014,under 15,369
+Germany,DE,2014,15-19,8437
+Germany,DE,2014,20-24,21761
+Germany,DE,2014,25-29,24030
+Germany,DE,2014,30-34,21706
+Germany,DE,2014,35-39,15838
+Germany,DE,2014,40-44,6822
+Germany,DE,2014,45-49,738
+Germany,DE,2014,50 and over,14
+Germany,DE,2014,unknown,0
+Germany,DE,2015,under 15,337
+Germany,DE,2015,15-19,8216
+Germany,DE,2015,20-24,20646
+Germany,DE,2015,25-29,24323
+Germany,DE,2015,30-34,21835
+Germany,DE,2015,35-39,16368
+Germany,DE,2015,40-44,6787
+Germany,DE,2015,45-49,701
+Germany,DE,2015,50 and over,24
+Germany,DE,2015,unknown,0
+Germany,DE,2016,under 15,330
+Germany,DE,2016,15-19,7735
+Germany,DE,2016,20-24,19797
+Germany,DE,2016,25-29,24365
+Germany,DE,2016,30-34,22341
+Germany,DE,2016,35-39,16790
+Germany,DE,2016,40-44,6673
+Germany,DE,2016,45-49,677
+Germany,DE,2016,50 and over,13
+Germany,DE,2016,unknown,0
+Germany,DE,2017,under 15,280
+Germany,DE,2017,15-19,7633
+Germany,DE,2017,20-24,19942
+Germany,DE,2017,25-29,24859
+Germany,DE,2017,30-34,23127
+Germany,DE,2017,35-39,17643
+Germany,DE,2017,40-44,7018
+Germany,DE,2017,45-49,691
+Germany,DE,2017,50 and over,16
+Germany,DE,2017,unknown,0
+Germany,DE,2018,under 15,240
+Germany,DE,2018,15-19,7458
+Germany,DE,2018,20-24,19832
+Germany,DE,2018,25-29,24361
+Germany,DE,2018,30-34,23773
+Germany,DE,2018,35-39,17652
+Germany,DE,2018,40-44,7025
+Germany,DE,2018,45-49,631
+Germany,DE,2018,50 and over,14
+Germany,DE,2018,unknown,0
+Germany,DE,2020,under 15,264
+Germany,DE,2020,15-19,6892
+Germany,DE,2020,20-24,19113
+Germany,DE,2020,25-29,22593
+Germany,DE,2020,30-34,24370
+Germany,DE,2020,35-39,18655
+Germany,DE,2020,40-44,7411
+Germany,DE,2020,45-49,627
+Germany,DE,2020,50 and over,23
+Germany,DE,2020,unknown,0
+Germany,DE,2022,under 15,284
+Germany,DE,2022,15-19,7048
+Germany,DE,2022,20-24,19591
+Germany,DE,2022,25-29,23339
+Germany,DE,2022,30-34,25195
+Germany,DE,2022,35-39,19675
+Germany,DE,2022,40-44,8144
+Germany,DE,2022,45-49,629
+Germany,DE,2022,50 and over,22
+Germany,DE,2022,unknown,0
+Germany,DE,2023,under 15,304
+Germany,DE,2023,15-19,7461
+Germany,DE,2023,20-24,20123
+Germany,DE,2023,25-29,23777
+Germany,DE,2023,30-34,25035
+Germany,DE,2023,35-39,20499
+Germany,DE,2023,40-44,8252
+Germany,DE,2023,45-49,747
+Germany,DE,2023,50 and over,20
+Germany,DE,2023,unknown,0
+Greece,GR,1991,under 15,7
+Greece,GR,1991,15-19,505
+Greece,GR,1991,20-24,5313
+Greece,GR,1991,30-34,4450
+Greece,GR,1991,40-44,756
+Greece,GR,1991,50 and over,7
+Greece,GR,1991,unknown,71
+Greece,GR,1992,under 15,5
+Greece,GR,1992,15-19,540
+Greece,GR,1992,20-24,5607
+Greece,GR,1992,30-34,4903
+Greece,GR,1992,40-44,804
+Greece,GR,1992,50 and over,14
+Greece,GR,1992,unknown,104
+Greece,GR,1993,under 15,5
+Greece,GR,1993,15-19,507
+Greece,GR,1993,20-24,5767
+Greece,GR,1993,30-34,5053
+Greece,GR,1993,40-44,849
+Greece,GR,1993,50 and over,11
+Greece,GR,1993,unknown,97
+Greece,GR,1994,under 15,9
+Greece,GR,1994,15-19,473
+Greece,GR,1994,20-24,5755
+Greece,GR,1994,30-34,5210
+Greece,GR,1994,40-44,944
+Greece,GR,1994,50 and over,12
+Greece,GR,1994,unknown,205
+Greece,GR,1995,under 15,12
+Greece,GR,1995,15-19,527
+Greece,GR,1995,20-24,6087
+Greece,GR,1995,30-34,5630
+Greece,GR,1995,40-44,964
+Greece,GR,1995,50 and over,52
+Greece,GR,1995,unknown,260
+Greece,GR,1996,under 15,17
+Greece,GR,1996,15-19,468
+Greece,GR,1996,20-24,5460
+Greece,GR,1996,30-34,5313
+Greece,GR,1996,40-44,1007
+Greece,GR,1996,50 and over,41
+Greece,GR,1996,unknown,236
+Greece,GR,1999,under 15,8
+Greece,GR,1999,15-19,480
+Greece,GR,1999,20-24,5048
+Greece,GR,1999,30-34,5158
+Greece,GR,1999,40-44,969
+Greece,GR,1999,50 and over,25
+Greece,GR,1999,unknown,136
+Greece,GR,2000,under 15,32
+Greece,GR,2000,15-19,657
+Greece,GR,2000,20-24,7113
+Greece,GR,2000,30-34,8255
+Greece,GR,2000,40-44,1540
+Greece,GR,2000,50 and over,48
+Greece,GR,2000,unknown,370
+Greece,GR,2001,under 15,16
+Greece,GR,2001,15-19,681
+Greece,GR,2001,20-24,8378
+Greece,GR,2001,30-34,10794
+Greece,GR,2001,40-44,1954
+Greece,GR,2001,50 and over,32
+Greece,GR,2001,unknown,368
+Greece,GR,2002,under 15,16
+Greece,GR,2002,15-19,648
+Greece,GR,2002,20-24,6528
+Greece,GR,2002,30-34,7320
+Greece,GR,2002,40-44,1338
+Greece,GR,2002,50 and over,48
+Greece,GR,2002,unknown,275
+Greece,GR,2003,under 15,8
+Greece,GR,2003,15-19,569
+Greece,GR,2003,20-24,5934
+Greece,GR,2003,30-34,7557
+Greece,GR,2003,40-44,1345
+Greece,GR,2003,50 and over,48
+Greece,GR,2003,unknown,321
+Hungary,HU,1995,under 15,275
+Hungary,HU,1995,15-19,12759
+Hungary,HU,1995,20-24,18362
+Hungary,HU,1995,25-29,15981
+Hungary,HU,1995,30-34,12607
+Hungary,HU,1995,35-39,11137
+Hungary,HU,1995,40-44,5206
+Hungary,HU,1995,45-49,282
+Hungary,HU,1995,50 and over,3
+Hungary,HU,1995,unknown,345
+Hungary,HU,1996,under 15,256
+Hungary,HU,1996,15-19,11405
+Hungary,HU,1996,20-24,18800
+Hungary,HU,1996,25-29,16692
+Hungary,HU,1996,30-34,12951
+Hungary,HU,1996,35-39,10623
+Hungary,HU,1996,40-44,5242
+Hungary,HU,1996,45-49,307
+Hungary,HU,1996,50 and over,5
+Hungary,HU,1996,unknown,319
+Hungary,HU,1997,under 15,226
+Hungary,HU,1997,15-19,10571
+Hungary,HU,1997,20-24,19090
+Hungary,HU,1997,25-29,16524
+Hungary,HU,1997,30-34,12641
+Hungary,HU,1997,35-39,9983
+Hungary,HU,1997,40-44,4935
+Hungary,HU,1997,45-49,341
+Hungary,HU,1997,50 and over,4
+Hungary,HU,1997,unknown,249
+Hungary,HU,1998,under 15,217
+Hungary,HU,1998,15-19,9362
+Hungary,HU,1998,20-24,17969
+Hungary,HU,1998,25-29,15484
+Hungary,HU,1998,30-34,12275
+Hungary,HU,1998,35-39,8714
+Hungary,HU,1998,40-44,4400
+Hungary,HU,1998,45-49,344
+Hungary,HU,1998,50 and over,3
+Hungary,HU,1998,unknown,203
+Hungary,HU,1999,under 15,194
+Hungary,HU,1999,15-19,8375
+Hungary,HU,1999,20-24,17207
+Hungary,HU,1999,25-29,15163
+Hungary,HU,1999,30-34,12152
+Hungary,HU,1999,35-39,8464
+Hungary,HU,1999,40-44,3876
+Hungary,HU,1999,45-49,316
+Hungary,HU,1999,50 and over,10
+Hungary,HU,1999,unknown,224
+Hungary,HU,2000,under 15,160
+Hungary,HU,2000,15-19,7163
+Hungary,HU,2000,20-24,15090
+Hungary,HU,2000,25-29,14033
+Hungary,HU,2000,30-34,11419
+Hungary,HU,2000,35-39,7488
+Hungary,HU,2000,40-44,3340
+Hungary,HU,2000,45-49,330
+Hungary,HU,2000,50 and over,9
+Hungary,HU,2000,unknown,217
+Hungary,HU,2001,under 15,175
+Hungary,HU,2001,15-19,6387
+Hungary,HU,2001,20-24,13485
+Hungary,HU,2001,25-29,13981
+Hungary,HU,2001,30-34,11378
+Hungary,HU,2001,35-39,7231
+Hungary,HU,2001,40-44,3209
+Hungary,HU,2001,45-49,263
+Hungary,HU,2001,50 and over,6
+Hungary,HU,2001,unknown,289
+Hungary,HU,2002,under 15,155
+Hungary,HU,2002,15-19,6337
+Hungary,HU,2002,20-24,12827
+Hungary,HU,2002,25-29,14353
+Hungary,HU,2002,30-34,11424
+Hungary,HU,2002,35-39,7475
+Hungary,HU,2002,40-44,2989
+Hungary,HU,2002,45-49,253
+Hungary,HU,2002,50 and over,12
+Hungary,HU,2002,unknown,250
+Hungary,HU,2003,under 15,189
+Hungary,HU,2003,15-19,6139
+Hungary,HU,2003,20-24,11600
+Hungary,HU,2003,25-29,13744
+Hungary,HU,2003,30-34,11097
+Hungary,HU,2003,35-39,7681
+Hungary,HU,2003,40-44,2876
+Hungary,HU,2003,45-49,233
+Hungary,HU,2003,50 and over,8
+Hungary,HU,2003,unknown,222
+Hungary,HU,2004,under 15,203
+Hungary,HU,2004,15-19,5978
+Hungary,HU,2004,20-24,11045
+Hungary,HU,2004,25-29,13678
+Hungary,HU,2004,30-34,10836
+Hungary,HU,2004,35-39,7701
+Hungary,HU,2004,40-44,2835
+Hungary,HU,2004,45-49,259
+Hungary,HU,2004,50 and over,4
+Hungary,HU,2004,unknown,0
+Hungary,HU,2005,under 15,195
+Hungary,HU,2005,15-19,5588
+Hungary,HU,2005,20-24,9786
+Hungary,HU,2005,25-29,11967
+Hungary,HU,2005,30-34,10712
+Hungary,HU,2005,35-39,7531
+Hungary,HU,2005,40-44,2679
+Hungary,HU,2005,45-49,224
+Hungary,HU,2005,50 and over,7
+Hungary,HU,2005,unknown,0
+Hungary,HU,2006,under 15,175
+Hungary,HU,2006,15-19,5325
+Hungary,HU,2006,20-24,9138
+Hungary,HU,2006,25-29,10984
+Hungary,HU,2006,30-34,10605
+Hungary,HU,2006,35-39,7369
+Hungary,HU,2006,40-44,2532
+Hungary,HU,2006,45-49,194
+Hungary,HU,2006,50 and over,2
+Hungary,HU,2006,unknown,0
+Hungary,HU,2007,under 15,184
+Hungary,HU,2007,15-19,5109
+Hungary,HU,2007,20-24,8607
+Hungary,HU,2007,25-29,9929
+Hungary,HU,2007,30-34,10228
+Hungary,HU,2007,35-39,7205
+Hungary,HU,2007,40-44,2430
+Hungary,HU,2007,45-49,172
+Hungary,HU,2007,50 and over,6
+Hungary,HU,2007,unknown,0
+Hungary,HU,2008,under 15,184
+Hungary,HU,2008,15-19,5179
+Hungary,HU,2008,20-24,8848
+Hungary,HU,2008,25-29,9434
+Hungary,HU,2008,30-34,10484
+Hungary,HU,2008,35-39,7136
+Hungary,HU,2008,40-44,2633
+Hungary,HU,2008,45-49,185
+Hungary,HU,2008,50 and over,6
+Hungary,HU,2008,unknown,0
+Hungary,HU,2009,under 15,164
+Hungary,HU,2009,15-19,5173
+Hungary,HU,2009,20-24,8573
+Hungary,HU,2009,25-29,8939
+Hungary,HU,2009,30-34,10357
+Hungary,HU,2009,35-39,7161
+Hungary,HU,2009,40-44,2643
+Hungary,HU,2009,45-49,168
+Hungary,HU,2009,50 and over,3
+Hungary,HU,2009,unknown,0
+Hungary,HU,2010,under 15,171
+Hungary,HU,2010,15-19,4849
+Hungary,HU,2010,20-24,8101
+Hungary,HU,2010,25-29,8299
+Hungary,HU,2010,30-34,9250
+Hungary,HU,2010,35-39,6962
+Hungary,HU,2010,40-44,2648
+Hungary,HU,2010,45-49,167
+Hungary,HU,2010,50 and over,2
+Hungary,HU,2010,unknown,0
+Hungary,HU,2011,under 15,170
+Hungary,HU,2011,15-19,4539
+Hungary,HU,2011,20-24,7841
+Hungary,HU,2011,25-29,7596
+Hungary,HU,2011,30-34,8390
+Hungary,HU,2011,35-39,7231
+Hungary,HU,2011,40-44,2563
+Hungary,HU,2011,45-49,110
+Hungary,HU,2011,50 and over,3
+Hungary,HU,2011,unknown,0
+Hungary,HU,2012,under 15,172
+Hungary,HU,2012,15-19,4353
+Hungary,HU,2012,20-24,7219
+Hungary,HU,2012,25-29,7237
+Hungary,HU,2012,30-34,7522
+Hungary,HU,2012,35-39,6952
+Hungary,HU,2012,40-44,2500
+Hungary,HU,2012,45-49,158
+Hungary,HU,2012,50 and over,5
+Hungary,HU,2012,unknown,0
+Hungary,HU,2013,under 15,168
+Hungary,HU,2013,15-19,4423
+Hungary,HU,2013,20-24,7335
+Hungary,HU,2013,25-29,6935
+Hungary,HU,2013,30-34,6839
+Hungary,HU,2013,35-39,6624
+Hungary,HU,2013,40-44,2406
+Hungary,HU,2013,45-49,160
+Hungary,HU,2013,50 and over,1
+Hungary,HU,2013,unknown,0
+Hungary,HU,2014,under 15,161
+Hungary,HU,2014,15-19,4245
+Hungary,HU,2014,20-24,7109
+Hungary,HU,2014,25-29,6562
+Hungary,HU,2014,30-34,6035
+Hungary,HU,2014,35-39,6066
+Hungary,HU,2014,40-44,2325
+Hungary,HU,2014,45-49,157
+Hungary,HU,2014,50 and over,3
+Hungary,HU,2014,unknown,0
+Hungary,HU,2015,under 15,161
+Hungary,HU,2015,15-19,4072
+Hungary,HU,2015,20-24,6955
+Hungary,HU,2015,25-29,6350
+Hungary,HU,2015,30-34,5570
+Hungary,HU,2015,35-39,5566
+Hungary,HU,2015,40-44,2354
+Hungary,HU,2015,45-49,145
+Hungary,HU,2015,50 and over,3
+Hungary,HU,2015,unknown,0
+Hungary,HU,2016,under 15,177
+Hungary,HU,2016,15-19,3899
+Hungary,HU,2016,20-24,6973
+Hungary,HU,2016,25-29,6245
+Hungary,HU,2016,30-34,5469
+Hungary,HU,2016,35-39,5196
+Hungary,HU,2016,40-44,2331
+Hungary,HU,2016,45-49,149
+Hungary,HU,2016,50 and over,0
+Hungary,HU,2016,unknown,0
+Hungary,HU,2017,under 15,140
+Hungary,HU,2017,15-19,3701
+Hungary,HU,2017,20-24,6611
+Hungary,HU,2017,25-29,6006
+Hungary,HU,2017,30-34,5182
+Hungary,HU,2017,35-39,4460
+Hungary,HU,2017,40-44,2243
+Hungary,HU,2017,45-49,148
+Hungary,HU,2017,50 and over,5
+Hungary,HU,2017,unknown,0
+Hungary,HU,2018,under 15,125
+Hungary,HU,2018,15-19,3472
+Hungary,HU,2018,20-24,6328
+Hungary,HU,2018,25-29,5915
+Hungary,HU,2018,30-34,4761
+Hungary,HU,2018,35-39,4073
+Hungary,HU,2018,40-44,2121
+Hungary,HU,2018,45-49,145
+Hungary,HU,2018,50 and over,1
+Hungary,HU,2018,unknown,0
+Hungary,HU,2019,under 15,155
+Hungary,HU,2019,15-19,3342
+Hungary,HU,2019,20-24,6174
+Hungary,HU,2019,25-29,5743
+Hungary,HU,2019,30-34,4640
+Hungary,HU,2019,35-39,3667
+Hungary,HU,2019,40-44,1928
+Hungary,HU,2019,45-49,134
+Hungary,HU,2019,50 and over,0
+Hungary,HU,2019,unknown,0
+Hungary,HU,2020,under 15,139
+Hungary,HU,2020,15-19,2969
+Hungary,HU,2020,20-24,5847
+Hungary,HU,2020,25-29,5485
+Hungary,HU,2020,30-34,4279
+Hungary,HU,2020,35-39,3334
+Hungary,HU,2020,40-44,1705
+Hungary,HU,2020,45-49,142
+Hungary,HU,2020,50 and over,1
+Hungary,HU,2020,unknown,0
+Hungary,HU,2021,under 15,111
+Hungary,HU,2021,15-19,2647
+Hungary,HU,2021,20-24,5262
+Hungary,HU,2021,25-29,5152
+Hungary,HU,2021,30-34,4188
+Hungary,HU,2021,35-39,2975
+Hungary,HU,2021,40-44,1443
+Hungary,HU,2021,45-49,126
+Hungary,HU,2021,50 and over,3
+Hungary,HU,2021,unknown,0
+Hungary,HU,2022,under 15,125
+Hungary,HU,2022,15-19,2647
+Hungary,HU,2022,20-24,5217
+Hungary,HU,2022,25-29,5213
+Hungary,HU,2022,30-34,4223
+Hungary,HU,2022,35-39,2917
+Hungary,HU,2022,40-44,1305
+Hungary,HU,2022,45-49,130
+Hungary,HU,2022,50 and over,2
+Hungary,HU,2022,unknown,0
+Hungary,HU,2023,under 15,104
+Hungary,HU,2023,15-19,2570
+Hungary,HU,2023,20-24,5132
+Hungary,HU,2023,25-29,5075
+Hungary,HU,2023,30-34,4145
+Hungary,HU,2023,35-39,2851
+Hungary,HU,2023,40-44,1127
+Hungary,HU,2023,45-49,131
+Hungary,HU,2023,50 and over,1
+Hungary,HU,2023,unknown,0
+Iceland,IS,1980,under 15,0
+Iceland,IS,1980,15-19,116
+Iceland,IS,1980,20-24,136
+Iceland,IS,1980,25-29,98
+Iceland,IS,1980,30-34,77
+Iceland,IS,1980,35-39,57
+Iceland,IS,1980,40-44,19
+Iceland,IS,1980,unknown,20
+Iceland,IS,1987,15-19,156
+Iceland,IS,1987,20-24,198
+Iceland,IS,1987,25-29,132
+Iceland,IS,1987,30-34,99
+Iceland,IS,1987,35-39,72
+Iceland,IS,1987,40-44,33
+Iceland,IS,1987,45-49,5
+Iceland,IS,1987,50 and over,0
+Iceland,IS,1987,unknown,0
+Iceland,IS,1988,15-19,143
+Iceland,IS,1988,20-24,186
+Iceland,IS,1988,25-29,155
+Iceland,IS,1988,30-34,93
+Iceland,IS,1988,35-39,69
+Iceland,IS,1988,40-44,27
+Iceland,IS,1988,45-49,0
+Iceland,IS,1988,50 and over,0
+Iceland,IS,1988,unknown,0
+Iceland,IS,1989,15-19,129
+Iceland,IS,1989,20-24,193
+Iceland,IS,1989,25-29,129
+Iceland,IS,1989,30-34,120
+Iceland,IS,1989,35-39,67
+Iceland,IS,1989,40-44,32
+Iceland,IS,1989,45-49,0
+Iceland,IS,1989,50 and over,0
+Iceland,IS,1989,unknown,0
+Iceland,IS,1990,15-19,163
+Iceland,IS,1990,20-24,194
+Iceland,IS,1990,25-29,120
+Iceland,IS,1990,30-34,107
+Iceland,IS,1990,35-39,89
+Iceland,IS,1990,40-44,36
+Iceland,IS,1990,45-49,5
+Iceland,IS,1990,unknown,0
+Iceland,IS,1991,under 15,2
+Iceland,IS,1991,15-19,132
+Iceland,IS,1991,20-24,185
+Iceland,IS,1991,25-29,142
+Iceland,IS,1991,30-34,89
+Iceland,IS,1991,35-39,61
+Iceland,IS,1991,40-44,42
+Iceland,IS,1991,45-49,5
+Iceland,IS,1991,unknown,0
+Iceland,IS,1992,under 15,0
+Iceland,IS,1992,15-19,146
+Iceland,IS,1992,20-24,207
+Iceland,IS,1992,25-29,147
+Iceland,IS,1992,30-34,119
+Iceland,IS,1992,35-39,78
+Iceland,IS,1992,40-44,43
+Iceland,IS,1992,45-49,3
+Iceland,IS,1992,unknown,0
+Iceland,IS,1995,under 15,0
+Iceland,IS,1995,15-19,158
+Iceland,IS,1995,20-24,263
+Iceland,IS,1995,25-29,143
+Iceland,IS,1995,30-34,115
+Iceland,IS,1995,35-39,90
+Iceland,IS,1995,40-44,34
+Iceland,IS,1995,45-49,4
+Iceland,IS,1995,unknown,0
+Iceland,IS,1996,under 15,8
+Iceland,IS,1996,15-19,207
+Iceland,IS,1996,20-24,233
+Iceland,IS,1996,25-29,167
+Iceland,IS,1996,30-34,108
+Iceland,IS,1996,35-39,102
+Iceland,IS,1996,40-44,29
+Iceland,IS,1996,45-49,4
+Iceland,IS,1996,unknown,0
+Iceland,IS,1998,under 15,11
+Iceland,IS,1998,15-19,252
+Iceland,IS,1998,20-24,231
+Iceland,IS,1998,25-29,163
+Iceland,IS,1998,30-34,115
+Iceland,IS,1998,35-39,100
+Iceland,IS,1998,40-44,39
+Iceland,IS,1998,45-49,3
+Iceland,IS,1998,unknown,0
+Iceland,IS,1999,under 15,7
+Iceland,IS,1999,15-19,218
+Iceland,IS,1999,20-24,257
+Iceland,IS,1999,25-29,192
+Iceland,IS,1999,30-34,126
+Iceland,IS,1999,35-39,97
+Iceland,IS,1999,40-44,36
+Iceland,IS,1999,45-49,2
+Iceland,IS,1999,50 and over,0
+Iceland,IS,1999,unknown,0
+Iceland,IS,2000,under 15,8
+Iceland,IS,2000,15-19,257
+Iceland,IS,2000,20-24,241
+Iceland,IS,2000,25-29,209
+Iceland,IS,2000,30-34,132
+Iceland,IS,2000,35-39,93
+Iceland,IS,2000,40-44,46
+Iceland,IS,2000,45-49,1
+Iceland,IS,2000,50 and over,0
+Iceland,IS,2000,unknown,0
+Iceland,IS,2003,under 15,8
+Iceland,IS,2003,15-19,185
+Iceland,IS,2003,20-24,258
+Iceland,IS,2003,25-29,168
+Iceland,IS,2003,30-34,171
+Iceland,IS,2003,35-39,109
+Iceland,IS,2003,40-44,49
+Iceland,IS,2003,45-49,3
+Iceland,IS,2003,50 and over,0
+Iceland,IS,2003,unknown,0
+Iceland,IS,2004,under 15,7
+Iceland,IS,2004,15-19,201
+Iceland,IS,2004,20-24,243
+Iceland,IS,2004,25-29,155
+Iceland,IS,2004,30-34,126
+Iceland,IS,2004,35-39,99
+Iceland,IS,2004,40-44,54
+Iceland,IS,2004,45-49,4
+Iceland,IS,2004,50 and over,0
+Iceland,IS,2004,unknown,0
+Iceland,IS,2006,under 15,0
+Iceland,IS,2006,15-19,163
+Iceland,IS,2006,20-24,253
+Iceland,IS,2006,25-29,193
+Iceland,IS,2006,30-34,127
+Iceland,IS,2006,35-39,82
+Iceland,IS,2006,40-44,45
+Iceland,IS,2006,45-49,2
+Iceland,IS,2006,50 and over,0
+Iceland,IS,2006,unknown,0
+Iceland,IS,2008,under 15,0
+Iceland,IS,2008,15-19,175
+Iceland,IS,2008,20-24,237
+Iceland,IS,2008,25-29,220
+Iceland,IS,2008,30-34,150
+Iceland,IS,2008,35-39,107
+Iceland,IS,2008,40-44,59
+Iceland,IS,2008,45-49,9
+Iceland,IS,2008,50 and over,0
+Iceland,IS,2008,unknown,0
+Iceland,IS,2009,under 15,1
+Iceland,IS,2009,15-19,139
+Iceland,IS,2009,20-24,262
+Iceland,IS,2009,25-29,244
+Iceland,IS,2009,30-34,152
+Iceland,IS,2009,35-39,107
+Iceland,IS,2009,40-44,56
+Iceland,IS,2009,45-49,10
+Iceland,IS,2009,50 and over,0
+Iceland,IS,2009,unknown,0
+Iceland,IS,2011,under 15,2
+Iceland,IS,2011,15-19,174
+Iceland,IS,2011,20-24,289
+Iceland,IS,2011,25-29,187
+Iceland,IS,2011,30-34,169
+Iceland,IS,2011,35-39,109
+Iceland,IS,2011,40-44,35
+Iceland,IS,2011,45-49,4
+Iceland,IS,2011,50 and over,0
+Iceland,IS,2011,unknown,0
+Iceland,IS,2017,under 15,2
+Iceland,IS,2017,15-19,134
+Iceland,IS,2017,20-24,274
+Iceland,IS,2017,25-29,278
+Iceland,IS,2017,30-34,163
+Iceland,IS,2017,35-39,122
+Iceland,IS,2017,40-44,65
+Iceland,IS,2017,45-49,6
+Iceland,IS,2017,50 and over,0
+Iceland,IS,2017,unknown,0
+Iceland,IS,2018,under 15,1
+Iceland,IS,2018,15-19,120
+Iceland,IS,2018,20-24,261
+Iceland,IS,2018,25-29,288
+Iceland,IS,2018,30-34,164
+Iceland,IS,2018,35-39,160
+Iceland,IS,2018,40-44,50
+Iceland,IS,2018,45-49,5
+Iceland,IS,2018,50 and over,0
+Iceland,IS,2018,unknown,0
+Italy,IT,1980,15-19,16576
+Italy,IT,1980,20-24,44710
+Italy,IT,1980,25-29,48471
+Italy,IT,1980,30-34,49158
+Italy,IT,1980,35-39,34787
+Italy,IT,1980,40-44,16614
+Italy,IT,1980,45-49,1728
+Italy,IT,1980,50 and over,104
+Italy,IT,1980,unknown,910
+Italy,IT,1981,15-19,17702
+Italy,IT,1981,20-24,46391
+Italy,IT,1981,25-29,49056
+Italy,IT,1981,30-34,49917
+Italy,IT,1981,35-39,35294
+Italy,IT,1981,40-44,17438
+Italy,IT,1981,45-49,1736
+Italy,IT,1981,50 and over,124
+Italy,IT,1981,unknown,884
+Italy,IT,1982,15-19,19296
+Italy,IT,1982,20-24,48423
+Italy,IT,1982,25-29,52153
+Italy,IT,1982,30-34,51131
+Italy,IT,1982,35-39,38660
+Italy,IT,1982,40-44,18076
+Italy,IT,1982,45-49,1742
+Italy,IT,1982,50 and over,99
+Italy,IT,1982,unknown,1177
+Italy,IT,1983,15-19,19053
+Italy,IT,1983,20-24,49305
+Italy,IT,1983,25-29,51918
+Italy,IT,1983,30-34,49773
+Italy,IT,1983,35-39,39996
+Italy,IT,1983,40-44,17745
+Italy,IT,1983,45-49,1875
+Italy,IT,1983,50 and over,74
+Italy,IT,1983,unknown,1132
+Italy,IT,1984,15-19,18318
+Italy,IT,1984,20-24,47867
+Italy,IT,1984,25-29,51420
+Italy,IT,1984,30-34,48247
+Italy,IT,1984,35-39,41884
+Italy,IT,1984,40-44,17507
+Italy,IT,1984,45-49,1857
+Italy,IT,1984,50 and over,129
+Italy,IT,1984,unknown,881
+Italy,IT,1985,15-19,15954
+Italy,IT,1985,20-24,44379
+Italy,IT,1985,25-29,47487
+Italy,IT,1985,30-34,44750
+Italy,IT,1985,35-39,38853
+Italy,IT,1985,40-44,16117
+Italy,IT,1985,45-49,1873
+Italy,IT,1985,50 and over,222
+Italy,IT,1985,unknown,830
+Italy,IT,1986,15-19,14504
+Italy,IT,1986,20-24,41190
+Italy,IT,1986,25-29,44634
+Italy,IT,1986,30-34,42087
+Italy,IT,1986,35-39,36783
+Italy,IT,1986,40-44,15323
+Italy,IT,1986,45-49,1796
+Italy,IT,1986,50 and over,136
+Italy,IT,1986,unknown,594
+Italy,IT,1987,15-19,13917
+Italy,IT,1987,20-24,39444
+Italy,IT,1987,25-29,42764
+Italy,IT,1987,30-34,41177
+Italy,IT,1987,35-39,34690
+Italy,IT,1987,40-44,15869
+Italy,IT,1987,45-49,1718
+Italy,IT,1987,50 and over,96
+Italy,IT,1987,unknown,618
+Italy,IT,1988,15-19,12857
+Italy,IT,1988,20-24,36789
+Italy,IT,1988,25-29,40105
+Italy,IT,1988,30-34,38401
+Italy,IT,1988,35-39,32080
+Italy,IT,1988,40-44,15775
+Italy,IT,1988,45-49,1545
+Italy,IT,1988,50 and over,103
+Italy,IT,1988,unknown,671
+Italy,IT,1989,15-19,12527
+Italy,IT,1989,20-24,34733
+Italy,IT,1989,25-29,39352
+Italy,IT,1989,30-34,37205
+Italy,IT,1989,35-39,30311
+Italy,IT,1989,40-44,15039
+Italy,IT,1989,45-49,1485
+Italy,IT,1989,50 and over,88
+Italy,IT,1989,unknown,508
+Italy,IT,1990,15-19,12005
+Italy,IT,1990,20-24,32912
+Italy,IT,1990,25-29,38731
+Italy,IT,1990,30-34,36515
+Italy,IT,1990,35-39,29432
+Italy,IT,1990,40-44,14490
+Italy,IT,1990,45-49,1342
+Italy,IT,1990,unknown,389
+Italy,IT,1991,under 15,115
+Italy,IT,1991,15-19,11447
+Italy,IT,1991,20-24,31313
+Italy,IT,1991,25-29,37148
+Italy,IT,1991,30-34,35122
+Italy,IT,1991,35-39,28307
+Italy,IT,1991,40-44,13997
+Italy,IT,1991,45-49,1324
+Italy,IT,1991,unknown,532
+Italy,IT,1992,15-19,11638
+Italy,IT,1992,20-24,30017
+Italy,IT,1992,25-29,35654
+Italy,IT,1992,30-34,33644
+Italy,IT,1992,35-39,26819
+Italy,IT,1992,40-44,12721
+Italy,IT,1992,45-49,1338
+Italy,IT,1992,unknown,364
+Italy,IT,1993,under 15,79
+Italy,IT,1993,15-19,11890
+Italy,IT,1993,20-24,28945
+Italy,IT,1993,25-29,34712
+Italy,IT,1993,30-34,32988
+Italy,IT,1993,35-39,25908
+Italy,IT,1993,40-44,11747
+Italy,IT,1993,45-49,1223
+Italy,IT,1993,unknown,39
+Italy,IT,1994,15-19,10932
+Italy,IT,1994,20-24,27557
+Italy,IT,1994,25-29,32157
+Italy,IT,1994,30-34,31541
+Italy,IT,1994,35-39,24359
+Italy,IT,1994,40-44,10783
+Italy,IT,1994,45-49,1130
+Italy,IT,1994,unknown,455
+Italy,IT,1995,15-19,10918
+Italy,IT,1995,20-24,27378
+Italy,IT,1995,25-29,31129
+Italy,IT,1995,30-34,30962
+Italy,IT,1995,35-39,24175
+Italy,IT,1995,40-44,10782
+Italy,IT,1995,45-49,1090
+Italy,IT,1995,unknown,359
+Italy,IT,1996,under 15,216
+Italy,IT,1996,15-19,11208
+Italy,IT,1996,20-24,27864
+Italy,IT,1996,25-29,30893
+Italy,IT,1996,30-34,31678
+Italy,IT,1996,35-39,24633
+Italy,IT,1996,40-44,10892
+Italy,IT,1996,45-49,1008
+Italy,IT,1996,unknown,518
+Italy,IT,1997,under 15,212
+Italy,IT,1997,15-19,11011
+Italy,IT,1997,20-24,28019
+Italy,IT,1997,25-29,31479
+Italy,IT,1997,30-34,31738
+Italy,IT,1997,35-39,25030
+Italy,IT,1997,40-44,10612
+Italy,IT,1997,45-49,1004
+Italy,IT,1997,unknown,1032
+Italy,IT,1998,under 15,177
+Italy,IT,1998,15-19,10941
+Italy,IT,1998,20-24,28273
+Italy,IT,1998,25-29,31302
+Italy,IT,1998,30-34,30952
+Italy,IT,1998,35-39,24488
+Italy,IT,1998,40-44,10628
+Italy,IT,1998,45-49,1056
+Italy,IT,1998,unknown,501
+Italy,IT,1999,under 15,223
+Italy,IT,1999,15-19,11160
+Italy,IT,1999,20-24,28139
+Italy,IT,1999,25-29,31438
+Italy,IT,1999,30-34,30961
+Italy,IT,1999,35-39,25101
+Italy,IT,1999,40-44,10416
+Italy,IT,1999,45-49,974
+Italy,IT,1999,50 and over,0
+Italy,IT,1999,unknown,257
+Italy,IT,2000,under 15,223
+Italy,IT,2000,15-19,11160
+Italy,IT,2000,20-24,28139
+Italy,IT,2000,25-29,31438
+Italy,IT,2000,30-34,30961
+Italy,IT,2000,35-39,25101
+Italy,IT,2000,40-44,10416
+Italy,IT,2000,45-49,974
+Italy,IT,2000,50 and over,0
+Italy,IT,2000,unknown,257
+Italy,IT,2001,under 15,223
+Italy,IT,2001,15-19,10470
+Italy,IT,2001,20-24,26222
+Italy,IT,2001,25-29,30348
+Italy,IT,2001,30-34,29449
+Italy,IT,2001,35-39,24043
+Italy,IT,2001,40-44,9992
+Italy,IT,2001,45-49,852
+Italy,IT,2001,50 and over,0
+Italy,IT,2001,unknown,412
+Italy,IT,2002,under 15,245
+Italy,IT,2002,15-19,10359
+Italy,IT,2002,20-24,25605
+Italy,IT,2002,25-29,30252
+Italy,IT,2002,30-34,29117
+Italy,IT,2002,35-39,24138
+Italy,IT,2002,40-44,10009
+Italy,IT,2002,45-49,841
+Italy,IT,2002,50 and over,0
+Italy,IT,2002,unknown,432
+Italy,IT,2003,under 15,255
+Italy,IT,2003,15-19,9725
+Italy,IT,2003,20-24,24074
+Italy,IT,2003,25-29,28656
+Italy,IT,2003,30-34,27794
+Italy,IT,2003,35-39,22877
+Italy,IT,2003,40-44,9580
+Italy,IT,2003,45-49,760
+Italy,IT,2003,50 and over,0
+Italy,IT,2003,unknown,361
+Italy,IT,2004,under 15,260
+Italy,IT,2004,15-19,10896
+Italy,IT,2004,20-24,25870
+Italy,IT,2004,25-29,31160
+Italy,IT,2004,30-34,31112
+Italy,IT,2004,35-39,25701
+Italy,IT,2004,40-44,11048
+Italy,IT,2004,45-49,834
+Italy,IT,2004,50 and over,0
+Italy,IT,2004,unknown,235
+Italy,IT,2005,under 15,260
+Italy,IT,2005,15-19,10268
+Italy,IT,2005,20-24,24122
+Italy,IT,2005,25-29,28840
+Italy,IT,2005,30-34,29310
+Italy,IT,2005,35-39,24615
+Italy,IT,2005,40-44,10746
+Italy,IT,2005,45-49,879
+Italy,IT,2005,50 and over,32
+Italy,IT,2005,unknown,200
+Italy,IT,2006,under 15,274
+Italy,IT,2006,15-19,10464
+Italy,IT,2006,20-24,23546
+Italy,IT,2006,25-29,27291
+Italy,IT,2006,30-34,28387
+Italy,IT,2006,35-39,24019
+Italy,IT,2006,40-44,10697
+Italy,IT,2006,45-49,925
+Italy,IT,2006,50 and over,20
+Italy,IT,2006,unknown,159
+Italy,IT,2007,under 15,273
+Italy,IT,2007,15-19,10659
+Italy,IT,2007,20-24,23048
+Italy,IT,2007,25-29,26688
+Italy,IT,2007,30-34,28526
+Italy,IT,2007,35-39,24208
+Italy,IT,2007,40-44,10573
+Italy,IT,2007,45-49,936
+Italy,IT,2007,50 and over,28
+Italy,IT,2007,unknown,177
+Italy,IT,2008,under 15,270
+Italy,IT,2008,15-19,10020
+Italy,IT,2008,20-24,21881
+Italy,IT,2008,25-29,24481
+Italy,IT,2008,30-34,27029
+Italy,IT,2008,35-39,23354
+Italy,IT,2008,40-44,10777
+Italy,IT,2008,45-49,928
+Italy,IT,2008,50 and over,23
+Italy,IT,2008,unknown,128
+Italy,IT,2009,under 15,236
+Italy,IT,2009,15-19,9603
+Italy,IT,2009,20-24,20950
+Italy,IT,2009,25-29,23302
+Italy,IT,2009,30-34,25699
+Italy,IT,2009,35-39,22916
+Italy,IT,2009,40-44,10228
+Italy,IT,2009,45-49,955
+Italy,IT,2009,50 and over,25
+Italy,IT,2009,unknown,879
+Italy,IT,2010,under 15,258
+Italy,IT,2010,15-19,9299
+Italy,IT,2010,20-24,20649
+Italy,IT,2010,25-29,22898
+Italy,IT,2010,30-34,24807
+Italy,IT,2010,35-39,22996
+Italy,IT,2010,40-44,10436
+Italy,IT,2010,45-49,956
+Italy,IT,2010,50 and over,38
+Italy,IT,2010,unknown,126
+Italy,IT,2011,under 15,280
+Italy,IT,2011,15-19,8950
+Italy,IT,2011,20-24,20316
+Italy,IT,2011,25-29,22466
+Italy,IT,2011,30-34,23949
+Italy,IT,2011,35-39,22659
+Italy,IT,2011,40-44,10335
+Italy,IT,2011,45-49,956
+Italy,IT,2011,50 and over,34
+Italy,IT,2011,unknown,96
+Italy,IT,2012,under 15,262
+Italy,IT,2012,15-19,8355
+Italy,IT,2012,20-24,19065
+Italy,IT,2012,25-29,20955
+Italy,IT,2012,30-34,22214
+Italy,IT,2012,35-39,21530
+Italy,IT,2012,40-44,9808
+Italy,IT,2012,45-49,889
+Italy,IT,2012,50 and over,42
+Italy,IT,2012,unknown,71
+Italy,IT,2013,under 15,218
+Italy,IT,2013,15-19,7965
+Italy,IT,2013,20-24,18058
+Italy,IT,2013,25-29,20400
+Italy,IT,2013,30-34,21505
+Italy,IT,2013,35-39,21069
+Italy,IT,2013,40-44,10084
+Italy,IT,2013,45-49,926
+Italy,IT,2013,50 and over,33
+Italy,IT,2013,unknown,84
+Italy,IT,2014,under 15,225
+Italy,IT,2014,15-19,7255
+Italy,IT,2014,20-24,16412
+Italy,IT,2014,25-29,19395
+Italy,IT,2014,30-34,20493
+Italy,IT,2014,35-39,20280
+Italy,IT,2014,40-44,10062
+Italy,IT,2014,45-49,887
+Italy,IT,2014,50 and over,36
+Italy,IT,2014,unknown,355
+Italy,IT,2016,under 15,165
+Italy,IT,2016,15-19,6275
+Italy,IT,2016,20-24,14675
+Italy,IT,2016,25-29,17314
+Italy,IT,2016,30-34,18188
+Italy,IT,2016,35-39,17724
+Italy,IT,2016,40-44,9562
+Italy,IT,2016,45-49,911
+Italy,IT,2016,50 and over,30
+Italy,IT,2016,unknown,30
+Italy,IT,2017,under 15,136
+Italy,IT,2017,15-19,5884
+Italy,IT,2017,20-24,14102
+Italy,IT,2017,25-29,16604
+Italy,IT,2017,30-34,17232
+Italy,IT,2017,35-39,16618
+Italy,IT,2017,40-44,8972
+Italy,IT,2017,45-49,879
+Italy,IT,2017,50 and over,22
+Italy,IT,2017,unknown,48
+Italy,IT,2018,under 15,143
+Italy,IT,2018,15-19,5493
+Italy,IT,2018,20-24,13336
+Italy,IT,2018,25-29,15553
+Italy,IT,2018,30-34,16722
+Italy,IT,2018,35-39,15394
+Italy,IT,2018,40-44,8480
+Italy,IT,2018,45-49,852
+Italy,IT,2018,50 and over,23
+Italy,IT,2018,unknown,48
+Italy,IT,2020,under 15,120
+Italy,IT,2020,15-19,4098
+Italy,IT,2020,20-24,10725
+Italy,IT,2020,25-29,13236
+Italy,IT,2020,30-34,15155
+Italy,IT,2020,35-39,14216
+Italy,IT,2020,40-44,7290
+Italy,IT,2020,45-49,816
+Italy,IT,2020,50 and over,34
+Italy,IT,2020,unknown,67
+Italy,IT,2021,under 15,119
+Italy,IT,2021,15-19,4198
+Italy,IT,2021,20-24,10352
+Italy,IT,2021,25-29,12575
+Italy,IT,2021,30-34,14517
+Italy,IT,2021,35-39,13564
+Italy,IT,2021,40-44,7139
+Italy,IT,2021,45-49,768
+Italy,IT,2021,50 and over,44
+Italy,IT,2021,unknown,31
+Italy,IT,2022,under 15,160
+Italy,IT,2022,15-19,4597
+Italy,IT,2022,20-24,11083
+Italy,IT,2022,25-29,13300
+Italy,IT,2022,30-34,15096
+Italy,IT,2022,35-39,13687
+Italy,IT,2022,40-44,6781
+Italy,IT,2022,45-49,686
+Italy,IT,2022,50 and over,35
+Italy,IT,2022,unknown,24
+Italy,IT,2024,under 15,134
+Italy,IT,2024,15-19,4998
+Italy,IT,2024,20-24,11249
+Italy,IT,2024,25-29,13084
+Italy,IT,2024,30-34,14780
+Italy,IT,2024,35-39,13673
+Italy,IT,2024,40-44,6513
+Italy,IT,2024,45-49,698
+Italy,IT,2024,50 and over,20
+Italy,IT,2024,unknown,13
+Latvia,LV,1996,under 15,25
+Latvia,LV,1996,15-19,2538
+Latvia,LV,1996,20-24,16764
+Latvia,LV,1996,35-39,4900
+Latvia,LV,1996,unknown,0
+Latvia,LV,1997,under 15,20
+Latvia,LV,1997,15-19,2489
+Latvia,LV,1997,20-24,14990
+Latvia,LV,1997,35-39,4269
+Latvia,LV,1997,unknown,0
+Latvia,LV,1999,under 15,11
+Latvia,LV,1999,15-19,1766
+Latvia,LV,1999,20-24,4197
+Latvia,LV,1999,25-29,4586
+Latvia,LV,1999,30-34,3678
+Latvia,LV,1999,35-39,2661
+Latvia,LV,1999,40-44,1045
+Latvia,LV,1999,45-49,86
+Latvia,LV,1999,50 and over,1
+Latvia,LV,1999,unknown,0
+Latvia,LV,2000,under 15,7
+Latvia,LV,2000,15-19,1595
+Latvia,LV,2000,20-24,4043
+Latvia,LV,2000,25-29,4282
+Latvia,LV,2000,30-34,3510
+Latvia,LV,2000,35-39,2652
+Latvia,LV,2000,40-44,1055
+Latvia,LV,2000,45-49,91
+Latvia,LV,2000,50 and over,5
+Latvia,LV,2000,unknown,0
+Latvia,LV,2001,under 15,9
+Latvia,LV,2001,15-19,1476
+Latvia,LV,2001,20-24,3678
+Latvia,LV,2001,25-29,3683
+Latvia,LV,2001,30-34,3318
+Latvia,LV,2001,35-39,2284
+Latvia,LV,2001,40-44,1076
+Latvia,LV,2001,45-49,116
+Latvia,LV,2001,50 and over,7
+Latvia,LV,2001,unknown,0
+Latvia,LV,2002,under 15,8
+Latvia,LV,2002,15-19,1518
+Latvia,LV,2002,20-24,3529
+Latvia,LV,2002,25-29,3459
+Latvia,LV,2002,30-34,2985
+Latvia,LV,2002,35-39,2078
+Latvia,LV,2002,40-44,988
+Latvia,LV,2002,45-49,107
+Latvia,LV,2002,50 and over,13
+Latvia,LV,2002,unknown,0
+Latvia,LV,2003,under 15,13
+Latvia,LV,2003,15-19,1527
+Latvia,LV,2003,20-24,3458
+Latvia,LV,2003,25-29,3344
+Latvia,LV,2003,30-34,3030
+Latvia,LV,2003,35-39,2131
+Latvia,LV,2003,40-44,939
+Latvia,LV,2003,45-49,65
+Latvia,LV,2003,50 and over,1
+Latvia,LV,2003,unknown,0
+Latvia,LV,2004,under 15,12
+Latvia,LV,2004,15-19,1496
+Latvia,LV,2004,20-24,3279
+Latvia,LV,2004,25-29,3209
+Latvia,LV,2004,30-34,2793
+Latvia,LV,2004,35-39,1962
+Latvia,LV,2004,40-44,863
+Latvia,LV,2004,45-49,108
+Latvia,LV,2004,50 and over,1
+Latvia,LV,2004,unknown,0
+Latvia,LV,2005,under 15,11
+Latvia,LV,2005,15-19,1427
+Latvia,LV,2005,20-24,3216
+Latvia,LV,2005,25-29,2924
+Latvia,LV,2005,30-34,2517
+Latvia,LV,2005,35-39,1853
+Latvia,LV,2005,40-44,762
+Latvia,LV,2005,45-49,75
+Latvia,LV,2005,50 and over,0
+Latvia,LV,2005,unknown,0
+Latvia,LV,2006,under 15,10
+Latvia,LV,2006,15-19,1318
+Latvia,LV,2006,20-24,2795
+Latvia,LV,2006,25-29,2639
+Latvia,LV,2006,30-34,2378
+Latvia,LV,2006,35-39,1845
+Latvia,LV,2006,40-44,777
+Latvia,LV,2006,45-49,62
+Latvia,LV,2006,50 and over,1
+Latvia,LV,2006,unknown,0
+Latvia,LV,2007,under 15,14
+Latvia,LV,2007,15-19,1387
+Latvia,LV,2007,20-24,2845
+Latvia,LV,2007,25-29,2615
+Latvia,LV,2007,30-34,2272
+Latvia,LV,2007,35-39,1819
+Latvia,LV,2007,40-44,758
+Latvia,LV,2007,45-49,101
+Latvia,LV,2007,50 and over,3
+Latvia,LV,2007,unknown,0
+Latvia,LV,2008,under 15,9
+Latvia,LV,2008,15-19,1151
+Latvia,LV,2008,20-24,2473
+Latvia,LV,2008,25-29,2278
+Latvia,LV,2008,30-34,2127
+Latvia,LV,2008,35-39,1696
+Latvia,LV,2008,40-44,617
+Latvia,LV,2008,45-49,73
+Latvia,LV,2008,50 and over,1
+Latvia,LV,2008,unknown,0
+Latvia,LV,2009,under 15,6
+Latvia,LV,2009,15-19,794
+Latvia,LV,2009,20-24,2046
+Latvia,LV,2009,25-29,2031
+Latvia,LV,2009,30-34,1794
+Latvia,LV,2009,35-39,1483
+Latvia,LV,2009,40-44,642
+Latvia,LV,2009,45-49,83
+Latvia,LV,2009,50 and over,2
+Latvia,LV,2009,unknown,0
+Latvia,LV,2010,under 15,6
+Latvia,LV,2010,15-19,670
+Latvia,LV,2010,20-24,1801
+Latvia,LV,2010,25-29,1706
+Latvia,LV,2010,30-34,1485
+Latvia,LV,2010,35-39,1272
+Latvia,LV,2010,40-44,455
+Latvia,LV,2010,45-49,48
+Latvia,LV,2010,50 and over,0
+Latvia,LV,2010,unknown,0
+Latvia,LV,2011,under 15,7
+Latvia,LV,2011,15-19,511
+Latvia,LV,2011,20-24,1693
+Latvia,LV,2011,25-29,1732
+Latvia,LV,2011,30-34,1384
+Latvia,LV,2011,35-39,1238
+Latvia,LV,2011,40-44,485
+Latvia,LV,2011,45-49,38
+Latvia,LV,2011,50 and over,1
+Latvia,LV,2011,unknown,0
+Latvia,LV,2012,under 15,9
+Latvia,LV,2012,15-19,467
+Latvia,LV,2012,20-24,1337
+Latvia,LV,2012,25-29,1442
+Latvia,LV,2012,30-34,1393
+Latvia,LV,2012,35-39,994
+Latvia,LV,2012,40-44,498
+Latvia,LV,2012,45-49,56
+Latvia,LV,2012,50 and over,1
+Latvia,LV,2012,unknown,0
+Latvia,LV,2013,under 15,7
+Latvia,LV,2013,15-19,370
+Latvia,LV,2013,20-24,1214
+Latvia,LV,2013,25-29,1351
+Latvia,LV,2013,30-34,1133
+Latvia,LV,2013,35-39,973
+Latvia,LV,2013,40-44,456
+Latvia,LV,2013,45-49,49
+Latvia,LV,2013,50 and over,4
+Latvia,LV,2014,under 15,3
+Latvia,LV,2014,15-19,291
+Latvia,LV,2014,20-24,1096
+Latvia,LV,2014,25-29,1262
+Latvia,LV,2014,30-34,1197
+Latvia,LV,2014,35-39,929
+Latvia,LV,2014,40-44,494
+Latvia,LV,2014,45-49,46
+Latvia,LV,2014,50 and over,0
+Latvia,LV,2014,unknown,0
+Latvia,LV,2015,under 15,2
+Latvia,LV,2015,15-19,242
+Latvia,LV,2015,20-24,849
+Latvia,LV,2015,25-29,1305
+Latvia,LV,2015,30-34,1123
+Latvia,LV,2015,35-39,848
+Latvia,LV,2015,40-44,394
+Latvia,LV,2015,45-49,37
+Latvia,LV,2015,50 and over,2
+Latvia,LV,2015,unknown,0
+Latvia,LV,2016,under 15,4
+Latvia,LV,2016,15-19,268
+Latvia,LV,2016,20-24,751
+Latvia,LV,2016,25-29,1102
+Latvia,LV,2016,30-34,990
+Latvia,LV,2016,35-39,813
+Latvia,LV,2016,40-44,403
+Latvia,LV,2016,45-49,35
+Latvia,LV,2016,50 and over,0
+Latvia,LV,2016,unknown,0
+Latvia,LV,2017,under 15,8
+Latvia,LV,2017,15-19,183
+Latvia,LV,2017,20-24,617
+Latvia,LV,2017,25-29,982
+Latvia,LV,2017,30-34,938
+Latvia,LV,2017,35-39,744
+Latvia,LV,2017,40-44,416
+Latvia,LV,2017,45-49,29
+Latvia,LV,2017,50 and over,0
+Latvia,LV,2017,unknown,0
+Latvia,LV,2018,under 15,1
+Latvia,LV,2018,15-19,192
+Latvia,LV,2018,20-24,553
+Latvia,LV,2018,25-29,926
+Latvia,LV,2018,30-34,873
+Latvia,LV,2018,35-39,661
+Latvia,LV,2018,40-44,369
+Latvia,LV,2018,45-49,56
+Latvia,LV,2018,50 and over,5
+Latvia,LV,2018,unknown,0
+Latvia,LV,2019,under 15,0
+Latvia,LV,2019,15-19,39
+Latvia,LV,2019,20-24,135
+Latvia,LV,2019,25-29,480
+Latvia,LV,2019,30-34,827
+Latvia,LV,2019,35-39,911
+Latvia,LV,2019,40-44,628
+Latvia,LV,2019,45-49,316
+Latvia,LV,2019,50 and over,31
+Latvia,LV,2019,unknown,0
+Latvia,LV,2020,under 15,2
+Latvia,LV,2020,15-19,144
+Latvia,LV,2020,20-24,379
+Latvia,LV,2020,25-29,636
+Latvia,LV,2020,30-34,760
+Latvia,LV,2020,35-39,650
+Latvia,LV,2020,40-44,247
+Latvia,LV,2020,45-49,29
+Latvia,LV,2020,50 and over,1
+Latvia,LV,2020,unknown,0
+Lithuania,LT,1995,under 15,9
+Lithuania,LT,1995,15-19,1666
+Lithuania,LT,1995,20-24,23096
+Lithuania,LT,1995,35-39,6507
+Lithuania,LT,1995,unknown,0
+Lithuania,LT,1996,under 15,9
+Lithuania,LT,1996,15-19,1779
+Lithuania,LT,1996,20-24,20553
+Lithuania,LT,1996,35-39,5491
+Lithuania,LT,1996,unknown,0
+Lithuania,LT,1997,under 15,7
+Lithuania,LT,1997,15-19,1529
+Lithuania,LT,1997,20-24,16391
+Lithuania,LT,1997,35-39,4753
+Lithuania,LT,1997,unknown,0
+Lithuania,LT,1998,under 15,7
+Lithuania,LT,1998,15-19,1468
+Lithuania,LT,1998,20-24,14630
+Lithuania,LT,1998,35-39,4917
+Lithuania,LT,1998,unknown,0
+Lithuania,LT,1999,under 15,3
+Lithuania,LT,1999,15-19,1254
+Lithuania,LT,1999,20-24,12699
+Lithuania,LT,1999,35-39,4890
+Lithuania,LT,1999,unknown,0
+Lithuania,LT,2000,under 15,6
+Lithuania,LT,2000,15-19,1160
+Lithuania,LT,2000,20-24,3577
+Lithuania,LT,2000,25-29,3879
+Lithuania,LT,2000,30-34,3651
+Lithuania,LT,2000,35-39,2747
+Lithuania,LT,2000,40-44,1091
+Lithuania,LT,2000,45-49,148
+Lithuania,LT,2000,50 and over,0
+Lithuania,LT,2000,unknown,0
+Lithuania,LT,2001,under 15,1
+Lithuania,LT,2001,15-19,1009
+Lithuania,LT,2001,20-24,2908
+Lithuania,LT,2001,25-29,3172
+Lithuania,LT,2001,30-34,3242
+Lithuania,LT,2001,35-39,2215
+Lithuania,LT,2001,40-44,1004
+Lithuania,LT,2001,45-49,126
+Lithuania,LT,2001,50 and over,0
+Lithuania,LT,2001,unknown,0
+Lithuania,LT,2002,under 15,3
+Lithuania,LT,2002,15-19,860
+Lithuania,LT,2002,20-24,2601
+Lithuania,LT,2002,25-29,3034
+Lithuania,LT,2002,30-34,2843
+Lithuania,LT,2002,35-39,2135
+Lithuania,LT,2002,40-44,931
+Lithuania,LT,2002,45-49,88
+Lithuania,LT,2002,50 and over,0
+Lithuania,LT,2002,unknown,0
+Lithuania,LT,2003,under 15,3
+Lithuania,LT,2003,15-19,872
+Lithuania,LT,2003,20-24,2472
+Lithuania,LT,2003,25-29,2622
+Lithuania,LT,2003,30-34,2639
+Lithuania,LT,2003,35-39,1930
+Lithuania,LT,2003,40-44,879
+Lithuania,LT,2003,45-49,96
+Lithuania,LT,2003,50 and over,0
+Lithuania,LT,2003,unknown,0
+Lithuania,LT,2004,under 15,3
+Lithuania,LT,2004,15-19,905
+Lithuania,LT,2004,20-24,2309
+Lithuania,LT,2004,25-29,2414
+Lithuania,LT,2004,30-34,2326
+Lithuania,LT,2004,35-39,1758
+Lithuania,LT,2004,40-44,843
+Lithuania,LT,2004,45-49,86
+Lithuania,LT,2004,50 and over,0
+Lithuania,LT,2004,unknown,0
+Lithuania,LT,2005,under 15,8
+Lithuania,LT,2005,15-19,820
+Lithuania,LT,2005,20-24,2235
+Lithuania,LT,2005,25-29,2317
+Lithuania,LT,2005,30-34,2112
+Lithuania,LT,2005,35-39,1643
+Lithuania,LT,2005,40-44,760
+Lithuania,LT,2005,45-49,77
+Lithuania,LT,2005,50 and over,0
+Lithuania,LT,2005,unknown,0
+Lithuania,LT,2006,under 15,6
+Lithuania,LT,2006,15-19,890
+Lithuania,LT,2006,20-24,2233
+Lithuania,LT,2006,25-29,2047
+Lithuania,LT,2006,30-34,1945
+Lithuania,LT,2006,35-39,1573
+Lithuania,LT,2006,40-44,748
+Lithuania,LT,2006,45-49,94
+Lithuania,LT,2006,50 and over,0
+Lithuania,LT,2006,unknown,0
+Lithuania,LT,2007,under 15,7
+Lithuania,LT,2007,15-19,863
+Lithuania,LT,2007,20-24,2078
+Lithuania,LT,2007,25-29,2093
+Lithuania,LT,2007,30-34,2005
+Lithuania,LT,2007,35-39,1699
+Lithuania,LT,2007,40-44,752
+Lithuania,LT,2007,45-49,99
+Lithuania,LT,2007,50 and over,0
+Lithuania,LT,2007,unknown,0
+Lithuania,LT,2008,under 15,2
+Lithuania,LT,2008,15-19,791
+Lithuania,LT,2008,20-24,2048
+Lithuania,LT,2008,25-29,1819
+Lithuania,LT,2008,30-34,1917
+Lithuania,LT,2008,35-39,1635
+Lithuania,LT,2008,40-44,726
+Lithuania,LT,2008,45-49,93
+Lithuania,LT,2008,50 and over,0
+Lithuania,LT,2008,unknown,0
+Lithuania,LT,2009,under 15,2
+Lithuania,LT,2009,15-19,628
+Lithuania,LT,2009,20-24,1657
+Lithuania,LT,2009,25-29,1685
+Lithuania,LT,2009,30-34,1732
+Lithuania,LT,2009,35-39,1520
+Lithuania,LT,2009,40-44,715
+Lithuania,LT,2009,45-49,85
+Lithuania,LT,2009,50 and over,0
+Lithuania,LT,2009,unknown,0
+Lithuania,LT,2010,under 15,5
+Lithuania,LT,2010,15-19,487
+Lithuania,LT,2010,20-24,1426
+Lithuania,LT,2010,25-29,1571
+Lithuania,LT,2010,30-34,1494
+Lithuania,LT,2010,35-39,1306
+Lithuania,LT,2010,40-44,628
+Lithuania,LT,2010,45-49,72
+Lithuania,LT,2010,50 and over,0
+Lithuania,LT,2010,unknown,0
+Lithuania,LT,2011,under 15,4
+Lithuania,LT,2011,15-19,489
+Lithuania,LT,2011,20-24,1226
+Lithuania,LT,2011,25-29,1311
+Lithuania,LT,2011,30-34,1379
+Lithuania,LT,2011,35-39,1153
+Lithuania,LT,2011,40-44,580
+Lithuania,LT,2011,45-49,63
+Lithuania,LT,2011,50 and over,0
+Lithuania,LT,2011,unknown,0
+Lithuania,LT,2012,under 15,6
+Lithuania,LT,2012,15-19,457
+Lithuania,LT,2012,20-24,1175
+Lithuania,LT,2012,25-29,1376
+Lithuania,LT,2012,30-34,1281
+Lithuania,LT,2012,35-39,1098
+Lithuania,LT,2012,40-44,582
+Lithuania,LT,2012,45-49,58
+Lithuania,LT,2012,50 and over,0
+Lithuania,LT,2012,unknown,0
+Lithuania,LT,2013,under 15,2
+Lithuania,LT,2013,15-19,401
+Lithuania,LT,2013,20-24,1053
+Lithuania,LT,2013,25-29,1205
+Lithuania,LT,2013,30-34,1142
+Lithuania,LT,2013,35-39,985
+Lithuania,LT,2013,40-44,501
+Lithuania,LT,2013,45-49,64
+Lithuania,LT,2014,under 15,5
+Lithuania,LT,2014,15-19,362
+Lithuania,LT,2014,20-24,1128
+Lithuania,LT,2014,25-29,1125
+Lithuania,LT,2014,30-34,1070
+Lithuania,LT,2014,35-39,1005
+Lithuania,LT,2014,40-44,484
+Lithuania,LT,2014,45-49,52
+Lithuania,LT,2014,50 and over,0
+Lithuania,LT,2014,unknown,0
+Lithuania,LT,2015,under 15,5
+Lithuania,LT,2015,15-19,314
+Lithuania,LT,2015,20-24,844
+Lithuania,LT,2015,25-29,1023
+Lithuania,LT,2015,30-34,1017
+Lithuania,LT,2015,35-39,1000
+Lithuania,LT,2015,40-44,469
+Lithuania,LT,2015,45-49,63
+Lithuania,LT,2015,unknown,0
+Lithuania,LT,2016,under 15,1
+Lithuania,LT,2016,15-19,249
+Lithuania,LT,2016,20-24,784
+Lithuania,LT,2016,25-29,1012
+Lithuania,LT,2016,30-34,1040
+Lithuania,LT,2016,35-39,896
+Lithuania,LT,2016,40-44,460
+Lithuania,LT,2016,45-49,60
+Lithuania,LT,2016,unknown,0
+Lithuania,LT,2017,under 15,1
+Lithuania,LT,2017,15-19,226
+Lithuania,LT,2017,20-24,736
+Lithuania,LT,2017,25-29,992
+Lithuania,LT,2017,30-34,987
+Lithuania,LT,2017,35-39,889
+Lithuania,LT,2017,40-44,401
+Lithuania,LT,2017,45-49,62
+Lithuania,LT,2017,unknown,0
+Lithuania,LT,2018,under 15,3
+Lithuania,LT,2018,15-19,180
+Lithuania,LT,2018,20-24,614
+Lithuania,LT,2018,25-29,747
+Lithuania,LT,2018,30-34,816
+Lithuania,LT,2018,35-39,806
+Lithuania,LT,2018,40-44,374
+Lithuania,LT,2018,45-49,50
+Lithuania,LT,2018,50 and over,0
+Lithuania,LT,2018,unknown,0
+Lithuania,LT,2019,under 15,2
+Lithuania,LT,2019,15-19,200
+Lithuania,LT,2019,20-24,504
+Lithuania,LT,2019,25-29,686
+Lithuania,LT,2019,30-34,771
+Lithuania,LT,2019,35-39,648
+Lithuania,LT,2019,40-44,347
+Lithuania,LT,2019,45-49,38
+Lithuania,LT,2019,unknown,0
+Lithuania,LT,2020,under 15,2
+Lithuania,LT,2020,15-19,120
+Lithuania,LT,2020,20-24,447
+Lithuania,LT,2020,25-29,580
+Lithuania,LT,2020,30-34,634
+Lithuania,LT,2020,35-39,662
+Lithuania,LT,2020,40-44,315
+Lithuania,LT,2020,45-49,34
+Lithuania,LT,2020,50 and over,0
+Lithuania,LT,2020,unknown,0
+Lithuania,LT,2021,under 15,0
+Lithuania,LT,2021,15-19,99
+Lithuania,LT,2021,20-24,416
+Lithuania,LT,2021,25-29,651
+Lithuania,LT,2021,30-34,670
+Lithuania,LT,2021,35-39,600
+Lithuania,LT,2021,40-44,277
+Lithuania,LT,2021,45-49,22
+Lithuania,LT,2021,50 and over,0
+Lithuania,LT,2021,unknown,0
+Lithuania,LT,2022,under 15,1
+Lithuania,LT,2022,15-19,118
+Lithuania,LT,2022,20-24,381
+Lithuania,LT,2022,25-29,529
+Lithuania,LT,2022,30-34,855
+Lithuania,LT,2022,35-39,546
+Lithuania,LT,2022,40-44,250
+Lithuania,LT,2022,45-49,25
+Lithuania,LT,2022,50 and over,0
+Lithuania,LT,2022,unknown,0
+Lithuania,LT,2023,under 15,2
+Lithuania,LT,2023,15-19,91
+Lithuania,LT,2023,20-24,376
+Lithuania,LT,2023,25-29,523
+Lithuania,LT,2023,30-34,728
+Lithuania,LT,2023,35-39,588
+Lithuania,LT,2023,40-44,295
+Lithuania,LT,2023,45-49,38
+Lithuania,LT,2023,50 and over,0
+Lithuania,LT,2023,unknown,0
+Lithuania,LT,2024,under 15,0
+Lithuania,LT,2024,15-19,92
+Lithuania,LT,2024,20-24,363
+Lithuania,LT,2024,25-29,506
+Lithuania,LT,2024,30-34,611
+Lithuania,LT,2024,35-39,525
+Lithuania,LT,2024,40-44,268
+Lithuania,LT,2024,45-49,24
+Lithuania,LT,2024,50 and over,0
+Lithuania,LT,2024,unknown,0
+Moldova,MD,2007,under 15,19
+Moldova,MD,2007,15-19,1409
+Moldova,MD,2007,20-24,11954
+Moldova,MD,2007,35-39,2461
+Moldova,MD,2007,unknown,0
+Moldova,MD,2008,under 15,26
+Moldova,MD,2008,15-19,1327
+Moldova,MD,2008,20-24,12073
+Moldova,MD,2008,35-39,2474
+Moldova,MD,2008,unknown,0
+Moldova,MD,2010,under 15,11
+Moldova,MD,2010,15-19,1350
+Moldova,MD,2010,20-24,10770
+Moldova,MD,2010,35-39,2654
+Moldova,MD,2010,unknown,0
+Moldova,MD,2012,under 15,9
+Moldova,MD,2012,15-19,1383
+Moldova,MD,2012,unknown,13446
+Montenegro,ME,2016,under 15,1
+Montenegro,ME,2016,15-19,25
+Montenegro,ME,2016,20-24,293
+Montenegro,ME,2016,30-34,363
+Montenegro,ME,2016,40-44,80
+Montenegro,ME,2016,50 and over,1
+Montenegro,ME,2017,under 15,1
+Montenegro,ME,2017,15-19,25
+Montenegro,ME,2017,20-24,222
+Montenegro,ME,2017,30-34,315
+Montenegro,ME,2017,40-44,73
+Montenegro,ME,2017,50 and over,1
+Norway,NO,1991,under 15,34
+Norway,NO,1991,15-19,2816
+Norway,NO,1991,20-24,4758
+Norway,NO,1991,25-29,3533
+Norway,NO,1991,30-34,2318
+Norway,NO,1991,35-39,1476
+Norway,NO,1991,40-44,529
+Norway,NO,1991,45-49,62
+Norway,NO,1991,unknown,2
+Norway,NO,1992,under 15,29
+Norway,NO,1992,15-19,2692
+Norway,NO,1992,20-24,4557
+Norway,NO,1992,25-29,3528
+Norway,NO,1992,30-34,2239
+Norway,NO,1992,35-39,1505
+Norway,NO,1992,40-44,553
+Norway,NO,1992,45-49,61
+Norway,NO,1992,unknown,0
+Norway,NO,1999,under 15,34
+Norway,NO,1999,15-19,2414
+Norway,NO,1999,20-24,3668
+Norway,NO,1999,25-29,3240
+Norway,NO,1999,30-34,2645
+Norway,NO,1999,35-39,1609
+Norway,NO,1999,40-44,598
+Norway,NO,1999,45-49,13
+Norway,NO,1999,50 and over,0
+Norway,NO,1999,unknown,30
+Norway,NO,2000,under 15,59
+Norway,NO,2000,15-19,2537
+Norway,NO,2000,20-24,3807
+Norway,NO,2000,25-29,3260
+Norway,NO,2000,30-34,2613
+Norway,NO,2000,35-39,1736
+Norway,NO,2000,40-44,568
+Norway,NO,2000,45-49,49
+Norway,NO,2000,50 and over,0
+Norway,NO,2000,unknown,6
+Norway,NO,2001,under 15,46
+Norway,NO,2001,15-19,2402
+Norway,NO,2001,20-24,3538
+Norway,NO,2001,25-29,3031
+Norway,NO,2001,30-34,2558
+Norway,NO,2001,35-39,1676
+Norway,NO,2001,40-44,571
+Norway,NO,2001,45-49,40
+Norway,NO,2001,50 and over,0
+Norway,NO,2001,unknown,5
+Norway,NO,2002,under 15,43
+Norway,NO,2002,15-19,2187
+Norway,NO,2002,20-24,3629
+Norway,NO,2002,25-29,2929
+Norway,NO,2002,30-34,2499
+Norway,NO,2002,35-39,1638
+Norway,NO,2002,40-44,572
+Norway,NO,2002,45-49,59
+Norway,NO,2002,50 and over,0
+Norway,NO,2002,unknown,1
+Norway,NO,2003,under 15,49
+Norway,NO,2003,15-19,2153
+Norway,NO,2003,20-24,3637
+Norway,NO,2003,25-29,2905
+Norway,NO,2003,30-34,2620
+Norway,NO,2003,35-39,1844
+Norway,NO,2003,40-44,635
+Norway,NO,2003,45-49,44
+Norway,NO,2003,50 and over,0
+Norway,NO,2003,unknown,1
+Norway,NO,2004,under 15,55
+Norway,NO,2004,15-19,2116
+Norway,NO,2004,20-24,3689
+Norway,NO,2004,25-29,2834
+Norway,NO,2004,30-34,2703
+Norway,NO,2004,35-39,1963
+Norway,NO,2004,40-44,660
+Norway,NO,2004,45-49,51
+Norway,NO,2004,50 and over,0
+Norway,NO,2004,unknown,0
+Norway,NO,2005,under 15,45
+Norway,NO,2005,15-19,2166
+Norway,NO,2005,20-24,3699
+Norway,NO,2005,25-29,2942
+Norway,NO,2005,30-34,2526
+Norway,NO,2005,35-39,1921
+Norway,NO,2005,40-44,644
+Norway,NO,2005,45-49,46
+Norway,NO,2005,50 and over,0
+Norway,NO,2005,unknown,0
+Norway,NO,2006,under 15,37
+Norway,NO,2006,15-19,2307
+Norway,NO,2006,20-24,3740
+Norway,NO,2006,25-29,2904
+Norway,NO,2006,30-34,2495
+Norway,NO,2006,35-39,1877
+Norway,NO,2006,40-44,694
+Norway,NO,2006,45-49,55
+Norway,NO,2006,50 and over,0
+Norway,NO,2006,unknown,23
+Poland,PL,2003,under 15,0
+Poland,PL,2003,15-19,5
+Poland,PL,2003,20-24,39
+Poland,PL,2003,25-29,44
+Poland,PL,2003,30-34,31
+Poland,PL,2003,35-39,40
+Poland,PL,2003,unknown,15
+Poland,PL,2004,under 15,0
+Poland,PL,2004,15-19,4
+Poland,PL,2004,20-24,24
+Poland,PL,2004,25-29,75
+Poland,PL,2004,30-34,46
+Poland,PL,2004,35-39,44
+Poland,PL,2004,unknown,6
+Poland,PL,2005,under 15,0
+Poland,PL,2005,15-19,9
+Poland,PL,2005,20-24,34
+Poland,PL,2005,25-29,53
+Poland,PL,2005,30-34,65
+Poland,PL,2005,35-39,64
+Poland,PL,2005,unknown,0
+Poland,PL,2006,under 15,0
+Poland,PL,2006,15-19,24
+Poland,PL,2006,20-24,81
+Poland,PL,2006,25-29,112
+Poland,PL,2006,30-34,72
+Poland,PL,2006,35-39,50
+Poland,PL,2006,unknown,0
+Poland,PL,2007,under 15,0
+Poland,PL,2007,15-19,12
+Poland,PL,2007,20-24,51
+Poland,PL,2007,25-29,111
+Poland,PL,2007,30-34,97
+Poland,PL,2007,35-39,55
+Poland,PL,2007,unknown,2
+Poland,PL,2008,under 15,0
+Poland,PL,2008,15-19,42
+Poland,PL,2008,20-24,119
+Poland,PL,2008,25-29,115
+Poland,PL,2008,30-34,130
+Poland,PL,2008,35-39,100
+Poland,PL,2008,unknown,0
+Poland,PL,2010,under 15,0
+Poland,PL,2010,15-19,18
+Poland,PL,2010,20-24,53
+Poland,PL,2010,25-29,145
+Poland,PL,2010,30-34,174
+Poland,PL,2010,35-39,254
+Poland,PL,2010,unknown,0
+Poland,PL,2011,under 15,23
+Poland,PL,2011,20-24,136
+Poland,PL,2011,25-29,172
+Poland,PL,2011,30-34,179
+Poland,PL,2011,35-39,159
+Poland,PL,2011,unknown,0
+Poland,PL,2012,15-19,23
+Poland,PL,2012,20-24,82
+Poland,PL,2012,25-29,189
+Poland,PL,2012,30-34,217
+Poland,PL,2012,unknown,0
+Poland,PL,2013,15-19,16
+Poland,PL,2013,20-24,90
+Poland,PL,2013,25-29,202
+Poland,PL,2013,30-34,218
+Poland,PL,2013,35-39,219
+Poland,PL,2014,20-24,68
+Poland,PL,2014,25-29,241
+Poland,PL,2014,30-34,256
+Poland,PL,2014,unknown,0
+Poland,PL,2015,20-24,137
+Poland,PL,2015,25-29,276
+Poland,PL,2015,30-34,311
+Poland,PL,2016,15-19,72
+Poland,PL,2016,20-24,86
+Poland,PL,2016,25-29,247
+Poland,PL,2016,30-34,315
+Poland,PL,2016,35-39,378
+Poland,PL,2016,unknown,0
+Poland,PL,2017,15-19,18
+Poland,PL,2017,20-24,18
+Poland,PL,2017,25-29,81
+Poland,PL,2017,30-34,226
+Poland,PL,2017,35-39,287
+Poland,PL,2017,40-44,427
+Poland,PL,2017,unknown,0
+Poland,PL,2018,20-24,104
+Poland,PL,2018,25-29,175
+Poland,PL,2018,30-34,283
+Poland,PL,2018,35-39,409
+Poland,PL,2018,unknown,0
+Poland,PL,2019,15-19,36
+Poland,PL,2019,20-24,84
+Poland,PL,2019,25-29,212
+Poland,PL,2019,30-34,337
+Poland,PL,2019,35-39,441
+Poland,PL,2019,unknown,0
+Portugal,PT,2008,under 15,103
+Portugal,PT,2008,15-19,2118
+Portugal,PT,2008,20-24,3940
+Portugal,PT,2008,25-29,4179
+Portugal,PT,2008,30-34,4057
+Portugal,PT,2008,35-39,2861
+Portugal,PT,2008,40-44,1233
+Portugal,PT,2008,45-49,111
+Portugal,PT,2008,50 and over,0
+Portugal,PT,2008,unknown,5
+Portugal,PT,2009,under 15,129
+Portugal,PT,2009,15-19,2291
+Portugal,PT,2009,20-24,4254
+Portugal,PT,2009,25-29,4427
+Portugal,PT,2009,30-34,4221
+Portugal,PT,2009,35-39,3101
+Portugal,PT,2009,40-44,1291
+Portugal,PT,2009,45-49,128
+Portugal,PT,2009,50 and over,3
+Portugal,PT,2009,unknown,3
+Portugal,PT,2010,under 15,104
+Portugal,PT,2010,15-19,2292
+Portugal,PT,2010,20-24,4384
+Portugal,PT,2010,25-29,4444
+Portugal,PT,2010,30-34,4179
+Portugal,PT,2010,35-39,3285
+Portugal,PT,2010,40-44,1300
+Portugal,PT,2010,45-49,128
+Portugal,PT,2010,50 and over,3
+Portugal,PT,2010,unknown,18
+Portugal,PT,2011,under 15,84
+Portugal,PT,2011,15-19,2274
+Portugal,PT,2011,20-24,4576
+Portugal,PT,2011,25-29,4439
+Portugal,PT,2011,30-34,4229
+Portugal,PT,2011,35-39,3432
+Portugal,PT,2011,40-44,1316
+Portugal,PT,2011,45-49,116
+Portugal,PT,2011,50 and over,3
+Portugal,PT,2011,unknown,11
+Portugal,PT,2012,under 15,71
+Portugal,PT,2012,15-19,2043
+Portugal,PT,2012,20-24,4334
+Portugal,PT,2012,25-29,3937
+Portugal,PT,2012,30-34,3924
+Portugal,PT,2012,35-39,3373
+Portugal,PT,2012,40-44,1339
+Portugal,PT,2012,45-49,123
+Portugal,PT,2012,50 and over,0
+Portugal,PT,2012,unknown,12
+Portugal,PT,2014,under 15,59
+Portugal,PT,2014,15-19,1770
+Portugal,PT,2014,20-24,3756
+Portugal,PT,2014,25-29,3499
+Portugal,PT,2014,30-34,3352
+Portugal,PT,2014,35-39,2921
+Portugal,PT,2014,40-44,1274
+Portugal,PT,2014,45-49,111
+Portugal,PT,2014,50 and over,2
+Portugal,PT,2014,unknown,18
+Portugal,PT,2015,under 15,62
+Portugal,PT,2015,15-19,1731
+Portugal,PT,2015,20-24,3789
+Portugal,PT,2015,25-29,3468
+Portugal,PT,2015,30-34,3232
+Portugal,PT,2015,35-39,2921
+Portugal,PT,2015,40-44,1351
+Portugal,PT,2015,45-49,50
+Portugal,PT,2015,50 and over,0
+Portugal,PT,2015,unknown,48
+Portugal,PT,2016,under 15,39
+Portugal,PT,2016,15-19,1595
+Portugal,PT,2016,20-24,3667
+Portugal,PT,2016,25-29,3440
+Portugal,PT,2016,30-34,3109
+Portugal,PT,2016,35-39,2688
+Portugal,PT,2016,40-44,1349
+Portugal,PT,2016,45-49,48
+Portugal,PT,2016,50 and over,2
+Portugal,PT,2016,unknown,22
+Portugal,PT,2017,under 15,46
+Portugal,PT,2017,15-19,1438
+Portugal,PT,2017,20-24,3563
+Portugal,PT,2017,25-29,3469
+Portugal,PT,2017,30-34,2937
+Portugal,PT,2017,35-39,2608
+Portugal,PT,2017,40-44,1277
+Portugal,PT,2017,45-49,118
+Portugal,PT,2017,50 and over,0
+Portugal,PT,2017,unknown,36
+Portugal,PT,2018,under 15,51
+Portugal,PT,2018,15-19,1318
+Portugal,PT,2018,20-24,3352
+Portugal,PT,2018,25-29,3380
+Portugal,PT,2018,30-34,2914
+Portugal,PT,2018,35-39,2519
+Portugal,PT,2018,40-44,1241
+Portugal,PT,2018,45-49,131
+Portugal,PT,2018,50 and over,0
+Portugal,PT,2018,unknown,22
+Portugal,PT,2019,under 15,42
+Portugal,PT,2019,15-19,1361
+Portugal,PT,2019,20-24,3514
+Portugal,PT,2019,25-29,3530
+Portugal,PT,2019,30-34,2933
+Portugal,PT,2019,35-39,2585
+Portugal,PT,2019,40-44,1165
+Portugal,PT,2019,45-49,107
+Portugal,PT,2019,50 and over,4
+Portugal,PT,2019,unknown,23
+Portugal,PT,2020,under 15,30
+Portugal,PT,2020,15-19,1122
+Portugal,PT,2020,20-24,3277
+Portugal,PT,2020,25-29,3272
+Portugal,PT,2020,30-34,2804
+Portugal,PT,2020,35-39,2325
+Portugal,PT,2020,40-44,1146
+Portugal,PT,2020,45-49,92
+Portugal,PT,2020,50 and over,0
+Portugal,PT,2020,unknown,7
+Portugal,PT,2022,under 15,41
+Portugal,PT,2022,15-19,1324
+Portugal,PT,2022,20-24,4013
+Portugal,PT,2022,25-29,3764
+Portugal,PT,2022,30-34,3182
+Portugal,PT,2022,35-39,2312
+Portugal,PT,2022,40-44,1121
+Portugal,PT,2022,45-49,100
+Portugal,PT,2022,50 and over,3
+Portugal,PT,2022,unknown,10
+Romania,RO,1995,15-19,39575
+Romania,RO,1995,20-24,127414
+Romania,RO,1995,25-29,142781
+Romania,RO,1995,30-34,94071
+Romania,RO,1995,35-39,71736
+Romania,RO,1995,40-44,24556
+Romania,RO,1995,45-49,2707
+Romania,RO,1995,50 and over,0
+Romania,RO,1995,unknown,0
+Romania,RO,1996,under 15,862
+Romania,RO,1996,15-19,35814
+Romania,RO,1996,20-24,113552
+Romania,RO,1996,25-29,135826
+Romania,RO,1996,30-34,82260
+Romania,RO,1996,35-39,63008
+Romania,RO,1996,40-44,22768
+Romania,RO,1996,45-49,2112
+Romania,RO,1996,50 and over,19
+Romania,RO,1996,unknown,0
+Romania,RO,1997,under 15,638
+Romania,RO,1997,15-19,26095
+Romania,RO,1997,20-24,86347
+Romania,RO,1997,25-29,100655
+Romania,RO,1997,30-34,67254
+Romania,RO,1997,35-39,46842
+Romania,RO,1997,40-44,17776
+Romania,RO,1997,45-49,1519
+Romania,RO,1997,50 and over,0
+Romania,RO,1997,unknown,0
+Romania,RO,1998,under 15,558
+Romania,RO,1998,15-19,20886
+Romania,RO,1998,20-24,66133
+Romania,RO,1998,25-29,74620
+Romania,RO,1998,30-34,57533
+Romania,RO,1998,35-39,36292
+Romania,RO,1998,40-44,14280
+Romania,RO,1998,45-49,1186
+Romania,RO,1998,50 and over,8
+Romania,RO,1998,unknown,0
+Romania,RO,1999,under 15,607
+Romania,RO,1999,15-19,20386
+Romania,RO,1999,20-24,63121
+Romania,RO,1999,25-29,69644
+Romania,RO,1999,30-34,58196
+Romania,RO,1999,35-39,33298
+Romania,RO,1999,40-44,13304
+Romania,RO,1999,45-49,1317
+Romania,RO,1999,50 and over,15
+Romania,RO,1999,unknown,0
+Romania,RO,2000,under 15,578
+Romania,RO,2000,15-19,19549
+Romania,RO,2000,20-24,61127
+Romania,RO,2000,25-29,70083
+Romania,RO,2000,30-34,61208
+Romania,RO,2000,35-39,31836
+Romania,RO,2000,40-44,12134
+Romania,RO,2000,45-49,1330
+Romania,RO,2000,50 and over,20
+Romania,RO,2000,unknown,0
+Romania,RO,2001,under 15,951
+Romania,RO,2001,15-19,15176
+Romania,RO,2001,20-24,47522
+Romania,RO,2001,25-29,53116
+Romania,RO,2001,30-34,48072
+Romania,RO,2001,35-39,23442
+Romania,RO,2001,40-44,8764
+Romania,RO,2001,45-49,1025
+Romania,RO,2001,50 and over,18
+Romania,RO,2001,unknown,0
+Romania,RO,2002,under 15,870
+Romania,RO,2002,15-19,19058
+Romania,RO,2002,20-24,57534
+Romania,RO,2002,25-29,66168
+Romania,RO,2002,30-34,60604
+Romania,RO,2002,35-39,31554
+Romania,RO,2002,40-44,10547
+Romania,RO,2002,45-49,1249
+Romania,RO,2002,50 and over,24
+Romania,RO,2002,unknown,0
+Romania,RO,2003,under 15,868
+Romania,RO,2003,15-19,19489
+Romania,RO,2003,20-24,50508
+Romania,RO,2003,25-29,58781
+Romania,RO,2003,30-34,52343
+Romania,RO,2003,35-39,32749
+Romania,RO,2003,40-44,9044
+Romania,RO,2003,45-49,1000
+Romania,RO,2003,50 and over,25
+Romania,RO,2003,unknown,0
+Romania,RO,2004,under 15,1040
+Romania,RO,2004,15-19,18996
+Romania,RO,2004,20-24,41392
+Romania,RO,2004,25-29,48528
+Romania,RO,2004,30-34,42023
+Romania,RO,2004,35-39,28794
+Romania,RO,2004,40-44,8761
+Romania,RO,2004,45-49,1189
+Romania,RO,2004,50 and over,315
+Romania,RO,2004,unknown,0
+Romania,RO,2005,under 15,1264
+Romania,RO,2005,15-19,17902
+Romania,RO,2005,20-24,34376
+Romania,RO,2005,25-29,40761
+Romania,RO,2005,30-34,35581
+Romania,RO,2005,35-39,26118
+Romania,RO,2005,40-44,6731
+Romania,RO,2005,45-49,618
+Romania,RO,2005,50 and over,8
+Romania,RO,2005,unknown,0
+Romania,RO,2006,under 15,616
+Romania,RO,2006,15-19,16656
+Romania,RO,2006,20-24,30732
+Romania,RO,2006,25-29,37085
+Romania,RO,2006,30-34,32951
+Romania,RO,2006,35-39,25260
+Romania,RO,2006,40-44,6319
+Romania,RO,2006,45-49,595
+Romania,RO,2006,50 and over,32
+Romania,RO,2006,unknown,0
+Romania,RO,2008,under 15,483
+Romania,RO,2008,15-19,13833
+Romania,RO,2008,20-24,27010
+Romania,RO,2008,25-29,28952
+Romania,RO,2008,30-34,28796
+Romania,RO,2008,35-39,21016
+Romania,RO,2008,40-44,7314
+Romania,RO,2008,45-49,489
+Romania,RO,2008,50 and over,14
+Romania,RO,2008,unknown,0
+Romania,RO,2009,under 15,588
+Romania,RO,2009,15-19,11982
+Romania,RO,2009,20-24,25442
+Romania,RO,2009,25-29,25794
+Romania,RO,2009,30-34,26220
+Romania,RO,2009,35-39,18468
+Romania,RO,2009,40-44,7167
+Romania,RO,2009,45-49,384
+Romania,RO,2009,50 and over,15
+Romania,RO,2009,unknown,0
+Romania,RO,2010,under 15,609
+Romania,RO,2010,15-19,9731
+Romania,RO,2010,20-24,22931
+Romania,RO,2010,25-29,22351
+Romania,RO,2010,30-34,23238
+Romania,RO,2010,35-39,16223
+Romania,RO,2010,40-44,6366
+Romania,RO,2010,45-49,431
+Romania,RO,2010,50 and over,35
+Romania,RO,2010,unknown,0
+Romania,RO,2011,under 15,466
+Romania,RO,2011,15-19,9589
+Romania,RO,2011,20-24,22812
+Romania,RO,2011,25-29,23005
+Romania,RO,2011,30-34,23241
+Romania,RO,2011,35-39,16893
+Romania,RO,2011,40-44,6875
+Romania,RO,2011,45-49,481
+Romania,RO,2011,50 and over,24
+Romania,RO,2011,unknown,0
+Romania,RO,2012,under 15,476
+Romania,RO,2012,15-19,7547
+Romania,RO,2012,20-24,18990
+Romania,RO,2012,25-29,20210
+Romania,RO,2012,30-34,19635
+Romania,RO,2012,35-39,14751
+Romania,RO,2012,40-44,5880
+Romania,RO,2012,45-49,464
+Romania,RO,2012,50 and over,22
+Romania,RO,2012,unknown,0
+Romania,RO,2013,under 15,664
+Romania,RO,2013,15-19,7611
+Romania,RO,2013,20-24,17392
+Romania,RO,2013,25-29,20523
+Romania,RO,2013,30-34,18584
+Romania,RO,2013,35-39,15089
+Romania,RO,2013,40-44,5968
+Romania,RO,2013,45-49,575
+Romania,RO,2013,50 and over,26
+Romania,RO,2013,unknown,0
+Romania,RO,2014,under 15,544
+Romania,RO,2014,15-19,7287
+Romania,RO,2014,20-24,15316
+Romania,RO,2014,25-29,19210
+Romania,RO,2014,30-34,16656
+Romania,RO,2014,35-39,13533
+Romania,RO,2014,40-44,5306
+Romania,RO,2014,45-49,498
+Romania,RO,2014,50 and over,21
+Romania,RO,2014,unknown,0
+Romania,RO,2015,under 15,422
+Romania,RO,2015,15-19,6431
+Romania,RO,2015,20-24,13216
+Romania,RO,2015,25-29,18153
+Romania,RO,2015,30-34,14808
+Romania,RO,2015,35-39,12417
+Romania,RO,2015,40-44,4948
+Romania,RO,2015,45-49,474
+Romania,RO,2015,50 and over,16
+Romania,RO,2015,unknown,0
+Romania,RO,2016,under 15,412
+Romania,RO,2016,15-19,5955
+Romania,RO,2016,20-24,11876
+Romania,RO,2016,25-29,15385
+Romania,RO,2016,30-34,13395
+Romania,RO,2016,35-39,11182
+Romania,RO,2016,40-44,4815
+Romania,RO,2016,45-49,477
+Romania,RO,2016,50 and over,21
+Romania,RO,2016,unknown,0
+Romania,RO,2017,under 15,289
+Romania,RO,2017,15-19,5267
+Romania,RO,2017,20-24,10493
+Romania,RO,2017,25-29,13114
+Romania,RO,2017,30-34,12349
+Romania,RO,2017,35-39,9911
+Romania,RO,2017,40-44,4398
+Romania,RO,2017,45-49,399
+Romania,RO,2017,50 and over,18
+Romania,RO,2017,unknown,0
+Romania,RO,2018,under 15,289
+Romania,RO,2018,15-19,4883
+Romania,RO,2018,20-24,9602
+Romania,RO,2018,25-29,11942
+Romania,RO,2018,30-34,11839
+Romania,RO,2018,35-39,9195
+Romania,RO,2018,40-44,4154
+Romania,RO,2018,45-49,403
+Romania,RO,2018,50 and over,11
+Romania,RO,2018,unknown,0
+Romania,RO,2019,under 15,300
+Romania,RO,2019,15-19,4294
+Romania,RO,2019,20-24,8901
+Romania,RO,2019,25-29,10528
+Romania,RO,2019,30-34,11038
+Romania,RO,2019,35-39,8143
+Romania,RO,2019,40-44,3884
+Romania,RO,2019,45-49,379
+Romania,RO,2019,50 and over,25
+Romania,RO,2019,unknown,0
+Romania,RO,2020,under 15,188
+Romania,RO,2020,15-19,2747
+Romania,RO,2020,20-24,5782
+Romania,RO,2020,25-29,6896
+Romania,RO,2020,30-34,7660
+Romania,RO,2020,35-39,5469
+Romania,RO,2020,40-44,2838
+Romania,RO,2020,45-49,289
+Romania,RO,2020,50 and over,20
+Romania,RO,2020,unknown,0
+Romania,RO,2021,under 15,153
+Romania,RO,2021,15-19,2533
+Romania,RO,2021,20-24,5300
+Romania,RO,2021,25-29,6397
+Romania,RO,2021,30-34,6937
+Romania,RO,2021,35-39,5047
+Romania,RO,2021,40-44,2556
+Romania,RO,2021,45-49,296
+Romania,RO,2021,50 and over,45
+Romania,RO,2021,unknown,0
+Romania,RO,2022,under 15,159
+Romania,RO,2022,15-19,2517
+Romania,RO,2022,20-24,5332
+Romania,RO,2022,25-29,6241
+Romania,RO,2022,30-34,6502
+Romania,RO,2022,35-39,4923
+Romania,RO,2022,40-44,2540
+Romania,RO,2022,45-49,365
+Romania,RO,2022,50 and over,82
+Romania,RO,2022,unknown,0
+Romania,RO,2023,under 15,132
+Romania,RO,2023,15-19,2645
+Romania,RO,2023,20-24,5977
+Romania,RO,2023,25-29,6351
+Romania,RO,2023,30-34,6387
+Romania,RO,2023,35-39,5322
+Romania,RO,2023,40-44,2503
+Romania,RO,2023,45-49,399
+Romania,RO,2023,50 and over,177
+Romania,RO,2023,unknown,0
+Romania,RO,2024,under 15,164
+Romania,RO,2024,15-19,2695
+Romania,RO,2024,20-24,5973
+Romania,RO,2024,25-29,6346
+Romania,RO,2024,30-34,6148
+Romania,RO,2024,35-39,5357
+Romania,RO,2024,40-44,2494
+Romania,RO,2024,45-49,378
+Romania,RO,2024,50 and over,142
+Romania,RO,2024,unknown,0
+Serbia,RS,2007,under 15,16
+Serbia,RS,2007,15-19,967
+Serbia,RS,2007,20-24,3496
+Serbia,RS,2007,25-29,5567
+Serbia,RS,2007,30-34,6318
+Serbia,RS,2007,35-39,5155
+Serbia,RS,2007,40-44,2444
+Serbia,RS,2007,45-49,290
+Serbia,RS,2007,50 and over,20
+Serbia,RS,2007,unknown,0
+Serbia,RS,2008,under 15,9
+Serbia,RS,2008,15-19,975
+Serbia,RS,2008,20-24,3427
+Serbia,RS,2008,25-29,5117
+Serbia,RS,2008,30-34,5953
+Serbia,RS,2008,35-39,4929
+Serbia,RS,2008,40-44,2174
+Serbia,RS,2008,45-49,266
+Serbia,RS,2008,50 and over,16
+Serbia,RS,2008,unknown,1
+Serbia,RS,2017,under 15,4
+Serbia,RS,2017,15-19,390
+Serbia,RS,2017,20-24,1392
+Serbia,RS,2017,25-29,2090
+Serbia,RS,2017,30-34,2588
+Serbia,RS,2017,35-39,2570
+Serbia,RS,2017,40-44,1232
+Serbia,RS,2017,45-49,106
+Serbia,RS,2017,50 and over,6
+Serbia,RS,2017,unknown,0
+Serbia,RS,2018,under 15,4
+Serbia,RS,2018,15-19,345
+Serbia,RS,2018,20-24,1337
+Serbia,RS,2018,25-29,1925
+Serbia,RS,2018,30-34,2624
+Serbia,RS,2018,35-39,2412
+Serbia,RS,2018,40-44,1210
+Serbia,RS,2018,45-49,120
+Serbia,RS,2018,50 and over,5
+Serbia,RS,2018,unknown,0
+Serbia,RS,2019,under 15,2
+Serbia,RS,2019,15-19,356
+Serbia,RS,2019,20-24,1287
+Serbia,RS,2019,25-29,1967
+Serbia,RS,2019,30-34,2474
+Serbia,RS,2019,35-39,2427
+Serbia,RS,2019,40-44,1199
+Serbia,RS,2019,45-49,125
+Serbia,RS,2019,50 and over,6
+Serbia,RS,2019,unknown,0
+Serbia,RS,2020,under 15,0
+Serbia,RS,2020,15-19,254
+Serbia,RS,2020,20-24,1031
+Serbia,RS,2020,25-29,1679
+Serbia,RS,2020,30-34,1958
+Serbia,RS,2020,35-39,2020
+Serbia,RS,2020,40-44,947
+Serbia,RS,2020,45-49,110
+Serbia,RS,2020,50 and over,6
+Serbia,RS,2020,unknown,0
+Serbia,RS,2021,under 15,4
+Serbia,RS,2021,15-19,278
+Serbia,RS,2021,20-24,943
+Serbia,RS,2021,25-29,1651
+Serbia,RS,2021,30-34,2188
+Serbia,RS,2021,35-39,2166
+Serbia,RS,2021,40-44,1157
+Serbia,RS,2021,45-49,111
+Serbia,RS,2021,50 and over,7
+Serbia,RS,2021,unknown,0
+Serbia,RS,2022,under 15,5
+Serbia,RS,2022,15-19,313
+Serbia,RS,2022,20-24,1081
+Serbia,RS,2022,25-29,1655
+Serbia,RS,2022,30-34,1931
+Serbia,RS,2022,35-39,1971
+Serbia,RS,2022,40-44,1007
+Serbia,RS,2022,45-49,113
+Serbia,RS,2022,50 and over,14
+Serbia,RS,2022,unknown,0
+Serbia,RS,2024,under 15,4
+Serbia,RS,2024,15-19,309
+Serbia,RS,2024,20-24,907
+Serbia,RS,2024,25-29,1400
+Serbia,RS,2024,30-34,1647
+Serbia,RS,2024,35-39,1488
+Serbia,RS,2024,40-44,813
+Serbia,RS,2024,45-49,68
+Serbia,RS,2024,50 and over,1
+Serbia,RS,2024,unknown,0
+Slovakia,SK,1996,under 15,19
+Slovakia,SK,1996,15-19,2238
+Slovakia,SK,1996,20-24,5295
+Slovakia,SK,1996,25-29,5636
+Slovakia,SK,1996,30-34,5285
+Slovakia,SK,1996,35-39,3719
+Slovakia,SK,1996,40-44,1562
+Slovakia,SK,1996,45-49,109
+Slovakia,SK,1996,unknown,0
+Slovakia,SK,1999,under 15,13
+Slovakia,SK,1999,15-19,1705
+Slovakia,SK,1999,20-24,4011
+Slovakia,SK,1999,25-29,4450
+Slovakia,SK,1999,30-34,3786
+Slovakia,SK,1999,35-39,2819
+Slovakia,SK,1999,40-44,1269
+Slovakia,SK,1999,45-49,86
+Slovakia,SK,1999,50 and over,2
+Slovakia,SK,1999,unknown,0
+Slovakia,SK,2000,under 15,14
+Slovakia,SK,2000,15-19,1835
+Slovakia,SK,2000,20-24,4061
+Slovakia,SK,2000,25-29,4653
+Slovakia,SK,2000,30-34,3764
+Slovakia,SK,2000,35-39,2849
+Slovakia,SK,2000,40-44,1201
+Slovakia,SK,2000,45-49,91
+Slovakia,SK,2000,50 and over,0
+Slovakia,SK,2000,unknown,0
+Slovakia,SK,2001,under 15,20
+Slovakia,SK,2001,15-19,1707
+Slovakia,SK,2001,20-24,4045
+Slovakia,SK,2001,25-29,4575
+Slovakia,SK,2001,30-34,3659
+Slovakia,SK,2001,35-39,2707
+Slovakia,SK,2001,40-44,1210
+Slovakia,SK,2001,45-49,102
+Slovakia,SK,2001,50 and over,1
+Slovakia,SK,2001,unknown,0
+Slovakia,SK,2002,under 15,10
+Slovakia,SK,2002,15-19,1611
+Slovakia,SK,2002,20-24,3695
+Slovakia,SK,2002,25-29,4350
+Slovakia,SK,2002,30-34,3458
+Slovakia,SK,2002,35-39,2640
+Slovakia,SK,2002,40-44,1128
+Slovakia,SK,2002,45-49,82
+Slovakia,SK,2002,50 and over,2
+Slovakia,SK,2002,unknown,0
+Slovakia,SK,2003,under 15,9
+Slovakia,SK,2003,15-19,1490
+Slovakia,SK,2003,20-24,3335
+Slovakia,SK,2003,25-29,4101
+Slovakia,SK,2003,30-34,3580
+Slovakia,SK,2003,35-39,2517
+Slovakia,SK,2003,40-44,1099
+Slovakia,SK,2003,45-49,91
+Slovakia,SK,2003,50 and over,0
+Slovakia,SK,2003,unknown,0
+Slovakia,SK,2004,under 15,17
+Slovakia,SK,2004,15-19,1374
+Slovakia,SK,2004,20-24,3076
+Slovakia,SK,2004,25-29,3844
+Slovakia,SK,2004,30-34,3516
+Slovakia,SK,2004,35-39,2342
+Slovakia,SK,2004,40-44,1048
+Slovakia,SK,2004,45-49,88
+Slovakia,SK,2004,50 and over,2
+Slovakia,SK,2004,unknown,0
+Slovakia,SK,2005,under 15,14
+Slovakia,SK,2005,15-19,1255
+Slovakia,SK,2005,20-24,2827
+Slovakia,SK,2005,25-29,3578
+Slovakia,SK,2005,30-34,3345
+Slovakia,SK,2005,35-39,2285
+Slovakia,SK,2005,40-44,1034
+Slovakia,SK,2005,45-49,86
+Slovakia,SK,2005,50 and over,3
+Slovakia,SK,2005,unknown,0
+Slovakia,SK,2006,under 15,12
+Slovakia,SK,2006,15-19,1181
+Slovakia,SK,2006,20-24,2812
+Slovakia,SK,2006,25-29,3434
+Slovakia,SK,2006,30-34,3495
+Slovakia,SK,2006,35-39,2292
+Slovakia,SK,2006,40-44,964
+Slovakia,SK,2006,45-49,52
+Slovakia,SK,2006,50 and over,1
+Slovakia,SK,2006,unknown,0
+Slovakia,SK,2007,under 15,16
+Slovakia,SK,2007,15-19,1134
+Slovakia,SK,2007,20-24,2594
+Slovakia,SK,2007,25-29,3055
+Slovakia,SK,2007,30-34,3418
+Slovakia,SK,2007,35-39,2168
+Slovakia,SK,2007,40-44,962
+Slovakia,SK,2007,45-49,76
+Slovakia,SK,2007,50 and over,1
+Slovakia,SK,2007,unknown,0
+Slovakia,SK,2008,under 15,16
+Slovakia,SK,2008,15-19,1173
+Slovakia,SK,2008,20-24,2540
+Slovakia,SK,2008,25-29,3000
+Slovakia,SK,2008,30-34,3321
+Slovakia,SK,2008,35-39,2300
+Slovakia,SK,2008,40-44,951
+Slovakia,SK,2008,45-49,92
+Slovakia,SK,2008,50 and over,1
+Slovakia,SK,2008,unknown,0
+Slovakia,SK,2009,under 15,14
+Slovakia,SK,2009,15-19,1106
+Slovakia,SK,2009,20-24,2382
+Slovakia,SK,2009,25-29,3005
+Slovakia,SK,2009,30-34,3341
+Slovakia,SK,2009,35-39,2385
+Slovakia,SK,2009,40-44,915
+Slovakia,SK,2009,45-49,89
+Slovakia,SK,2009,50 and over,3
+Slovakia,SK,2009,unknown,0
+Slovakia,SK,2010,under 15,16
+Slovakia,SK,2010,15-19,1013
+Slovakia,SK,2010,20-24,2214
+Slovakia,SK,2010,25-29,2818
+Slovakia,SK,2010,30-34,3194
+Slovakia,SK,2010,35-39,2318
+Slovakia,SK,2010,40-44,933
+Slovakia,SK,2010,45-49,76
+Slovakia,SK,2010,50 and over,0
+Slovakia,SK,2010,unknown,0
+Slovakia,SK,2011,under 15,18
+Slovakia,SK,2011,15-19,950
+Slovakia,SK,2011,20-24,1968
+Slovakia,SK,2011,25-29,2664
+Slovakia,SK,2011,30-34,2896
+Slovakia,SK,2011,35-39,2328
+Slovakia,SK,2011,40-44,899
+Slovakia,SK,2011,45-49,65
+Slovakia,SK,2011,50 and over,1
+Slovakia,SK,2011,unknown,0
+Slovakia,SK,2012,under 15,15
+Slovakia,SK,2012,15-19,771
+Slovakia,SK,2012,20-24,1898
+Slovakia,SK,2012,25-29,2503
+Slovakia,SK,2012,30-34,2835
+Slovakia,SK,2012,35-39,2258
+Slovakia,SK,2012,40-44,860
+Slovakia,SK,2012,45-49,72
+Slovakia,SK,2012,50 and over,2
+Slovakia,SK,2012,unknown,0
+Slovakia,SK,2013,under 15,20
+Slovakia,SK,2013,15-19,743
+Slovakia,SK,2013,20-24,1821
+Slovakia,SK,2013,25-29,2406
+Slovakia,SK,2013,30-34,2751
+Slovakia,SK,2013,35-39,2350
+Slovakia,SK,2013,40-44,949
+Slovakia,SK,2013,45-49,63
+Slovakia,SK,2013,50 and over,2
+Slovakia,SK,2013,unknown,0
+Slovakia,SK,2014,under 15,7
+Slovakia,SK,2014,15-19,697
+Slovakia,SK,2014,20-24,1681
+Slovakia,SK,2014,25-29,2309
+Slovakia,SK,2014,30-34,2546
+Slovakia,SK,2014,35-39,2240
+Slovakia,SK,2014,40-44,1015
+Slovakia,SK,2014,45-49,84
+Slovakia,SK,2014,50 and over,3
+Slovakia,SK,2014,unknown,0
+Slovakia,SK,2015,under 15,16
+Slovakia,SK,2015,15-19,681
+Slovakia,SK,2015,20-24,1603
+Slovakia,SK,2015,25-29,2180
+Slovakia,SK,2015,30-34,2429
+Slovakia,SK,2015,35-39,2138
+Slovakia,SK,2015,40-44,947
+Slovakia,SK,2015,45-49,63
+Slovakia,SK,2015,50 and over,1
+Slovakia,SK,2015,unknown,0
+Slovakia,SK,2016,under 15,20
+Slovakia,SK,2016,15-19,630
+Slovakia,SK,2016,20-24,1504
+Slovakia,SK,2016,25-29,1998
+Slovakia,SK,2016,30-34,2297
+Slovakia,SK,2016,35-39,1945
+Slovakia,SK,2016,40-44,925
+Slovakia,SK,2016,45-49,68
+Slovakia,SK,2016,50 and over,3
+Slovakia,SK,2016,unknown,0
+Slovakia,SK,2017,under 15,13
+Slovakia,SK,2017,15-19,571
+Slovakia,SK,2017,20-24,1410
+Slovakia,SK,2017,25-29,2009
+Slovakia,SK,2017,30-34,2229
+Slovakia,SK,2017,35-39,1901
+Slovakia,SK,2017,40-44,883
+Slovakia,SK,2017,45-49,64
+Slovakia,SK,2017,50 and over,2
+Slovakia,SK,2017,unknown,0
+Slovakia,SK,2018,under 15,17
+Slovakia,SK,2018,15-19,576
+Slovakia,SK,2018,20-24,1382
+Slovakia,SK,2018,25-29,2067
+Slovakia,SK,2018,30-34,2103
+Slovakia,SK,2018,35-39,1924
+Slovakia,SK,2018,40-44,907
+Slovakia,SK,2018,45-49,62
+Slovakia,SK,2018,50 and over,1
+Slovakia,SK,2018,unknown,0
+Slovakia,SK,2019,under 15,6
+Slovakia,SK,2019,15-19,482
+Slovakia,SK,2019,20-24,1136
+Slovakia,SK,2019,25-29,1439
+Slovakia,SK,2019,30-34,1576
+Slovakia,SK,2019,35-39,1338
+Slovakia,SK,2019,40-44,651
+Slovakia,SK,2019,45-49,54
+Slovakia,SK,2019,50 and over,0
+Slovakia,SK,2019,unknown,0
+Slovakia,SK,2020,under 15,16
+Slovakia,SK,2020,15-19,411
+Slovakia,SK,2020,20-24,1027
+Slovakia,SK,2020,25-29,1346
+Slovakia,SK,2020,30-34,1447
+Slovakia,SK,2020,35-39,1262
+Slovakia,SK,2020,40-44,621
+Slovakia,SK,2020,45-49,46
+Slovakia,SK,2020,50 and over,4
+Slovakia,SK,2020,unknown,0
+Slovakia,SK,2021,under 15,14
+Slovakia,SK,2021,15-19,386
+Slovakia,SK,2021,20-24,943
+Slovakia,SK,2021,25-29,1127
+Slovakia,SK,2021,30-34,1346
+Slovakia,SK,2021,35-39,1135
+Slovakia,SK,2021,40-44,547
+Slovakia,SK,2021,45-49,54
+Slovakia,SK,2021,50 and over,0
+Slovakia,SK,2021,unknown,0
+Slovakia,SK,2022,under 15,14
+Slovakia,SK,2022,15-19,383
+Slovakia,SK,2022,20-24,1002
+Slovakia,SK,2022,25-29,1298
+Slovakia,SK,2022,30-34,1427
+Slovakia,SK,2022,35-39,1177
+Slovakia,SK,2022,40-44,530
+Slovakia,SK,2022,45-49,59
+Slovakia,SK,2022,50 and over,1
+Slovakia,SK,2022,unknown,0
+Slovakia,SK,2023,under 15,12
+Slovakia,SK,2023,15-19,386
+Slovakia,SK,2023,20-24,1001
+Slovakia,SK,2023,25-29,1269
+Slovakia,SK,2023,30-34,1507
+Slovakia,SK,2023,35-39,1192
+Slovakia,SK,2023,40-44,499
+Slovakia,SK,2023,45-49,44
+Slovakia,SK,2023,50 and over,0
+Slovakia,SK,2023,unknown,0
+Slovakia,SK,2024,under 15,14
+Slovakia,SK,2024,15-19,331
+Slovakia,SK,2024,20-24,928
+Slovakia,SK,2024,25-29,1200
+Slovakia,SK,2024,30-34,1366
+Slovakia,SK,2024,35-39,1138
+Slovakia,SK,2024,40-44,494
+Slovakia,SK,2024,45-49,46
+Slovakia,SK,2024,50 and over,1
+Slovakia,SK,2024,unknown,0
+Slovenia,SI,1995,under 15,1
+Slovenia,SI,1995,15-19,780
+Slovenia,SI,1995,20-24,1942
+Slovenia,SI,1995,25-29,2261
+Slovenia,SI,1995,30-34,2569
+Slovenia,SI,1995,35-39,2111
+Slovenia,SI,1995,40-44,982
+Slovenia,SI,1995,45-49,141
+Slovenia,SI,1995,50 and over,4
+Slovenia,SI,1995,unknown,0
+Slovenia,SI,1996,under 15,3
+Slovenia,SI,1996,15-19,780
+Slovenia,SI,1996,20-24,1851
+Slovenia,SI,1996,25-29,1949
+Slovenia,SI,1996,30-34,2440
+Slovenia,SI,1996,35-39,2065
+Slovenia,SI,1996,40-44,1011
+Slovenia,SI,1996,45-49,119
+Slovenia,SI,1996,50 and over,0
+Slovenia,SI,1996,unknown,0
+Slovenia,SI,1997,under 15,2
+Slovenia,SI,1997,15-19,719
+Slovenia,SI,1997,20-24,1743
+Slovenia,SI,1997,25-29,1983
+Slovenia,SI,1997,30-34,2311
+Slovenia,SI,1997,35-39,1959
+Slovenia,SI,1997,40-44,898
+Slovenia,SI,1997,45-49,97
+Slovenia,SI,1997,unknown,0
+Slovenia,SI,1998,under 15,6
+Slovenia,SI,1998,15-19,858
+Slovenia,SI,1998,20-24,1709
+Slovenia,SI,1998,25-29,1721
+Slovenia,SI,1998,30-34,2108
+Slovenia,SI,1998,35-39,1818
+Slovenia,SI,1998,40-44,822
+Slovenia,SI,1998,45-49,70
+Slovenia,SI,1998,50 and over,4
+Slovenia,SI,1998,unknown,0
+Slovenia,SI,1999,under 15,8
+Slovenia,SI,1999,15-19,865
+Slovenia,SI,1999,20-24,1649
+Slovenia,SI,1999,25-29,1676
+Slovenia,SI,1999,30-34,1939
+Slovenia,SI,1999,35-39,1742
+Slovenia,SI,1999,40-44,743
+Slovenia,SI,1999,45-49,85
+Slovenia,SI,1999,50 and over,0
+Slovenia,SI,1999,unknown,0
+Slovenia,SI,2000,under 15,8
+Slovenia,SI,2000,15-19,818
+Slovenia,SI,2000,20-24,1627
+Slovenia,SI,2000,25-29,1623
+Slovenia,SI,2000,30-34,1846
+Slovenia,SI,2000,35-39,1702
+Slovenia,SI,2000,40-44,724
+Slovenia,SI,2000,45-49,79
+Slovenia,SI,2000,50 and over,2
+Slovenia,SI,2000,unknown,0
+Slovenia,SI,2001,under 15,8
+Slovenia,SI,2001,15-19,688
+Slovenia,SI,2001,20-24,1494
+Slovenia,SI,2001,25-29,1557
+Slovenia,SI,2001,30-34,1635
+Slovenia,SI,2001,35-39,1640
+Slovenia,SI,2001,40-44,714
+Slovenia,SI,2001,45-49,62
+Slovenia,SI,2001,50 and over,1
+Slovenia,SI,2001,unknown,0
+Slovenia,SI,2002,under 15,2
+Slovenia,SI,2002,15-19,584
+Slovenia,SI,2002,20-24,1436
+Slovenia,SI,2002,25-29,1471
+Slovenia,SI,2002,30-34,1540
+Slovenia,SI,2002,35-39,1527
+Slovenia,SI,2002,40-44,694
+Slovenia,SI,2002,45-49,65
+Slovenia,SI,2002,50 and over,8
+Slovenia,SI,2002,unknown,0
+Slovenia,SI,2003,under 15,8
+Slovenia,SI,2003,15-19,544
+Slovenia,SI,2003,20-24,1306
+Slovenia,SI,2003,25-29,1494
+Slovenia,SI,2003,30-34,1435
+Slovenia,SI,2003,35-39,1418
+Slovenia,SI,2003,40-44,604
+Slovenia,SI,2003,45-49,57
+Slovenia,SI,2003,50 and over,2
+Slovenia,SI,2003,unknown,5
+Slovenia,SI,2004,under 15,11
+Slovenia,SI,2004,15-19,500
+Slovenia,SI,2004,20-24,1194
+Slovenia,SI,2004,25-29,1387
+Slovenia,SI,2004,30-34,1362
+Slovenia,SI,2004,35-39,1243
+Slovenia,SI,2004,40-44,651
+Slovenia,SI,2004,45-49,54
+Slovenia,SI,2004,50 and over,0
+Slovenia,SI,2004,unknown,1
+Slovenia,SI,2005,under 15,4
+Slovenia,SI,2005,15-19,460
+Slovenia,SI,2005,20-24,1073
+Slovenia,SI,2005,25-29,1248
+Slovenia,SI,2005,30-34,1293
+Slovenia,SI,2005,35-39,1146
+Slovenia,SI,2005,40-44,573
+Slovenia,SI,2005,45-49,51
+Slovenia,SI,2005,50 and over,3
+Slovenia,SI,2005,unknown,0
+Slovenia,SI,2006,under 15,5
+Slovenia,SI,2006,15-19,430
+Slovenia,SI,2006,20-24,1029
+Slovenia,SI,2006,25-29,1243
+Slovenia,SI,2006,30-34,1203
+Slovenia,SI,2006,35-39,1127
+Slovenia,SI,2006,40-44,535
+Slovenia,SI,2006,45-49,60
+Slovenia,SI,2006,50 and over,0
+Slovenia,SI,2006,unknown,0
+Slovenia,SI,2007,under 15,6
+Slovenia,SI,2007,15-19,412
+Slovenia,SI,2007,20-24,910
+Slovenia,SI,2007,25-29,1111
+Slovenia,SI,2007,30-34,1203
+Slovenia,SI,2007,35-39,1012
+Slovenia,SI,2007,40-44,467
+Slovenia,SI,2007,45-49,54
+Slovenia,SI,2007,50 and over,1
+Slovenia,SI,2007,unknown,0
+Slovenia,SI,2008,under 15,7
+Slovenia,SI,2008,15-19,413
+Slovenia,SI,2008,20-24,909
+Slovenia,SI,2008,25-29,1081
+Slovenia,SI,2008,30-34,1067
+Slovenia,SI,2008,35-39,986
+Slovenia,SI,2008,40-44,438
+Slovenia,SI,2008,45-49,45
+Slovenia,SI,2008,50 and over,0
+Slovenia,SI,2008,unknown,0
+Slovenia,SI,2009,under 15,4
+Slovenia,SI,2009,15-19,342
+Slovenia,SI,2009,20-24,847
+Slovenia,SI,2009,25-29,1058
+Slovenia,SI,2009,30-34,1127
+Slovenia,SI,2009,35-39,838
+Slovenia,SI,2009,40-44,392
+Slovenia,SI,2009,45-49,44
+Slovenia,SI,2009,50 and over,1
+Slovenia,SI,2009,unknown,0
+Slovenia,SI,2010,under 15,2
+Slovenia,SI,2010,15-19,336
+Slovenia,SI,2010,20-24,744
+Slovenia,SI,2010,25-29,898
+Slovenia,SI,2010,30-34,1053
+Slovenia,SI,2010,35-39,870
+Slovenia,SI,2010,40-44,389
+Slovenia,SI,2010,45-49,35
+Slovenia,SI,2010,50 and over,1
+Slovenia,SI,2010,unknown,0
+Slovenia,SI,2012,under 15,2
+Slovenia,SI,2012,15-19,277
+Slovenia,SI,2012,20-24,642
+Slovenia,SI,2012,25-29,855
+Slovenia,SI,2012,30-34,1056
+Slovenia,SI,2012,35-39,901
+Slovenia,SI,2012,40-44,342
+Slovenia,SI,2012,45-49,30
+Slovenia,SI,2012,50 and over,1
+Slovenia,SI,2012,unknown,0
+Slovenia,SI,2013,under 15,1
+Slovenia,SI,2013,15-19,267
+Slovenia,SI,2013,20-24,591
+Slovenia,SI,2013,25-29,883
+Slovenia,SI,2013,30-34,1026
+Slovenia,SI,2013,35-39,900
+Slovenia,SI,2013,40-44,311
+Slovenia,SI,2013,45-49,32
+Slovenia,SI,2013,50 and over,0
+Slovenia,SI,2013,unknown,0
+Slovenia,SI,2015,under 15,0
+Slovenia,SI,2015,15-19,208
+Slovenia,SI,2015,20-24,546
+Slovenia,SI,2015,25-29,740
+Slovenia,SI,2015,30-34,934
+Slovenia,SI,2015,35-39,834
+Slovenia,SI,2015,40-44,389
+Slovenia,SI,2015,45-49,30
+Slovenia,SI,2015,50 and over,1
+Slovenia,SI,2015,unknown,0
+Slovenia,SI,2016,under 15,0
+Slovenia,SI,2016,15-19,219
+Slovenia,SI,2016,20-24,554
+Slovenia,SI,2016,25-29,757
+Slovenia,SI,2016,30-34,948
+Slovenia,SI,2016,35-39,870
+Slovenia,SI,2016,40-44,354
+Slovenia,SI,2016,45-49,33
+Slovenia,SI,2016,50 and over,1
+Slovenia,SI,2016,unknown,0
+Slovenia,SI,2017,under 15,1
+Slovenia,SI,2017,15-19,176
+Slovenia,SI,2017,20-24,566
+Slovenia,SI,2017,25-29,667
+Slovenia,SI,2017,30-34,861
+Slovenia,SI,2017,35-39,822
+Slovenia,SI,2017,40-44,401
+Slovenia,SI,2017,45-49,34
+Slovenia,SI,2017,50 and over,1
+Slovenia,SI,2017,unknown,0
+Slovenia,SI,2018,under 15,4
+Slovenia,SI,2018,15-19,209
+Slovenia,SI,2018,20-24,504
+Slovenia,SI,2018,25-29,706
+Slovenia,SI,2018,30-34,879
+Slovenia,SI,2018,35-39,804
+Slovenia,SI,2018,40-44,339
+Slovenia,SI,2018,45-49,29
+Slovenia,SI,2018,50 and over,0
+Slovenia,SI,2018,unknown,0
+Slovenia,SI,2019,under 15,1
+Slovenia,SI,2019,15-19,189
+Slovenia,SI,2019,20-24,456
+Slovenia,SI,2019,25-29,625
+Slovenia,SI,2019,30-34,797
+Slovenia,SI,2019,35-39,835
+Slovenia,SI,2019,40-44,345
+Slovenia,SI,2019,45-49,27
+Slovenia,SI,2019,50 and over,0
+Slovenia,SI,2019,unknown,0
+Slovenia,SI,2020,under 15,2
+Slovenia,SI,2020,15-19,169
+Slovenia,SI,2020,20-24,418
+Slovenia,SI,2020,25-29,520
+Slovenia,SI,2020,30-34,684
+Slovenia,SI,2020,35-39,788
+Slovenia,SI,2020,40-44,332
+Slovenia,SI,2020,45-49,31
+Slovenia,SI,2020,50 and over,1
+Slovenia,SI,2020,unknown,0
+Slovenia,SI,2022,under 15,6
+Slovenia,SI,2022,15-19,162
+Slovenia,SI,2022,20-24,498
+Slovenia,SI,2022,25-29,538
+Slovenia,SI,2022,30-34,689
+Slovenia,SI,2022,35-39,715
+Slovenia,SI,2022,40-44,343
+Slovenia,SI,2022,45-49,43
+Slovenia,SI,2022,50 and over,2
+Slovenia,SI,2022,unknown,0
+Slovenia,SI,2024,under 15,2
+Slovenia,SI,2024,15-19,208
+Slovenia,SI,2024,20-24,464
+Slovenia,SI,2024,25-29,576
+Slovenia,SI,2024,30-34,699
+Slovenia,SI,2024,35-39,741
+Slovenia,SI,2024,40-44,337
+Slovenia,SI,2024,45-49,20
+Slovenia,SI,2024,50 and over,2
+Slovenia,SI,2024,unknown,0
+Spain,ES,1990,15-19,4920
+Spain,ES,1990,20-24,10009
+Spain,ES,1990,25-29,8063
+Spain,ES,1990,30-34,6668
+Spain,ES,1990,35-39,4982
+Spain,ES,1990,40-44,2293
+Spain,ES,1990,45-49,237
+Spain,ES,1990,unknown,59
+Spain,ES,1991,15-19,5372
+Spain,ES,1991,20-24,11613
+Spain,ES,1991,25-29,9361
+Spain,ES,1991,30-34,7417
+Spain,ES,1991,35-39,5346
+Spain,ES,1991,40-44,2470
+Spain,ES,1991,45-49,262
+Spain,ES,1991,unknown,69
+Spain,ES,1992,15-19,6131
+Spain,ES,1992,20-24,12045
+Spain,ES,1992,25-29,9916
+Spain,ES,1992,30-34,8001
+Spain,ES,1992,35-39,5909
+Spain,ES,1992,40-44,2562
+Spain,ES,1992,45-49,299
+Spain,ES,1992,unknown,99
+Spain,ES,1993,15-19,6203
+Spain,ES,1993,20-24,12431
+Spain,ES,1993,25-29,10221
+Spain,ES,1993,30-34,7976
+Spain,ES,1993,35-39,5815
+Spain,ES,1993,40-44,2498
+Spain,ES,1993,45-49,279
+Spain,ES,1993,unknown,80
+Spain,ES,1994,15-19,6695
+Spain,ES,1994,20-24,12722
+Spain,ES,1994,25-29,10594
+Spain,ES,1994,30-34,8613
+Spain,ES,1994,35-39,6259
+Spain,ES,1994,40-44,2627
+Spain,ES,1994,45-49,272
+Spain,ES,1994,unknown,50
+Spain,ES,1995,under 15,50
+Spain,ES,1995,15-19,6695
+Spain,ES,1995,20-24,12722
+Spain,ES,1995,25-29,10594
+Spain,ES,1995,30-34,8613
+Spain,ES,1995,35-39,6259
+Spain,ES,1995,40-44,2627
+Spain,ES,1995,45-49,272
+Spain,ES,1995,unknown,1535
+Spain,ES,1996,under 15,100
+Spain,ES,1996,15-19,7211
+Spain,ES,1996,20-24,13616
+Spain,ES,1996,25-29,11174
+Spain,ES,1996,30-34,9119
+Spain,ES,1996,35-39,6781
+Spain,ES,1996,40-44,2727
+Spain,ES,1996,45-49,274
+Spain,ES,1996,unknown,0
+Spain,ES,1997,under 15,115
+Spain,ES,1997,15-19,7074
+Spain,ES,1997,20-24,13242
+Spain,ES,1997,25-29,10944
+Spain,ES,1997,30-34,8760
+Spain,ES,1997,35-39,6496
+Spain,ES,1997,40-44,2676
+Spain,ES,1997,45-49,271
+Spain,ES,1997,unknown,0
+Spain,ES,1998,under 15,117
+Spain,ES,1998,15-19,7657
+Spain,ES,1998,20-24,14754
+Spain,ES,1998,25-29,11800
+Spain,ES,1998,30-34,9526
+Spain,ES,1998,35-39,6871
+Spain,ES,1998,40-44,2847
+Spain,ES,1998,45-49,275
+Spain,ES,1998,unknown,0
+Spain,ES,1999,under 15,159
+Spain,ES,1999,15-19,8510
+Spain,ES,1999,20-24,16310
+Spain,ES,1999,25-29,12760
+Spain,ES,1999,30-34,10144
+Spain,ES,1999,35-39,7310
+Spain,ES,1999,40-44,2930
+Spain,ES,1999,45-49,276
+Spain,ES,1999,50 and over,0
+Spain,ES,1999,unknown,0
+Spain,ES,2000,under 15,157
+Spain,ES,2000,15-19,9047
+Spain,ES,2000,20-24,18370
+Spain,ES,2000,25-29,14090
+Spain,ES,2000,30-34,10979
+Spain,ES,2000,35-39,7810
+Spain,ES,2000,40-44,3035
+Spain,ES,2000,45-49,268
+Spain,ES,2000,50 and over,0
+Spain,ES,2000,unknown,0
+Spain,ES,2001,under 15,214
+Spain,ES,2001,15-19,9704
+Spain,ES,2001,20-24,19555
+Spain,ES,2001,25-29,15788
+Spain,ES,2001,30-34,12330
+Spain,ES,2001,35-39,8654
+Spain,ES,2001,40-44,3339
+Spain,ES,2001,45-49,273
+Spain,ES,2001,unknown,0
+Spain,ES,2002,under 15,274
+Spain,ES,2002,15-19,10385
+Spain,ES,2002,20-24,21056
+Spain,ES,2002,25-29,18205
+Spain,ES,2002,30-34,13620
+Spain,ES,2002,35-39,9507
+Spain,ES,2002,40-44,3756
+Spain,ES,2002,45-49,322
+Spain,ES,2002,unknown,0
+Spain,ES,2003,under 15,301
+Spain,ES,2003,15-19,10656
+Spain,ES,2003,20-24,21512
+Spain,ES,2003,25-29,19131
+Spain,ES,2003,30-34,14113
+Spain,ES,2003,35-39,9948
+Spain,ES,2003,40-44,3789
+Spain,ES,2003,45-49,338
+Spain,ES,2003,unknown,0
+Spain,ES,2004,under 15,369
+Spain,ES,2004,15-19,11677
+Spain,ES,2004,20-24,22461
+Spain,ES,2004,25-29,20309
+Spain,ES,2004,30-34,15212
+Spain,ES,2004,35-39,10572
+Spain,ES,2004,40-44,4072
+Spain,ES,2004,45-49,313
+Spain,ES,2004,unknown,0
+Spain,ES,2005,under 15,423
+Spain,ES,2005,15-19,12460
+Spain,ES,2005,20-24,23813
+Spain,ES,2005,25-29,22358
+Spain,ES,2005,30-34,16451
+Spain,ES,2005,35-39,11359
+Spain,ES,2005,40-44,4418
+Spain,ES,2005,45-49,382
+Spain,ES,2005,unknown,0
+Spain,ES,2006,under 15,496
+Spain,ES,2006,15-19,13398
+Spain,ES,2006,20-24,25392
+Spain,ES,2006,25-29,25320
+Spain,ES,2006,30-34,18736
+Spain,ES,2006,35-39,13037
+Spain,ES,2006,40-44,4831
+Spain,ES,2006,45-49,382
+Spain,ES,2006,unknown,0
+Spain,ES,2007,under 15,500
+Spain,ES,2007,15-19,14807
+Spain,ES,2007,20-24,28242
+Spain,ES,2007,25-29,27581
+Spain,ES,2007,30-34,21240
+Spain,ES,2007,35-39,14054
+Spain,ES,2007,40-44,5301
+Spain,ES,2007,45-49,413
+Spain,ES,2007,unknown,0
+Spain,ES,2008,under 15,475
+Spain,ES,2008,15-19,14464
+Spain,ES,2008,20-24,28389
+Spain,ES,2008,25-29,28859
+Spain,ES,2008,30-34,22745
+Spain,ES,2008,35-39,14944
+Spain,ES,2008,40-44,5519
+Spain,ES,2008,45-49,417
+Spain,ES,2008,unknown,0
+Spain,ES,2009,under 15,456
+Spain,ES,2009,15-19,13511
+Spain,ES,2009,20-24,26275
+Spain,ES,2009,25-29,27070
+Spain,ES,2009,30-34,22747
+Spain,ES,2009,35-39,15318
+Spain,ES,2009,40-44,5624
+Spain,ES,2009,45-49,481
+Spain,ES,2009,unknown,0
+Spain,ES,2010,under 15,426
+Spain,ES,2010,15-19,13696
+Spain,ES,2010,20-24,25596
+Spain,ES,2010,25-29,26789
+Spain,ES,2010,30-34,23766
+Spain,ES,2010,35-39,16204
+Spain,ES,2010,40-44,6060
+Spain,ES,2010,45-49,494
+Spain,ES,2010,unknown,0
+Spain,ES,2011,under 15,455
+Spain,ES,2011,15-19,14131
+Spain,ES,2011,20-24,26195
+Spain,ES,2011,25-29,27273
+Spain,ES,2011,30-34,25266
+Spain,ES,2011,35-39,17918
+Spain,ES,2011,40-44,6523
+Spain,ES,2011,45-49,598
+Spain,ES,2011,unknown,0
+Spain,ES,2012,under 15,460
+Spain,ES,2012,15-19,13198
+Spain,ES,2012,20-24,24339
+Spain,ES,2012,25-29,25584
+Spain,ES,2012,30-34,24298
+Spain,ES,2012,35-39,17389
+Spain,ES,2012,40-44,6600
+Spain,ES,2012,45-49,522
+Spain,ES,2012,unknown,0
+Spain,ES,2013,under 15,503
+Spain,ES,2013,15-19,12268
+Spain,ES,2013,20-24,22963
+Spain,ES,2013,25-29,23680
+Spain,ES,2013,30-34,23647
+Spain,ES,2013,35-39,18230
+Spain,ES,2013,40-44,6794
+Spain,ES,2013,45-49,605
+Spain,ES,2013,unknown,0
+Spain,ES,2015,under 15,371
+Spain,ES,2015,15-19,9641
+Spain,ES,2015,20-24,19063
+Spain,ES,2015,25-29,20156
+Spain,ES,2015,30-34,20473
+Spain,ES,2015,35-39,17117
+Spain,ES,2015,40-44,6745
+Spain,ES,2015,45-49,622
+Spain,ES,2015,unknown,0
+Spain,ES,2017,under 15,345
+Spain,ES,2017,15-19,9410
+Spain,ES,2017,20-24,19667
+Spain,ES,2017,25-29,20381
+Spain,ES,2017,30-34,19551
+Spain,ES,2017,35-39,17037
+Spain,ES,2017,40-44,7145
+Spain,ES,2017,45-49,587
+Spain,ES,2017,unknown,0
+Spain,ES,2018,under 15,310
+Spain,ES,2018,15-19,9518
+Spain,ES,2018,20-24,20595
+Spain,ES,2018,25-29,20876
+Spain,ES,2018,30-34,19856
+Spain,ES,2018,35-39,16953
+Spain,ES,2018,40-44,7201
+Spain,ES,2018,45-49,608
+Spain,ES,2018,unknown,0
+Spain,ES,2019,under 15,341
+Spain,ES,2019,15-19,10038
+Spain,ES,2019,20-24,20938
+Spain,ES,2019,25-29,21882
+Spain,ES,2019,30-34,20392
+Spain,ES,2019,35-39,17331
+Spain,ES,2019,40-44,7566
+Spain,ES,2019,45-49,661
+Spain,ES,2019,unknown,0
+Spain,ES,2020,under 15,257
+Spain,ES,2020,15-19,8407
+Spain,ES,2020,20-24,18288
+Spain,ES,2020,25-29,19279
+Spain,ES,2020,30-34,18569
+Spain,ES,2020,35-39,15738
+Spain,ES,2020,40-44,7057
+Spain,ES,2020,unknown,674
+Spain,ES,2021,under 15,312
+Spain,ES,2021,15-19,9076
+Spain,ES,2021,20-24,18753
+Spain,ES,2021,25-29,19227
+Spain,ES,2021,30-34,18641
+Spain,ES,2021,35-39,16187
+Spain,ES,2021,40-44,7309
+Spain,ES,2021,unknown,684
+Spain,ES,2022,under 15,306
+Spain,ES,2022,15-19,10129
+Spain,ES,2022,20-24,21869
+Spain,ES,2022,25-29,21285
+Spain,ES,2022,30-34,19860
+Spain,ES,2022,35-39,16454
+Spain,ES,2022,40-44,7689
+Spain,ES,2022,unknown,724
+Spain,ES,2023,under 15,315
+Spain,ES,2023,15-19,10619
+Spain,ES,2023,20-24,23762
+Spain,ES,2023,25-29,22538
+Spain,ES,2023,30-34,20059
+Spain,ES,2023,35-39,16697
+Spain,ES,2023,40-44,7678
+Spain,ES,2023,45-49,0
+Spain,ES,2023,50 and over,0
+Spain,ES,2023,unknown,0
+Spain,ES,2024,under 15,354
+Spain,ES,2024,15-19,11345
+Spain,ES,2024,20-24,24705
+Spain,ES,2024,25-29,23198
+Spain,ES,2024,30-34,21062
+Spain,ES,2024,35-39,16985
+Spain,ES,2024,40-44,7795
+Spain,ES,2024,45-49,728
+Spain,ES,2024,50 and over,0
+Spain,ES,2024,unknown,0
+Sweden,SE,1961,under 15,55
+Sweden,SE,1961,15-19,281
+Sweden,SE,1961,20-24,340
+Sweden,SE,1961,25-29,487
+Sweden,SE,1961,30-34,507
+Sweden,SE,1961,35-39,500
+Sweden,SE,1961,40-44,261
+Sweden,SE,1961,45-49,43
+Sweden,SE,1961,unknown,0
+Sweden,SE,1962,under 15,72
+Sweden,SE,1962,15-19,303
+Sweden,SE,1962,20-24,415
+Sweden,SE,1962,25-29,568
+Sweden,SE,1962,30-34,558
+Sweden,SE,1962,35-39,482
+Sweden,SE,1962,40-44,325
+Sweden,SE,1962,45-49,49
+Sweden,SE,1962,unknown,0
+Sweden,SE,1963,under 15,67
+Sweden,SE,1963,15-19,403
+Sweden,SE,1963,20-24,524
+Sweden,SE,1963,25-29,601
+Sweden,SE,1963,30-34,604
+Sweden,SE,1963,35-39,548
+Sweden,SE,1963,40-44,318
+Sweden,SE,1963,45-49,35
+Sweden,SE,1963,unknown,0
+Sweden,SE,1964,under 15,62
+Sweden,SE,1964,15-19,635
+Sweden,SE,1964,20-24,804
+Sweden,SE,1964,25-29,751
+Sweden,SE,1964,30-34,783
+Sweden,SE,1964,35-39,621
+Sweden,SE,1964,40-44,391
+Sweden,SE,1964,45-49,26
+Sweden,SE,1964,unknown,0
+Sweden,SE,1965,under 15,56
+Sweden,SE,1965,15-19,938
+Sweden,SE,1965,20-24,1157
+Sweden,SE,1965,25-29,976
+Sweden,SE,1965,30-34,882
+Sweden,SE,1965,35-39,824
+Sweden,SE,1965,40-44,474
+Sweden,SE,1965,45-49,39
+Sweden,SE,1965,unknown,0
+Sweden,SE,1966,under 15,31
+Sweden,SE,1966,15-19,1027
+Sweden,SE,1966,20-24,1235
+Sweden,SE,1966,25-29,940
+Sweden,SE,1966,30-34,894
+Sweden,SE,1966,35-39,785
+Sweden,SE,1966,40-44,421
+Sweden,SE,1966,45-49,42
+Sweden,SE,1966,unknown,0
+Sweden,SE,1967,under 15,24
+Sweden,SE,1967,15-19,1380
+Sweden,SE,1967,20-24,1423
+Sweden,SE,1967,25-29,1096
+Sweden,SE,1967,30-34,1008
+Sweden,SE,1967,35-39,907
+Sweden,SE,1967,40-44,502
+Sweden,SE,1967,45-49,48
+Sweden,SE,1967,unknown,0
+Sweden,SE,1968,under 15,107
+Sweden,SE,1968,15-19,2421
+Sweden,SE,1968,20-24,2509
+Sweden,SE,1968,25-29,1864
+Sweden,SE,1968,30-34,1591
+Sweden,SE,1968,35-39,1493
+Sweden,SE,1968,40-44,862
+Sweden,SE,1968,45-49,93
+Sweden,SE,1968,unknown,0
+Sweden,SE,1969,under 15,131
+Sweden,SE,1969,15-19,2902
+Sweden,SE,1969,20-24,3280
+Sweden,SE,1969,25-29,2551
+Sweden,SE,1969,30-34,2104
+Sweden,SE,1969,35-39,1771
+Sweden,SE,1969,40-44,907
+Sweden,SE,1969,45-49,89
+Sweden,SE,1969,unknown,0
+Sweden,SE,1970,under 15,163
+Sweden,SE,1970,15-19,3425
+Sweden,SE,1970,20-24,3831
+Sweden,SE,1970,25-29,3048
+Sweden,SE,1970,30-34,2449
+Sweden,SE,1970,35-39,1969
+Sweden,SE,1970,40-44,1105
+Sweden,SE,1970,45-49,110
+Sweden,SE,1970,unknown,0
+Sweden,SE,1971,under 15,223
+Sweden,SE,1971,15-19,4285
+Sweden,SE,1971,20-24,4674
+Sweden,SE,1971,25-29,3858
+Sweden,SE,1971,30-34,2806
+Sweden,SE,1971,35-39,2148
+Sweden,SE,1971,40-44,1145
+Sweden,SE,1971,45-49,111
+Sweden,SE,1971,unknown,0
+Sweden,SE,1972,under 15,270
+Sweden,SE,1972,15-19,5418
+Sweden,SE,1972,20-24,5869
+Sweden,SE,1972,25-29,5148
+Sweden,SE,1972,30-34,3494
+Sweden,SE,1972,35-39,2638
+Sweden,SE,1972,40-44,1222
+Sweden,SE,1972,45-49,111
+Sweden,SE,1972,unknown,0
+Sweden,SE,1973,under 15,242
+Sweden,SE,1973,15-19,5863
+Sweden,SE,1973,20-24,6318
+Sweden,SE,1973,25-29,5623
+Sweden,SE,1973,30-34,3839
+Sweden,SE,1973,35-39,2689
+Sweden,SE,1973,40-44,1269
+Sweden,SE,1973,45-49,147
+Sweden,SE,1973,unknown,0
+Sweden,SE,1974,under 15,309
+Sweden,SE,1974,15-19,7184
+Sweden,SE,1974,20-24,7045
+Sweden,SE,1974,25-29,6721
+Sweden,SE,1974,30-34,4723
+Sweden,SE,1974,35-39,3116
+Sweden,SE,1974,40-44,1391
+Sweden,SE,1974,45-49,147
+Sweden,SE,1974,unknown,0
+Sweden,SE,1975,under 15,276
+Sweden,SE,1975,15-19,7471
+Sweden,SE,1975,20-24,7440
+Sweden,SE,1975,25-29,6886
+Sweden,SE,1975,30-34,5251
+Sweden,SE,1975,35-39,3412
+Sweden,SE,1975,40-44,1600
+Sweden,SE,1975,45-49,190
+Sweden,SE,1975,unknown,0
+Sweden,SE,1976,under 15,309
+Sweden,SE,1976,15-19,7085
+Sweden,SE,1976,20-24,7323
+Sweden,SE,1976,25-29,6571
+Sweden,SE,1976,30-34,5694
+Sweden,SE,1976,35-39,3568
+Sweden,SE,1976,40-44,1607
+Sweden,SE,1976,45-49,194
+Sweden,SE,1976,unknown,0
+Sweden,SE,1977,under 15,308
+Sweden,SE,1977,15-19,6494
+Sweden,SE,1977,20-24,7073
+Sweden,SE,1977,25-29,6554
+Sweden,SE,1977,30-34,5653
+Sweden,SE,1977,35-39,3481
+Sweden,SE,1977,40-44,1688
+Sweden,SE,1977,45-49,211
+Sweden,SE,1977,unknown,0
+Sweden,SE,1978,under 15,296
+Sweden,SE,1978,15-19,5969
+Sweden,SE,1978,20-24,6988
+Sweden,SE,1978,25-29,6319
+Sweden,SE,1978,30-34,6266
+Sweden,SE,1978,35-39,4087
+Sweden,SE,1978,40-44,1795
+Sweden,SE,1978,45-49,198
+Sweden,SE,1978,unknown,0
+Sweden,SE,1979,under 15,236
+Sweden,SE,1979,15-19,5850
+Sweden,SE,1979,20-24,7505
+Sweden,SE,1979,25-29,6695
+Sweden,SE,1979,30-34,6831
+Sweden,SE,1979,35-39,5020
+Sweden,SE,1979,40-44,2294
+Sweden,SE,1979,45-49,278
+Sweden,SE,1979,unknown,0
+Sweden,SE,1980,under 15,236
+Sweden,SE,1980,15-19,5927
+Sweden,SE,1980,20-24,7766
+Sweden,SE,1980,25-29,6305
+Sweden,SE,1980,30-34,6710
+Sweden,SE,1980,35-39,5322
+Sweden,SE,1980,40-44,2375
+Sweden,SE,1980,45-49,246
+Sweden,SE,1980,unknown,0
+Sweden,SE,1981,under 15,216
+Sweden,SE,1981,15-19,5793
+Sweden,SE,1981,20-24,7413
+Sweden,SE,1981,25-29,6127
+Sweden,SE,1981,30-34,6133
+Sweden,SE,1981,35-39,5232
+Sweden,SE,1981,40-44,2099
+Sweden,SE,1981,45-49,281
+Sweden,SE,1981,unknown,0
+Sweden,SE,1982,under 15,164
+Sweden,SE,1982,15-19,5595
+Sweden,SE,1982,20-24,7409
+Sweden,SE,1982,25-29,6039
+Sweden,SE,1982,30-34,5758
+Sweden,SE,1982,35-39,5147
+Sweden,SE,1982,40-44,2217
+Sweden,SE,1982,45-49,273
+Sweden,SE,1982,unknown,0
+Sweden,SE,1983,under 15,143
+Sweden,SE,1983,15-19,5168
+Sweden,SE,1983,20-24,7037
+Sweden,SE,1983,25-29,5781
+Sweden,SE,1983,30-34,5445
+Sweden,SE,1983,35-39,5021
+Sweden,SE,1983,40-44,2147
+Sweden,SE,1983,45-49,272
+Sweden,SE,1983,unknown,0
+Sweden,SE,1984,under 15,135
+Sweden,SE,1984,15-19,5053
+Sweden,SE,1984,20-24,7321
+Sweden,SE,1984,25-29,5638
+Sweden,SE,1984,30-34,5185
+Sweden,SE,1984,35-39,4939
+Sweden,SE,1984,40-44,2222
+Sweden,SE,1984,45-49,262
+Sweden,SE,1984,unknown,0
+Sweden,SE,1985,under 15,152
+Sweden,SE,1985,15-19,4993
+Sweden,SE,1985,20-24,7731
+Sweden,SE,1985,25-29,5756
+Sweden,SE,1985,30-34,4885
+Sweden,SE,1985,35-39,4767
+Sweden,SE,1985,40-44,2311
+Sweden,SE,1985,45-49,243
+Sweden,SE,1985,unknown,0
+Sweden,SE,1986,under 15,149
+Sweden,SE,1986,15-19,5332
+Sweden,SE,1986,20-24,8751
+Sweden,SE,1986,25-29,6499
+Sweden,SE,1986,30-34,5147
+Sweden,SE,1986,35-39,4672
+Sweden,SE,1986,40-44,2358
+Sweden,SE,1986,45-49,216
+Sweden,SE,1986,unknown,0
+Sweden,SE,1987,under 15,150
+Sweden,SE,1987,15-19,5775
+Sweden,SE,1987,20-24,9325
+Sweden,SE,1987,25-29,6694
+Sweden,SE,1987,30-34,5361
+Sweden,SE,1987,35-39,4782
+Sweden,SE,1987,40-44,2371
+Sweden,SE,1987,45-49,249
+Sweden,SE,1987,unknown,0
+Sweden,SE,1988,under 15,216
+Sweden,SE,1988,15-19,6448
+Sweden,SE,1988,20-24,10250
+Sweden,SE,1988,25-29,7424
+Sweden,SE,1988,30-34,5794
+Sweden,SE,1988,35-39,4701
+Sweden,SE,1988,40-44,2533
+Sweden,SE,1988,45-49,219
+Sweden,SE,1988,unknown,0
+Sweden,SE,1989,under 15,201
+Sweden,SE,1989,15-19,6650
+Sweden,SE,1989,20-24,10512
+Sweden,SE,1989,25-29,7524
+Sweden,SE,1989,30-34,5778
+Sweden,SE,1989,35-39,4497
+Sweden,SE,1989,40-44,2480
+Sweden,SE,1989,45-49,278
+Sweden,SE,1989,unknown,0
+Sweden,SE,1990,under 15,204
+Sweden,SE,1990,15-19,6587
+Sweden,SE,1990,20-24,9822
+Sweden,SE,1990,25-29,8066
+Sweden,SE,1990,30-34,5733
+Sweden,SE,1990,35-39,4461
+Sweden,SE,1990,40-44,2355
+Sweden,SE,1990,45-49,261
+Sweden,SE,1990,unknown,0
+Sweden,SE,1991,under 15,158
+Sweden,SE,1991,15-19,5994
+Sweden,SE,1991,20-24,9250
+Sweden,SE,1991,25-29,7971
+Sweden,SE,1991,30-34,5869
+Sweden,SE,1991,35-39,4136
+Sweden,SE,1991,40-44,2130
+Sweden,SE,1991,45-49,280
+Sweden,SE,1991,unknown,0
+Sweden,SE,1992,under 15,140
+Sweden,SE,1992,15-19,5198
+Sweden,SE,1992,20-24,8768
+Sweden,SE,1992,25-29,8089
+Sweden,SE,1992,30-34,5988
+Sweden,SE,1992,35-39,4283
+Sweden,SE,1992,40-44,2124
+Sweden,SE,1992,45-49,259
+Sweden,SE,1992,unknown,0
+Sweden,SE,1993,under 15,162
+Sweden,SE,1993,15-19,4677
+Sweden,SE,1993,20-24,8533
+Sweden,SE,1993,25-29,8167
+Sweden,SE,1993,30-34,6227
+Sweden,SE,1993,35-39,4195
+Sweden,SE,1993,40-44,1919
+Sweden,SE,1993,45-49,289
+Sweden,SE,1993,unknown,0
+Sweden,SE,1994,under 15,127
+Sweden,SE,1994,15-19,4350
+Sweden,SE,1994,20-24,8030
+Sweden,SE,1994,25-29,7602
+Sweden,SE,1994,30-34,5974
+Sweden,SE,1994,35-39,4143
+Sweden,SE,1994,40-44,1849
+Sweden,SE,1994,45-49,218
+Sweden,SE,1994,unknown,0
+Sweden,SE,1995,under 15,128
+Sweden,SE,1995,15-19,4067
+Sweden,SE,1995,20-24,7547
+Sweden,SE,1995,25-29,7407
+Sweden,SE,1995,30-34,6164
+Sweden,SE,1995,35-39,4157
+Sweden,SE,1995,40-44,1736
+Sweden,SE,1995,45-49,235
+Sweden,SE,1995,unknown,0
+Sweden,SE,1996,under 15,137
+Sweden,SE,1996,15-19,4225
+Sweden,SE,1996,20-24,7720
+Sweden,SE,1996,25-29,7421
+Sweden,SE,1996,30-34,6496
+Sweden,SE,1996,35-39,4246
+Sweden,SE,1996,40-44,1668
+Sweden,SE,1996,45-49,204
+Sweden,SE,1996,unknown,0
+Sweden,SE,1997,under 15,134
+Sweden,SE,1997,15-19,4240
+Sweden,SE,1997,20-24,7256
+Sweden,SE,1997,25-29,7007
+Sweden,SE,1997,30-34,6568
+Sweden,SE,1997,35-39,4341
+Sweden,SE,1997,40-44,1686
+Sweden,SE,1997,45-49,201
+Sweden,SE,1997,unknown,0
+Sweden,SE,1998,under 15,143
+Sweden,SE,1998,15-19,4390
+Sweden,SE,1998,20-24,6911
+Sweden,SE,1998,25-29,6765
+Sweden,SE,1998,30-34,6463
+Sweden,SE,1998,35-39,4416
+Sweden,SE,1998,40-44,1756
+Sweden,SE,1998,45-49,163
+Sweden,SE,1998,50 and over,1
+Sweden,SE,1998,unknown,0
+Sweden,SE,1999,under 15,583
+Sweden,SE,1999,15-19,4090
+Sweden,SE,1999,20-24,6788
+Sweden,SE,1999,25-29,6573
+Sweden,SE,1999,30-34,6393
+Sweden,SE,1999,35-39,4438
+Sweden,SE,1999,40-44,1665
+Sweden,SE,1999,45-49,181
+Sweden,SE,1999,50 and over,1
+Sweden,SE,1999,unknown,0
+Sweden,SE,2000,under 15,216
+Sweden,SE,2000,15-19,5001
+Sweden,SE,2000,20-24,6849
+Sweden,SE,2000,25-29,6559
+Sweden,SE,2000,30-34,5928
+Sweden,SE,2000,35-39,4543
+Sweden,SE,2000,40-44,1720
+Sweden,SE,2000,45-49,152
+Sweden,SE,2000,50 and over,5
+Sweden,SE,2000,unknown,7
+Sweden,SE,2001,under 15,256
+Sweden,SE,2001,15-19,5408
+Sweden,SE,2001,20-24,7108
+Sweden,SE,2001,25-29,6587
+Sweden,SE,2001,30-34,5939
+Sweden,SE,2001,35-39,4627
+Sweden,SE,2001,40-44,1642
+Sweden,SE,2001,45-49,186
+Sweden,SE,2001,50 and over,4
+Sweden,SE,2001,unknown,15
+Sweden,SE,2002,under 15,263
+Sweden,SE,2002,15-19,6240
+Sweden,SE,2002,20-24,7614
+Sweden,SE,2002,25-29,6416
+Sweden,SE,2002,30-34,5895
+Sweden,SE,2002,35-39,4973
+Sweden,SE,2002,40-44,1771
+Sweden,SE,2002,45-49,187
+Sweden,SE,2002,50 and over,1
+Sweden,SE,2002,unknown,5
+Sweden,SE,2003,under 15,270
+Sweden,SE,2003,15-19,6320
+Sweden,SE,2003,20-24,7930
+Sweden,SE,2003,25-29,6543
+Sweden,SE,2003,30-34,6156
+Sweden,SE,2003,35-39,5105
+Sweden,SE,2003,40-44,1944
+Sweden,SE,2003,45-49,192
+Sweden,SE,2003,50 and over,3
+Sweden,SE,2003,unknown,10
+Sweden,SE,2004,under 15,280
+Sweden,SE,2004,15-19,6400
+Sweden,SE,2004,20-24,7823
+Sweden,SE,2004,25-29,6519
+Sweden,SE,2004,30-34,6045
+Sweden,SE,2004,35-39,5115
+Sweden,SE,2004,40-44,2070
+Sweden,SE,2004,45-49,174
+Sweden,SE,2004,50 and over,5
+Sweden,SE,2004,unknown,23
+Sweden,SE,2005,under 15,255
+Sweden,SE,2005,15-19,6686
+Sweden,SE,2005,20-24,8067
+Sweden,SE,2005,25-29,6514
+Sweden,SE,2005,30-34,5965
+Sweden,SE,2005,35-39,5052
+Sweden,SE,2005,40-44,2215
+Sweden,SE,2005,45-49,203
+Sweden,SE,2005,50 and over,2
+Sweden,SE,2005,unknown,19
+Sweden,SE,2006,under 15,0
+Sweden,SE,2006,15-19,7296
+Sweden,SE,2006,20-24,8638
+Sweden,SE,2006,25-29,6740
+Sweden,SE,2006,30-34,5851
+Sweden,SE,2006,35-39,4904
+Sweden,SE,2006,40-44,2188
+Sweden,SE,2006,45-49,170
+Sweden,SE,2006,50 and over,2
+Sweden,SE,2006,unknown,256
+Sweden,SE,2008,under 15,219
+Sweden,SE,2008,15-19,7338
+Sweden,SE,2008,20-24,9636
+Sweden,SE,2008,25-29,7274
+Sweden,SE,2008,30-34,5902
+Sweden,SE,2008,35-39,5091
+Sweden,SE,2008,40-44,2351
+Sweden,SE,2008,45-49,196
+Sweden,SE,2008,50 and over,4
+Sweden,SE,2008,unknown,38
+Sweden,SE,2009,under 15,175
+Sweden,SE,2009,15-19,6832
+Sweden,SE,2009,20-24,9664
+Sweden,SE,2009,25-29,7282
+Sweden,SE,2009,30-34,6019
+Sweden,SE,2009,35-39,4999
+Sweden,SE,2009,40-44,2255
+Sweden,SE,2009,45-49,209
+Sweden,SE,2009,50 and over,9
+Sweden,SE,2009,unknown,80
+Sweden,SE,2010,under 15,191
+Sweden,SE,2010,15-19,6199
+Sweden,SE,2010,20-24,10068
+Sweden,SE,2010,25-29,7495
+Sweden,SE,2010,30-34,6124
+Sweden,SE,2010,35-39,5073
+Sweden,SE,2010,40-44,2248
+Sweden,SE,2010,45-49,238
+Sweden,SE,2010,50 and over,56
+Sweden,SE,2010,unknown,1
+Switzerland,CH,2007,under 15,9
+Switzerland,CH,2007,15-19,1101
+Switzerland,CH,2007,20-24,2131
+Switzerland,CH,2007,25-29,2154
+Switzerland,CH,2007,30-34,1907
+Switzerland,CH,2007,35-39,1530
+Switzerland,CH,2007,40-44,710
+Switzerland,CH,2007,45-49,76
+Switzerland,CH,2007,50 and over,3
+Switzerland,CH,2007,unknown,414
+Switzerland,CH,2008,under 15,17
+Switzerland,CH,2008,15-19,1068
+Switzerland,CH,2008,20-24,2256
+Switzerland,CH,2008,25-29,2203
+Switzerland,CH,2008,30-34,1991
+Switzerland,CH,2008,35-39,1508
+Switzerland,CH,2008,40-44,773
+Switzerland,CH,2008,45-49,87
+Switzerland,CH,2008,50 and over,8
+Switzerland,CH,2008,unknown,399
+Switzerland,CH,2009,under 15,24
+Switzerland,CH,2009,15-19,1082
+Switzerland,CH,2009,20-24,2316
+Switzerland,CH,2009,25-29,2190
+Switzerland,CH,2009,30-34,2030
+Switzerland,CH,2009,35-39,1554
+Switzerland,CH,2009,40-44,806
+Switzerland,CH,2009,45-49,97
+Switzerland,CH,2009,50 and over,7
+Switzerland,CH,2009,unknown,31
+Switzerland,CH,2010,under 15,14
+Switzerland,CH,2010,15-19,1007
+Switzerland,CH,2010,20-24,2474
+Switzerland,CH,2010,25-29,2405
+Switzerland,CH,2010,30-34,2169
+Switzerland,CH,2010,35-39,1672
+Switzerland,CH,2010,40-44,808
+Switzerland,CH,2010,45-49,88
+Switzerland,CH,2010,50 and over,3
+Switzerland,CH,2010,unknown,10
+Switzerland,CH,2011,under 15,14
+Switzerland,CH,2011,15-19,1011
+Switzerland,CH,2011,20-24,2387
+Switzerland,CH,2011,25-29,2384
+Switzerland,CH,2011,30-34,2242
+Switzerland,CH,2011,35-39,1727
+Switzerland,CH,2011,40-44,800
+Switzerland,CH,2011,45-49,115
+Switzerland,CH,2011,50 and over,6
+Switzerland,CH,2011,unknown,8
+Switzerland,CH,2012,under 15,17
+Switzerland,CH,2012,15-19,945
+Switzerland,CH,2012,20-24,2357
+Switzerland,CH,2012,25-29,2293
+Switzerland,CH,2012,30-34,2223
+Switzerland,CH,2012,35-39,1737
+Switzerland,CH,2012,40-44,836
+Switzerland,CH,2012,45-49,109
+Switzerland,CH,2012,50 and over,6
+Switzerland,CH,2012,unknown,8
+Switzerland,CH,2013,under 15,7
+Switzerland,CH,2013,15-19,851
+Switzerland,CH,2013,20-24,2212
+Switzerland,CH,2013,25-29,2275
+Switzerland,CH,2013,30-34,2201
+Switzerland,CH,2013,35-39,1726
+Switzerland,CH,2013,40-44,756
+Switzerland,CH,2013,45-49,97
+Switzerland,CH,2013,50 and over,3
+Switzerland,CH,2013,unknown,9
+Switzerland,CH,2014,under 15,6
+Switzerland,CH,2014,15-19,793
+Switzerland,CH,2014,20-24,2172
+Switzerland,CH,2014,25-29,2251
+Switzerland,CH,2014,30-34,2175
+Switzerland,CH,2014,35-39,1700
+Switzerland,CH,2014,40-44,779
+Switzerland,CH,2014,45-49,99
+Switzerland,CH,2014,50 and over,8
+Switzerland,CH,2014,unknown,7
+Switzerland,CH,2015,under 15,9
+Switzerland,CH,2015,15-19,716
+Switzerland,CH,2015,20-24,2089
+Switzerland,CH,2015,25-29,2399
+Switzerland,CH,2015,30-34,2144
+Switzerland,CH,2015,35-39,1789
+Switzerland,CH,2015,40-44,814
+Switzerland,CH,2015,45-49,88
+Switzerland,CH,2015,50 and over,3
+Switzerland,CH,2015,unknown,3
+Switzerland,CH,2016,under 15,8
+Switzerland,CH,2016,15-19,724
+Switzerland,CH,2016,20-24,2011
+Switzerland,CH,2016,25-29,2334
+Switzerland,CH,2016,30-34,2253
+Switzerland,CH,2016,35-39,1802
+Switzerland,CH,2016,40-44,851
+Switzerland,CH,2016,45-49,89
+Switzerland,CH,2016,50 and over,8
+Switzerland,CH,2016,unknown,5
+Switzerland,CH,2017,under 15,4
+Switzerland,CH,2017,15-19,686
+Switzerland,CH,2017,20-24,1891
+Switzerland,CH,2017,25-29,2288
+Switzerland,CH,2017,30-34,2287
+Switzerland,CH,2017,35-39,1800
+Switzerland,CH,2017,40-44,790
+Switzerland,CH,2017,45-49,98
+Switzerland,CH,2017,50 and over,5
+Switzerland,CH,2017,unknown,14
+Switzerland,CH,2018,under 15,9
+Switzerland,CH,2018,15-19,684
+Switzerland,CH,2018,20-24,1871
+Switzerland,CH,2018,25-29,2416
+Switzerland,CH,2018,30-34,2418
+Switzerland,CH,2018,35-39,1892
+Switzerland,CH,2018,40-44,868
+Switzerland,CH,2018,45-49,96
+Switzerland,CH,2018,50 and over,1
+Switzerland,CH,2018,unknown,8
+Switzerland,CH,2019,under 15,4
+Switzerland,CH,2019,15-19,625
+Switzerland,CH,2019,20-24,1724
+Switzerland,CH,2019,25-29,1995
+Switzerland,CH,2019,30-34,2103
+Switzerland,CH,2019,35-39,1770
+Switzerland,CH,2019,40-44,751
+Switzerland,CH,2019,45-49,84
+Switzerland,CH,2019,50 and over,2
+Switzerland,CH,2019,unknown,11
+Switzerland,CH,2020,under 15,11
+Switzerland,CH,2020,15-19,696
+Switzerland,CH,2020,20-24,1933
+Switzerland,CH,2020,25-29,2471
+Switzerland,CH,2020,30-34,2545
+Switzerland,CH,2020,35-39,2029
+Switzerland,CH,2020,40-44,966
+Switzerland,CH,2020,45-49,103
+Switzerland,CH,2020,50 and over,8
+Switzerland,CH,2020,unknown,13
+Ukraine,UA,2007,under 15,84
+Ukraine,UA,2007,15-19,19693
+Ukraine,UA,2007,20-24,155379
+Ukraine,UA,2007,35-39,35298
+Ukraine,UA,2007,unknown,0
+Ukraine,UA,2010,under 15,84
+Ukraine,UA,2010,15-19,12919
+Ukraine,UA,2010,20-24,131823
+Ukraine,UA,2010,35-39,31948
+Ukraine,UA,2010,unknown,0
+Ukraine,UA,2012,under 15,76
+Ukraine,UA,2012,15-19,9770
+Ukraine,UA,2012,20-24,113045
+Ukraine,UA,2012,35-39,30256
+Ukraine,UA,2012,unknown,0
+Ukraine,UA,2014,under 15,51
+Ukraine,UA,2014,15-19,6229
+Ukraine,UA,2014,20-24,85575
+Ukraine,UA,2014,35-39,24249
+Ukraine,UA,2014,unknown,0
+Ukraine,UA,2017,under 15,39
+Ukraine,UA,2017,15-19,4221
+Ukraine,UA,2017,20-24,68707
+Ukraine,UA,2017,35-39,21698
+Ukraine,UA,2017,unknown,0
+Ukraine,UA,2018,under 15,47
+Ukraine,UA,2018,15-19,3591
+Ukraine,UA,2018,20-24,62393
+Ukraine,UA,2018,35-39,20647
+Ukraine,UA,2018,unknown,0
+Ukraine,UA,2020,under 15,35
+Ukraine,UA,2020,15-19,2571
+Ukraine,UA,2020,unknown,62287
+Ukraine,UA,2021,under 15,57
+Ukraine,UA,2021,15-19,2401
+Ukraine,UA,2021,20-24,37045
+Ukraine,UA,2021,35-39,15653
+Ukraine,UA,2021,unknown,0
+Ukraine,UA,2023,under 15,29
+Ukraine,UA,2023,15-19,1747
+Ukraine,UA,2023,20-24,27479
+Ukraine,UA,2023,25-29,0
+Ukraine,UA,2023,30-34,0
+Ukraine,UA,2023,35-39,13428
+Ukraine,UA,2023,40-44,0
+Ukraine,UA,2023,45-49,0
+Ukraine,UA,2023,50 and over,0
+Ukraine,UA,2023,unknown,0

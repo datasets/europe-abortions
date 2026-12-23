@@ -1,0 +1,27 @@
+{
+  "retrieved": "2026-12-23",
+  "userAgent": "datahub-commons-refresh/1.0 (+https://github.com/datasets)",
+  "files": [
+    {
+      "name": "demo_fabort.json",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/demo_fabort?format=JSON&lang=en&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=DE_TOT&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=FX&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=IS&geo=LI&geo=NO&geo=CH&geo=ME&geo=MK&geo=AL&geo=RS&geo=TR&geo=BA&geo=MD&geo=UA&geo=GE",
+      "bytes": 96246,
+      "updatedByEurostat": "2026-11-26T11:00:00+0100",
+      "sha256": "d3f2ec57d26265b30333d41cbd0c5b83cd3d006921b739549c3d6b982a959bf7"
+    },
+    {
+      "name": "demo_fabortind.json",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/demo_fabortind?format=JSON&lang=en&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=DE_TOT&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=FX&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=IS&geo=LI&geo=NO&geo=CH&geo=ME&geo=MK&geo=AL&geo=RS&geo=TR&geo=BA&geo=MD&geo=UA&geo=GE",
+      "bytes": 9215,
+      "updatedByEurostat": "2026-11-26T11:00:00+0100",
+      "sha256": "4f6c17065399dc954bde5978e10d590309a2a34cf9ad5637c86a3321a68bc704"
+    },
+    {
+      "name": "demo_pjan.json",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/demo_pjan?format=JSON&lang=en&sex=F&age=Y15&age=Y16&age=Y17&age=Y18&age=Y19&age=Y20&age=Y21&age=Y22&age=Y23&age=Y24&age=Y25&age=Y26&age=Y27&age=Y28&age=Y29&age=Y30&age=Y31&age=Y32&age=Y33&age=Y34&age=Y35&age=Y36&age=Y37&age=Y38&age=Y39&age=Y40&age=Y41&age=Y42&age=Y43&age=Y44&age=Y45&age=Y46&age=Y47&age=Y48&age=Y49&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=DE_TOT&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=FX&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=IS&geo=LI&geo=NO&geo=CH&geo=ME&geo=MK&geo=AL&geo=RS&geo=TR&geo=BA&geo=MD&geo=UA&geo=GE",
+      "bytes": 1068817,
+      "updatedByEurostat": "2026-12-10T23:00:00+0100",
+      "sha256": "17292995c728c8b347e0509660dd83b2bf3a3c109d6404ff6979bfea9aa69cfc"
+    }
+  ]
+}
