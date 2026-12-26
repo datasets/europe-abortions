@@ -417,7 +417,7 @@
                 "type": "quantitative"
               },
               "y": {
-                "datum": 1050000,
+                "datum": 780000,
                 "type": "quantitative"
               },
               "text": {
@@ -433,9 +433,9 @@
             ],
             "mark": {
               "type": "text",
-              "align": "right",
-              "dx": -10,
-              "dy": -4,
+              "align": "center",
+              "dx": 8,
+              "dy": -13,
               "fontSize": 13,
               "fontWeight": "bold",
               "color": "#111827"
@@ -493,7 +493,7 @@
               "type": "text",
               "align": "right",
               "dx": 4,
-              "dy": -14,
+              "dy": -26,
               "fontSize": 13,
               "fontWeight": "bold",
               "color": "#111827"
