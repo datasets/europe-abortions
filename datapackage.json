@@ -371,7 +371,7 @@
                 "type": "quantitative"
               },
               "text": {
-                "value": "Oct 1966:|abortion restricted"
+                "value": "Oct 1966:|abortion|restricted"
               }
             }
           },
@@ -421,7 +421,7 @@
                 "type": "quantitative"
               },
               "text": {
-                "value": "Dec 1989:|decree repealed"
+                "value": "Dec 1989:|decree|repealed"
               }
             }
           },
